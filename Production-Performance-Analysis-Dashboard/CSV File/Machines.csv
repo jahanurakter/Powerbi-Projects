@@ -1,0 +1,16 @@
+﻿MachineID,MachineCode,MachineType
+1,MIG-1,Metal inert gas Welding
+2,MIG-2,Metal inert gas Welding
+3,MIG-3,Metal inert gas Welding
+4,MIG-4,Metal inert gas Welding
+5,MIG-5,Metal inert gas Welding
+6,ARC-1,ARC Welding
+7,ARC-2,ARC Welding
+8,ARC-3,ARC Welding
+9,ARC-4,ARC Welding
+10,ARC-5,ARC Welding
+11,CNC-1,Fiber Laser Cutting
+12,CNC-2,CNC Punching
+13,CNC-3,CNC Bending
+14,CNC-4,Hydraulic Press
+15,CNC-5,Power Press

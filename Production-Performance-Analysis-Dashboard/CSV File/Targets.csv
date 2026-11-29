@@ -1,0 +1,3001 @@
+﻿TargetID,TargetDate,MachineID,OperatorName,OperatorID,ProductName,ProductID,TargetQuantity
+1,24-Nov-2026,2,Md Mahmud,12,Gridwall Panel,P-8,800
+2,13-Jan-2026,5,Md Rakib,5,Slotted Angle 4 Feet,P-19,1500
+3,21-May-2026,1,Md Masud,4,Rivet Shelf 3 Feet,P-21,900
+4,25-Apr-2026,9,Md Sohel,9,Crossbar Arms,P-1,900
+5,22-Feb-2026,1,Md Parvez,2,Gondola Upright,P-15,1500
+6,07-Oct-2026,4,Md Rashed,10,Capsule Punch Back Panel,P-7,800
+7,30-Oct-2026,12,Md Parvez,2,Rivet Shelf 4 Feet,P-22,1100
+8,17-Jan-2026,7,Md Masud,4,Slatwall Arms,P-4,800
+9,17-Feb-2026,13,Md Rahim,7,Gridwall Arms,P-3,900
+10,30-Apr-2026,9,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1200
+11,05-Nov-2026,8,Md Hasan,6,Slatwall Arms,P-4,800
+12,15-Oct-2026,7,Md Kamal,8,Slotted Angle 5 Feet,P-20,900
+13,29-Nov-2026,3,Md Kamal,8,Rivet Shelf Support,P-24,1500
+14,07-Oct-2026,8,Md Hasan,6,Capsule Punch Back Panel,P-7,1100
+15,23-Apr-2026,10,Md Imran,11,Middle Rack Frame,P-13,1100
+16,29-Oct-2026,7,Md Parvez,2,Gondola Shelf,P-16,1000
+17,04-Jan-2026,2,Md Alim,3,Rivet Shelf 3 Feet,P-21,900
+18,24-Dec-2026,8,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1100
+19,24-Jun-2026,15,Md Rakib,5,Middle Rack Frame,P-13,1000
+20,21-Mar-2026,6,Md Jamirul,1,Wall Mounted Arms,P-5,900
+21,22-Jun-2026,15,Md Mahmud,12,Slotted Angle 3 Feet,P-18,800
+22,17-Feb-2026,4,Md Imran,11,Gondola Upright,P-15,1100
+23,19-Feb-2026,14,Md Sohel,9,Middle Rack Shelf,P-14,1000
+24,26-Jun-2026,11,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1200
+25,16-May-2026,7,Md Rashed,10,Slotted Channel 2 Inch,P-12,800
+26,24-Aug-2026,8,Md Masud,4,CNC Panel,P-6,1200
+27,05-Mar-2026,14,Md Rakib,5,Slotted Angle 5 Feet,P-20,1100
+28,10-Feb-2026,14,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1200
+29,31-May-2026,13,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+30,13-Nov-2026,15,Md Rahim,7,Middle Rack Frame,P-13,1000
+31,23-Oct-2026,14,Md Masud,4,Slotted Tube 1 Inch,P-9,900
+32,27-Dec-2026,13,Md Parvez,2,Slotted Tube 1 Inch,P-9,800
+33,24-Jan-2026,7,Md Kamal,8,Middle Rack Shelf,P-14,1500
+34,27-Apr-2026,13,Md Rakib,5,Gridwall Arms,P-3,1000
+35,10-Feb-2026,12,Md Imran,11,Slotted Angle 5 Feet,P-20,900
+36,21-Feb-2026,3,Md Mahmud,12,Crossbar Arms,P-1,1100
+37,23-May-2026,12,Md Masud,4,Rivet Shelf Support,P-24,1100
+38,22-Nov-2026,8,Md Rashed,10,Middle Rack Shelf,P-14,1000
+39,25-Mar-2026,8,Md Kamal,8,Gondola Shelf,P-16,1000
+40,01-Jul-2026,9,Md Rashed,10,Slotted Channel 2 Inch,P-12,900
+41,10-Dec-2026,13,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1000
+42,26-Dec-2026,15,Md Rashed,10,Slotted Tube 2 Inch,P-10,1500
+43,28-Nov-2026,14,Md Rahim,7,Wall Mounted Arms,P-5,800
+44,08-Nov-2026,3,Md Rakib,5,Middle Rack Shelf,P-14,1500
+45,29-Mar-2026,7,Md Rahim,7,CNC Panel,P-6,1200
+46,06-May-2026,6,Md Hasan,6,Middle Rack Shelf,P-14,900
+47,25-Aug-2026,13,Md Parvez,2,Slotted Channel 2 Inch,P-12,1100
+48,19-May-2026,15,Md Masud,4,Rivet Shelf 3 Feet,P-21,1500
+49,19-Dec-2026,11,Md Rashed,10,Rivet Shelf 3 Feet,P-21,1200
+50,23-Apr-2026,12,Md Parvez,2,Slatwall Arms,P-4,1500
+51,16-Jun-2026,4,Md Kamal,8,Slotted Tube 1 Inch,P-9,800
+52,28-Apr-2026,3,Md Masud,4,Double Slot Arms,P-2,800
+53,11-Jun-2026,7,Md Parvez,2,CNC Panel,P-6,1100
+54,18-May-2026,6,Md Alim,3,Rivet Shelf 3 Feet,P-21,800
+55,19-Apr-2026,15,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1200
+56,11-Jun-2026,9,Md Kamal,8,Capsule Punch Back Panel,P-7,900
+57,02-Dec-2026,11,Md Rashed,10,Slotted Channel 2 Inch,P-12,1100
+58,22-Jul-2026,13,Md Rakib,5,Slotted Channel 2 Inch,P-12,1500
+59,23-Aug-2026,7,Md Rahim,7,Rivet Shelf 5 Feet,P-23,900
+60,16-May-2026,13,Md Rakib,5,Slotted Channel 1 Inch,P-11,900
+61,07-May-2026,12,Md Sohel,9,Double Slot Arms,P-2,1500
+62,15-Oct-2026,11,Md Rahim,7,Middle Rack Frame,P-13,1200
+63,15-May-2026,6,Md Hasan,6,Rivet Shelf Support,P-24,1500
+64,27-Oct-2026,3,Md Kamal,8,Slotted Angle 4 Feet,P-19,1100
+65,26-Oct-2026,4,Md Imran,11,Gridwall Arms,P-3,1100
+66,05-Jul-2026,11,Md Hasan,6,Slotted Channel 1 Inch,P-11,900
+67,12-Mar-2026,2,Md Imran,11,Gridwall Arms,P-3,1200
+68,10-Sep-2026,10,Md Masud,4,Slotted Angle 3 Feet,P-18,800
+69,25-Jan-2026,14,Md Alim,3,Gridwall Arms,P-3,800
+70,20-Mar-2026,3,Md Parvez,2,Gondola Upright,P-15,1500
+71,23-Mar-2026,5,Md Jamirul,1,Double Slot Arms,P-2,1500
+72,05-Aug-2026,14,Md Parvez,2,Double Slot Arms,P-2,1200
+73,02-Feb-2026,12,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,1100
+74,15-Jul-2026,8,Md Alim,3,Capsule Punch Back Panel,P-7,1200
+75,28-Aug-2026,6,Md Parvez,2,Gondola Shelf,P-16,1200
+76,09-May-2026,15,Md Imran,11,CNC Panel,P-6,1200
+77,06-Jan-2026,7,Md Rakib,5,Slotted Angle 4 Feet,P-19,1500
+78,28-Feb-2026,5,Md Sohel,9,Gondola Upright,P-15,1500
+79,02-Oct-2026,15,Md Mahmud,12,CNC Panel,P-6,1000
+80,25-Nov-2026,7,Md Rahim,7,Slotted Channel 2 Inch,P-12,1000
+81,27-Feb-2026,9,Md Rashed,10,Capsule Punch Back Panel,P-7,1000
+82,11-Aug-2026,2,Md Sohel,9,Double Slot Arms,P-2,900
+83,21-Aug-2026,1,Md Rakib,5,Gridwall Arms,P-3,800
+84,15-May-2026,5,Md Rashed,10,Slotted Channel 1 Inch,P-11,1200
+85,02-Apr-2026,11,Md Jamirul,1,Gondola Upright,P-15,1200
+86,24-Feb-2026,1,Md Rakib,5,Slotted Channel 1 Inch,P-11,1500
+87,02-Jun-2026,3,Md Masud,4,Slotted Tube 2 Inch,P-10,1500
+88,17-Sep-2026,6,Md Rakib,5,Gondola Shelf,P-16,1200
+89,12-Apr-2026,12,Md Sohel,9,Gridwall Arms,P-3,900
+90,11-Jul-2026,4,Md Hasan,6,Rivet Shelf Support,P-24,900
+91,04-Oct-2026,1,Md Mahmud,12,Capsule Punch Back Panel,P-7,1200
+92,01-Jan-2026,13,Md Rashed,10,Slotted Angle 3 Feet,P-18,1200
+93,15-Jun-2026,2,Md Sohel,9,Slotted Tube 2 Inch,P-10,1100
+94,10-Jan-2026,1,Md Imran,11,Middle Rack Shelf,P-14,800
+95,05-Jul-2026,13,Md Rahim,7,Slotted Angle 4 Feet,P-19,1000
+96,03-May-2026,13,Md Mahmud,12,Gondola Base,P-17,800
+97,04-May-2026,14,Md Rakib,5,Slotted Angle 5 Feet,P-20,1200
+98,10-Feb-2026,11,Md Rashed,10,Slotted Channel 2 Inch,P-12,800
+99,06-Sep-2026,11,Md Sohel,9,Slatwall Arms,P-4,800
+100,30-Sep-2026,13,Md Sohel,9,Slotted Tube 1 Inch,P-9,900
+101,07-Mar-2026,2,Md Alim,3,Middle Rack Frame,P-13,1500
+102,01-Sep-2026,15,Md Rakib,5,Slotted Angle 4 Feet,P-19,1200
+103,26-Mar-2026,4,Md Masud,4,Gondola Upright,P-15,1000
+104,28-Sep-2026,9,Md Rahim,7,Slotted Tube 1 Inch,P-9,1200
+105,05-Aug-2026,11,Md Hasan,6,Crossbar Arms,P-1,900
+106,04-Oct-2026,2,Md Alim,3,Middle Rack Frame,P-13,1500
+107,20-Dec-2026,4,Md Mahmud,12,Gridwall Arms,P-3,900
+108,09-Jun-2026,13,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1100
+109,10-Dec-2026,6,Md Jamirul,1,Double Slot Arms,P-2,1500
+110,11-Jul-2026,14,Md Rashed,10,Middle Rack Shelf,P-14,1100
+111,22-Sep-2026,2,Md Rahim,7,Gondola Shelf,P-16,1100
+112,03-Mar-2026,13,Md Mahmud,12,Slotted Tube 1 Inch,P-9,900
+113,26-Apr-2026,6,Md Jamirul,1,Rivet Shelf Support,P-24,800
+114,23-Jun-2026,13,Md Rahim,7,Crossbar Arms,P-1,800
+115,29-Oct-2026,13,Md Rashed,10,Gridwall Panel,P-8,1200
+116,28-Apr-2026,11,Md Parvez,2,Slotted Tube 2 Inch,P-10,1200
+117,23-Apr-2026,1,Md Rakib,5,Middle Rack Shelf,P-14,800
+118,06-Feb-2026,12,Md Rahim,7,Gridwall Arms,P-3,1500
+119,20-Nov-2026,6,Md Mahmud,12,Slotted Angle 5 Feet,P-20,800
+120,28-Apr-2026,3,Md Rakib,5,Slotted Tube 1 Inch,P-9,800
+121,17-Jan-2026,14,Md Sohel,9,Slotted Channel 2 Inch,P-12,1000
+122,06-Feb-2026,9,Md Sohel,9,Gondola Base,P-17,1200
+123,02-May-2026,2,Md Imran,11,Slotted Tube 1 Inch,P-9,1000
+124,09-Dec-2026,4,Md Imran,11,Gondola Shelf,P-16,1100
+125,20-Apr-2026,10,Md Mahmud,12,Double Slot Arms,P-2,1200
+126,09-Mar-2026,4,Md Imran,11,Gridwall Panel,P-8,1500
+127,20-Oct-2026,2,Md Hasan,6,Slotted Channel 1 Inch,P-11,1200
+128,31-Aug-2026,7,Md Rakib,5,Gondola Base,P-17,900
+129,31-Aug-2026,4,Md Kamal,8,Double Slot Arms,P-2,1100
+130,08-Apr-2026,13,Md Hasan,6,Slotted Angle 4 Feet,P-19,800
+131,19-Feb-2026,12,Md Rahim,7,Wall Mounted Arms,P-5,1500
+132,09-Aug-2026,11,Md Rashed,10,Gondola Upright,P-15,1000
+133,05-Aug-2026,9,Md Sohel,9,Wall Mounted Arms,P-5,1100
+134,28-Aug-2026,13,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1500
+135,28-Jan-2026,11,Md Kamal,8,Crossbar Arms,P-1,1500
+136,01-Dec-2026,11,Md Sohel,9,Gridwall Arms,P-3,1500
+137,20-Feb-2026,13,Md Sohel,9,Rivet Shelf 4 Feet,P-22,800
+138,26-Jul-2026,1,Md Rashed,10,Slotted Channel 1 Inch,P-11,1500
+139,23-Jun-2026,6,Md Kamal,8,Slotted Angle 4 Feet,P-19,800
+140,08-May-2026,4,Md Rashed,10,Wall Mounted Arms,P-5,900
+141,08-Apr-2026,3,Md Mahmud,12,Gondola Shelf,P-16,1200
+142,18-Aug-2026,1,Md Jamirul,1,Gridwall Panel,P-8,900
+143,05-Aug-2026,3,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,900
+144,23-May-2026,6,Md Kamal,8,Wall Mounted Arms,P-5,1100
+145,08-May-2026,15,Md Alim,3,Slotted Angle 4 Feet,P-19,800
+146,15-Aug-2026,11,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1200
+147,20-Feb-2026,9,Md Kamal,8,Middle Rack Frame,P-13,800
+148,30-Nov-2026,3,Md Jamirul,1,Crossbar Arms,P-1,1200
+149,08-Jan-2026,14,Md Sohel,9,Gridwall Panel,P-8,800
+150,02-May-2026,3,Md Rahim,7,Gondola Shelf,P-16,900
+151,28-Jul-2026,1,Md Rakib,5,Gridwall Panel,P-8,1100
+152,04-Sep-2026,15,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,900
+153,25-Jul-2026,14,Md Rahim,7,Gridwall Arms,P-3,800
+154,26-Mar-2026,6,Md Hasan,6,Gridwall Arms,P-3,1100
+155,02-Jan-2026,2,Md Sohel,9,Capsule Punch Back Panel,P-7,1100
+156,16-May-2026,8,Md Imran,11,Slotted Angle 5 Feet,P-20,1100
+157,27-May-2026,5,Md Imran,11,Gridwall Arms,P-3,1100
+158,23-Dec-2026,8,Md Imran,11,Middle Rack Frame,P-13,1500
+159,12-Oct-2026,1,Md Rashed,10,Rivet Shelf Support,P-24,1500
+160,07-Sep-2026,6,Md Alim,3,Middle Rack Frame,P-13,900
+161,08-Apr-2026,7,Md Hasan,6,Double Slot Arms,P-2,1000
+162,22-Apr-2026,13,Md Imran,11,Middle Rack Shelf,P-14,800
+163,24-Oct-2026,10,Md Rakib,5,Gondola Upright,P-15,1500
+164,05-Oct-2026,5,Md Masud,4,Rivet Shelf 4 Feet,P-22,800
+165,10-Jun-2026,15,Md Jamirul,1,Double Slot Arms,P-2,800
+166,26-Jan-2026,6,Md Rakib,5,Double Slot Arms,P-2,1200
+167,02-Sep-2026,12,Md Imran,11,Crossbar Arms,P-1,1200
+168,29-Sep-2026,10,Md Jamirul,1,Slotted Channel 1 Inch,P-11,900
+169,30-Jan-2026,4,Md Rakib,5,Middle Rack Frame,P-13,1200
+170,11-Feb-2026,7,Md Imran,11,CNC Panel,P-6,900
+171,05-Feb-2026,15,Md Hasan,6,Slotted Channel 1 Inch,P-11,1200
+172,04-Feb-2026,5,Md Mahmud,12,Middle Rack Shelf,P-14,1500
+173,01-May-2026,9,Md Kamal,8,Slotted Angle 4 Feet,P-19,1100
+174,03-Mar-2026,11,Md Hasan,6,Slotted Tube 1 Inch,P-9,1200
+175,07-May-2026,10,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1200
+176,01-Nov-2026,1,Md Imran,11,Rivet Shelf 3 Feet,P-21,800
+177,14-Nov-2026,14,Md Mahmud,12,Middle Rack Shelf,P-14,800
+178,03-Aug-2026,1,Md Mahmud,12,Slatwall Arms,P-4,1500
+179,26-Oct-2026,1,Md Sohel,9,Rivet Shelf 5 Feet,P-23,1200
+180,25-Sep-2026,15,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1000
+181,14-May-2026,11,Md Rahim,7,Slotted Angle 5 Feet,P-20,900
+182,09-Dec-2026,14,Md Rashed,10,Gondola Upright,P-15,1500
+183,10-Jun-2026,9,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+184,16-May-2026,1,Md Mahmud,12,Gondola Shelf,P-16,1100
+185,09-Mar-2026,8,Md Rahim,7,Capsule Punch Back Panel,P-7,1500
+186,27-Nov-2026,4,Md Mahmud,12,Capsule Punch Back Panel,P-7,1000
+187,23-Aug-2026,14,Md Mahmud,12,Gridwall Arms,P-3,1000
+188,07-Feb-2026,2,Md Imran,11,Gridwall Arms,P-3,800
+189,23-Aug-2026,2,Md Rashed,10,Capsule Punch Back Panel,P-7,1200
+190,16-Oct-2026,9,Md Alim,3,Slotted Angle 4 Feet,P-19,800
+191,07-Feb-2026,2,Md Imran,11,Rivet Shelf Support,P-24,1200
+192,20-Apr-2026,2,Md Rahim,7,Gondola Base,P-17,1200
+193,16-May-2026,5,Md Jamirul,1,Wall Mounted Arms,P-5,900
+194,28-Jun-2026,2,Md Rakib,5,Rivet Shelf 4 Feet,P-22,800
+195,06-May-2026,5,Md Imran,11,Wall Mounted Arms,P-5,1000
+196,26-May-2026,14,Md Rahim,7,Capsule Punch Back Panel,P-7,900
+197,13-Aug-2026,10,Md Rashed,10,Gondola Upright,P-15,1200
+198,27-Dec-2026,11,Md Mahmud,12,Wall Mounted Arms,P-5,1000
+199,10-Nov-2026,4,Md Imran,11,Rivet Shelf 3 Feet,P-21,1500
+200,28-Sep-2026,13,Md Imran,11,Slotted Tube 2 Inch,P-10,800
+201,08-Dec-2026,7,Md Masud,4,Rivet Shelf 5 Feet,P-23,1200
+202,03-Jun-2026,9,Md Jamirul,1,Wall Mounted Arms,P-5,1500
+203,23-Feb-2026,10,Md Parvez,2,Capsule Punch Back Panel,P-7,900
+204,16-May-2026,13,Md Alim,3,Slotted Angle 3 Feet,P-18,800
+205,24-Feb-2026,2,Md Rakib,5,Rivet Shelf Support,P-24,1500
+206,11-Oct-2026,14,Md Alim,3,Rivet Shelf 3 Feet,P-21,900
+207,20-May-2026,2,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+208,06-Nov-2026,1,Md Alim,3,CNC Panel,P-6,900
+209,25-Jun-2026,4,Md Alim,3,Gridwall Arms,P-3,900
+210,18-Dec-2026,9,Md Imran,11,Gondola Base,P-17,1500
+211,16-May-2026,12,Md Rakib,5,Slotted Tube 2 Inch,P-10,1200
+212,08-Sep-2026,13,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1000
+213,27-Jan-2026,11,Md Parvez,2,Gridwall Panel,P-8,800
+214,21-Nov-2026,2,Md Rashed,10,Slotted Tube 2 Inch,P-10,1100
+215,22-May-2026,5,Md Kamal,8,Slotted Angle 4 Feet,P-19,800
+216,02-Jan-2026,8,Md Hasan,6,Double Slot Arms,P-2,1000
+217,08-Mar-2026,4,Md Hasan,6,Slotted Channel 2 Inch,P-12,1500
+218,15-May-2026,3,Md Rashed,10,Rivet Shelf 4 Feet,P-22,900
+219,15-Aug-2026,1,Md Alim,3,Rivet Shelf 5 Feet,P-23,1200
+220,28-Dec-2026,12,Md Rahim,7,Gondola Upright,P-15,1100
+221,15-Oct-2026,13,Md Hasan,6,Middle Rack Shelf,P-14,800
+222,27-Feb-2026,4,Md Rashed,10,Slotted Channel 1 Inch,P-11,800
+223,20-Dec-2026,9,Md Parvez,2,Rivet Shelf 4 Feet,P-22,900
+224,07-Oct-2026,10,Md Hasan,6,Capsule Punch Back Panel,P-7,800
+225,09-Jul-2026,1,Md Jamirul,1,Rivet Shelf Support,P-24,1200
+226,10-Oct-2026,15,Md Rakib,5,Gondola Upright,P-15,900
+227,09-Aug-2026,3,Md Kamal,8,Rivet Shelf 5 Feet,P-23,900
+228,22-Jan-2026,7,Md Imran,11,Slotted Channel 2 Inch,P-12,1000
+229,06-Jul-2026,5,Md Rakib,5,Gondola Shelf,P-16,800
+230,03-Jul-2026,2,Md Alim,3,Gridwall Panel,P-8,900
+231,16-Dec-2026,2,Md Rakib,5,Slotted Tube 2 Inch,P-10,900
+232,08-Dec-2026,7,Md Sohel,9,CNC Panel,P-6,800
+233,01-Jul-2026,3,Md Alim,3,Gondola Upright,P-15,1200
+234,28-Jul-2026,4,Md Rakib,5,Slotted Channel 2 Inch,P-12,1200
+235,21-Mar-2026,1,Md Mahmud,12,Slotted Angle 5 Feet,P-20,900
+236,25-Mar-2026,4,Md Kamal,8,Double Slot Arms,P-2,900
+237,31-Jul-2026,4,Md Imran,11,Gondola Base,P-17,800
+238,02-Apr-2026,14,Md Masud,4,Gondola Upright,P-15,1500
+239,20-Jun-2026,14,Md Mahmud,12,Gridwall Arms,P-3,1100
+240,09-Dec-2026,4,Md Masud,4,CNC Panel,P-6,1500
+241,08-May-2026,2,Md Rashed,10,Middle Rack Shelf,P-14,1000
+242,23-Mar-2026,13,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1500
+243,25-Feb-2026,1,Md Mahmud,12,Rivet Shelf Support,P-24,1100
+244,20-Jan-2026,9,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1100
+245,24-Apr-2026,8,Md Imran,11,Rivet Shelf 5 Feet,P-23,900
+246,24-Aug-2026,7,Md Rakib,5,Middle Rack Shelf,P-14,1000
+247,06-Jun-2026,15,Md Imran,11,Rivet Shelf 4 Feet,P-22,900
+248,25-Apr-2026,9,Md Mahmud,12,CNC Panel,P-6,800
+249,04-Dec-2026,1,Md Alim,3,Rivet Shelf 4 Feet,P-22,900
+250,24-Jul-2026,9,Md Rahim,7,Rivet Shelf 4 Feet,P-22,1000
+251,23-May-2026,13,Md Alim,3,Rivet Shelf 4 Feet,P-22,800
+252,23-May-2026,5,Md Masud,4,Rivet Shelf 4 Feet,P-22,1000
+253,25-Nov-2026,7,Md Imran,11,Capsule Punch Back Panel,P-7,1200
+254,24-Jul-2026,9,Md Alim,3,Gondola Upright,P-15,1500
+255,02-Oct-2026,12,Md Alim,3,Gondola Shelf,P-16,1000
+256,15-Jan-2026,15,Md Mahmud,12,Gridwall Panel,P-8,800
+257,14-May-2026,13,Md Rahim,7,CNC Panel,P-6,900
+258,25-Oct-2026,4,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1000
+259,20-Jan-2026,6,Md Kamal,8,Gondola Shelf,P-16,800
+260,02-Nov-2026,11,Md Mahmud,12,Middle Rack Frame,P-13,1100
+261,26-Jun-2026,9,Md Jamirul,1,Gondola Base,P-17,1500
+262,10-Jun-2026,13,Md Rakib,5,Middle Rack Shelf,P-14,1100
+263,07-Nov-2026,1,Md Imran,11,Crossbar Arms,P-1,1200
+264,01-Mar-2026,5,Md Parvez,2,Slotted Channel 1 Inch,P-11,1100
+265,23-Oct-2026,13,Md Rashed,10,Capsule Punch Back Panel,P-7,900
+266,11-May-2026,3,Md Parvez,2,Slotted Channel 2 Inch,P-12,800
+267,29-Dec-2026,5,Md Rakib,5,Gondola Base,P-17,1100
+268,01-Jan-2026,2,Md Hasan,6,Slotted Angle 5 Feet,P-20,1200
+269,03-Oct-2026,8,Md Hasan,6,Slotted Channel 1 Inch,P-11,1500
+270,10-Dec-2026,2,Md Rahim,7,Middle Rack Shelf,P-14,900
+271,06-Jul-2026,1,Md Imran,11,Rivet Shelf Support,P-24,1100
+272,05-Feb-2026,9,Md Hasan,6,Gondola Base,P-17,1500
+273,19-Jun-2026,8,Md Jamirul,1,Gridwall Panel,P-8,1200
+274,10-Jun-2026,11,Md Rakib,5,Gondola Shelf,P-16,1500
+275,05-Mar-2026,8,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1500
+276,03-Jun-2026,12,Md Kamal,8,Slotted Channel 2 Inch,P-12,1200
+277,08-Jun-2026,5,Md Kamal,8,Rivet Shelf 3 Feet,P-21,1500
+278,29-Jul-2026,12,Md Mahmud,12,Crossbar Arms,P-1,1000
+279,26-Jul-2026,2,Md Jamirul,1,Gondola Shelf,P-16,1500
+280,01-Jun-2026,1,Md Masud,4,Crossbar Arms,P-1,1200
+281,07-Mar-2026,9,Md Imran,11,Crossbar Arms,P-1,900
+282,04-Aug-2026,11,Md Imran,11,Gondola Base,P-17,1500
+283,14-Jul-2026,10,Md Rakib,5,Wall Mounted Arms,P-5,1500
+284,31-Mar-2026,10,Md Sohel,9,Wall Mounted Arms,P-5,1200
+285,19-Oct-2026,8,Md Kamal,8,Crossbar Arms,P-1,1000
+286,27-Jul-2026,9,Md Kamal,8,Slotted Angle 4 Feet,P-19,1200
+287,01-Jan-2026,8,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1000
+288,27-May-2026,1,Md Kamal,8,Gridwall Arms,P-3,900
+289,09-Aug-2026,6,Md Jamirul,1,Wall Mounted Arms,P-5,1200
+290,07-Nov-2026,13,Md Mahmud,12,Slotted Angle 3 Feet,P-18,1500
+291,14-Jun-2026,2,Md Rahim,7,Slotted Channel 2 Inch,P-12,1100
+292,15-Aug-2026,4,Md Imran,11,Rivet Shelf 5 Feet,P-23,1100
+293,12-Dec-2026,11,Md Hasan,6,Wall Mounted Arms,P-5,900
+294,19-Sep-2026,13,Md Masud,4,Slotted Channel 1 Inch,P-11,1100
+295,28-Mar-2026,5,Md Rakib,5,Slotted Channel 2 Inch,P-12,1500
+296,13-Feb-2026,2,Md Masud,4,Crossbar Arms,P-1,1000
+297,21-Sep-2026,9,Md Rashed,10,Wall Mounted Arms,P-5,1500
+298,21-Nov-2026,14,Md Hasan,6,Middle Rack Shelf,P-14,1200
+299,21-Jun-2026,12,Md Kamal,8,CNC Panel,P-6,800
+300,01-May-2026,15,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1500
+301,08-Jun-2026,5,Md Jamirul,1,Slotted Tube 1 Inch,P-9,900
+302,12-Apr-2026,4,Md Mahmud,12,Double Slot Arms,P-2,900
+303,13-Jan-2026,11,Md Masud,4,Rivet Shelf 5 Feet,P-23,800
+304,06-May-2026,12,Md Masud,4,Gridwall Panel,P-8,1100
+305,09-Nov-2026,9,Md Parvez,2,Slotted Tube 2 Inch,P-10,800
+306,22-Aug-2026,10,Md Imran,11,Capsule Punch Back Panel,P-7,1100
+307,19-Nov-2026,12,Md Alim,3,Slatwall Arms,P-4,1200
+308,10-Apr-2026,9,Md Parvez,2,Gridwall Panel,P-8,1500
+309,23-Dec-2026,12,Md Parvez,2,CNC Panel,P-6,1100
+310,11-Sep-2026,4,Md Imran,11,Slotted Tube 1 Inch,P-9,1100
+311,05-May-2026,1,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+312,02-Dec-2026,2,Md Rakib,5,Gondola Upright,P-15,1500
+313,03-Jan-2026,8,Md Parvez,2,Slotted Channel 1 Inch,P-11,800
+314,06-Aug-2026,12,Md Hasan,6,Gondola Base,P-17,900
+315,01-Apr-2026,15,Md Sohel,9,Slotted Angle 3 Feet,P-18,1500
+316,23-Sep-2026,14,Md Parvez,2,Slatwall Arms,P-4,1100
+317,26-Jan-2026,8,Md Rahim,7,Rivet Shelf Support,P-24,1200
+318,08-May-2026,11,Md Rashed,10,Slotted Channel 2 Inch,P-12,800
+319,22-Aug-2026,4,Md Rahim,7,Slotted Channel 2 Inch,P-12,900
+320,26-Aug-2026,9,Md Rakib,5,Slotted Channel 1 Inch,P-11,1500
+321,29-Sep-2026,3,Md Rahim,7,Gridwall Arms,P-3,1200
+322,01-Nov-2026,7,Md Alim,3,Slotted Angle 4 Feet,P-19,1000
+323,15-Aug-2026,12,Md Masud,4,Rivet Shelf 3 Feet,P-21,1200
+324,16-Sep-2026,6,Md Alim,3,Slotted Angle 3 Feet,P-18,1100
+325,08-Oct-2026,8,Md Parvez,2,Slotted Channel 1 Inch,P-11,1100
+326,23-Mar-2026,10,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1500
+327,01-Sep-2026,3,Md Masud,4,Crossbar Arms,P-1,1100
+328,13-May-2026,13,Md Jamirul,1,Slotted Angle 4 Feet,P-19,900
+329,23-Nov-2026,4,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+330,24-Sep-2026,14,Md Sohel,9,Slotted Channel 1 Inch,P-11,1100
+331,17-Nov-2026,15,Md Kamal,8,Gridwall Panel,P-8,900
+332,21-May-2026,10,Md Kamal,8,Slotted Channel 2 Inch,P-12,1100
+333,09-Feb-2026,11,Md Rakib,5,Rivet Shelf Support,P-24,1500
+334,27-May-2026,15,Md Kamal,8,Double Slot Arms,P-2,900
+335,20-May-2026,3,Md Rahim,7,Middle Rack Frame,P-13,1000
+336,13-Jun-2026,13,Md Alim,3,Gondola Base,P-17,1200
+337,11-Feb-2026,15,Md Masud,4,Slotted Channel 1 Inch,P-11,900
+338,19-Mar-2026,15,Md Parvez,2,Slatwall Arms,P-4,900
+339,16-Jul-2026,4,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1500
+340,20-Mar-2026,5,Md Masud,4,Slotted Tube 2 Inch,P-10,1500
+341,20-Apr-2026,7,Md Rakib,5,Middle Rack Shelf,P-14,800
+342,01-Aug-2026,11,Md Imran,11,Rivet Shelf Support,P-24,1100
+343,19-Jun-2026,5,Md Parvez,2,Gondola Shelf,P-16,1200
+344,27-Aug-2026,5,Md Masud,4,Gondola Shelf,P-16,1100
+345,01-Feb-2026,2,Md Rakib,5,Slotted Channel 1 Inch,P-11,900
+346,04-Aug-2026,2,Md Imran,11,Slotted Angle 4 Feet,P-19,1100
+347,27-Oct-2026,13,Md Rahim,7,Slotted Channel 1 Inch,P-11,1500
+348,11-Jan-2026,2,Md Jamirul,1,Gondola Upright,P-15,1200
+349,14-Jul-2026,11,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1100
+350,04-Jan-2026,2,Md Rakib,5,Middle Rack Frame,P-13,1000
+351,02-Jun-2026,12,Md Sohel,9,Gridwall Panel,P-8,1100
+352,03-Aug-2026,13,Md Mahmud,12,Gondola Base,P-17,1200
+353,07-Oct-2026,8,Md Mahmud,12,CNC Panel,P-6,1200
+354,23-Apr-2026,14,Md Hasan,6,Capsule Punch Back Panel,P-7,1100
+355,23-Apr-2026,7,Md Imran,11,Rivet Shelf 5 Feet,P-23,1000
+356,12-Aug-2026,7,Md Parvez,2,Slotted Angle 3 Feet,P-18,1100
+357,15-Jan-2026,3,Md Rakib,5,Middle Rack Shelf,P-14,1100
+358,22-Jun-2026,13,Md Parvez,2,Capsule Punch Back Panel,P-7,1500
+359,14-Dec-2026,11,Md Imran,11,Slotted Channel 2 Inch,P-12,1100
+360,26-Mar-2026,11,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1100
+361,07-Mar-2026,12,Md Rashed,10,Wall Mounted Arms,P-5,1200
+362,01-Oct-2026,5,Md Hasan,6,Rivet Shelf 4 Feet,P-22,800
+363,21-Jul-2026,11,Md Hasan,6,Wall Mounted Arms,P-5,1200
+364,16-Oct-2026,8,Md Alim,3,Gridwall Arms,P-3,1500
+365,14-Jan-2026,9,Md Hasan,6,Slotted Channel 1 Inch,P-11,800
+366,26-Nov-2026,7,Md Masud,4,Rivet Shelf 4 Feet,P-22,1100
+367,11-Mar-2026,10,Md Kamal,8,Gondola Upright,P-15,1100
+368,04-Apr-2026,10,Md Mahmud,12,Capsule Punch Back Panel,P-7,800
+369,14-May-2026,5,Md Imran,11,Rivet Shelf Support,P-24,1100
+370,17-Jun-2026,7,Md Mahmud,12,Slotted Angle 5 Feet,P-20,900
+371,21-Aug-2026,4,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1000
+372,22-Jun-2026,7,Md Jamirul,1,CNC Panel,P-6,1100
+373,23-May-2026,15,Md Masud,4,Slotted Tube 1 Inch,P-9,1100
+374,10-May-2026,6,Md Masud,4,CNC Panel,P-6,800
+375,29-Aug-2026,6,Md Rakib,5,Gondola Base,P-17,800
+376,04-Oct-2026,2,Md Parvez,2,Rivet Shelf 3 Feet,P-21,800
+377,29-Jun-2026,5,Md Masud,4,Rivet Shelf 3 Feet,P-21,900
+378,29-Nov-2026,14,Md Imran,11,Rivet Shelf 4 Feet,P-22,800
+379,30-Nov-2026,15,Md Parvez,2,Rivet Shelf 3 Feet,P-21,800
+380,16-Jan-2026,6,Md Rahim,7,CNC Panel,P-6,900
+381,13-Apr-2026,13,Md Sohel,9,Gondola Base,P-17,800
+382,15-Nov-2026,10,Md Rashed,10,Double Slot Arms,P-2,900
+383,03-May-2026,8,Md Imran,11,Slotted Channel 2 Inch,P-12,900
+384,31-Aug-2026,15,Md Parvez,2,Slotted Angle 4 Feet,P-19,1500
+385,28-Feb-2026,3,Md Kamal,8,CNC Panel,P-6,1200
+386,22-Apr-2026,3,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+387,25-Dec-2026,14,Md Masud,4,Rivet Shelf 5 Feet,P-23,1000
+388,08-Jul-2026,9,Md Alim,3,Middle Rack Frame,P-13,900
+389,07-Nov-2026,8,Md Masud,4,Gondola Shelf,P-16,1200
+390,28-Feb-2026,2,Md Masud,4,Slotted Tube 1 Inch,P-9,900
+391,09-Jun-2026,11,Md Sohel,9,Gondola Shelf,P-16,800
+392,24-Oct-2026,14,Md Rashed,10,Slotted Tube 1 Inch,P-9,800
+393,09-Jun-2026,7,Md Alim,3,Rivet Shelf 5 Feet,P-23,1200
+394,13-Dec-2026,10,Md Rashed,10,Slotted Channel 1 Inch,P-11,1100
+395,23-Jul-2026,5,Md Kamal,8,Slotted Angle 3 Feet,P-18,1500
+396,12-Apr-2026,9,Md Parvez,2,Slotted Tube 1 Inch,P-9,800
+397,31-Oct-2026,9,Md Kamal,8,Gondola Base,P-17,1500
+398,18-Nov-2026,1,Md Masud,4,Slotted Channel 2 Inch,P-12,900
+399,22-Feb-2026,1,Md Jamirul,1,Gridwall Arms,P-3,1500
+400,04-Jun-2026,6,Md Hasan,6,Middle Rack Shelf,P-14,1500
+401,04-Nov-2026,12,Md Hasan,6,Wall Mounted Arms,P-5,800
+402,17-Oct-2026,9,Md Masud,4,Slatwall Arms,P-4,800
+403,27-Jun-2026,5,Md Rakib,5,Gondola Upright,P-15,1200
+404,08-Aug-2026,3,Md Alim,3,Capsule Punch Back Panel,P-7,1500
+405,09-Jul-2026,10,Md Mahmud,12,Crossbar Arms,P-1,800
+406,17-Sep-2026,10,Md Alim,3,Slotted Angle 4 Feet,P-19,1500
+407,24-Jun-2026,10,Md Rahim,7,Gridwall Arms,P-3,800
+408,04-Aug-2026,14,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1100
+409,24-Feb-2026,8,Md Kamal,8,Middle Rack Shelf,P-14,1100
+410,05-Jul-2026,15,Md Hasan,6,Gondola Upright,P-15,1500
+411,24-Aug-2026,4,Md Imran,11,Middle Rack Shelf,P-14,1500
+412,20-Mar-2026,5,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1100
+413,01-Apr-2026,13,Md Rashed,10,Slotted Angle 5 Feet,P-20,1500
+414,25-Sep-2026,10,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1500
+415,19-May-2026,15,Md Rahim,7,Gridwall Arms,P-3,1200
+416,03-Oct-2026,10,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1100
+417,27-Aug-2026,1,Md Hasan,6,CNC Panel,P-6,1100
+418,31-Oct-2026,5,Md Rakib,5,Gondola Upright,P-15,1000
+419,15-Jun-2026,8,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+420,14-Feb-2026,15,Md Rakib,5,Slatwall Arms,P-4,1000
+421,19-Aug-2026,2,Md Rakib,5,Gridwall Panel,P-8,900
+422,26-Aug-2026,3,Md Mahmud,12,Slatwall Arms,P-4,1200
+423,09-Nov-2026,7,Md Masud,4,Slotted Angle 5 Feet,P-20,1500
+424,14-Jul-2026,14,Md Sohel,9,Slotted Angle 4 Feet,P-19,1000
+425,15-Jan-2026,1,Md Parvez,2,Middle Rack Shelf,P-14,1100
+426,16-Jun-2026,14,Md Rakib,5,Rivet Shelf 4 Feet,P-22,900
+427,07-Sep-2026,14,Md Mahmud,12,Rivet Shelf Support,P-24,900
+428,01-Jul-2026,8,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1000
+429,24-Jun-2026,9,Md Rahim,7,Double Slot Arms,P-2,1000
+430,02-Nov-2026,15,Md Alim,3,Double Slot Arms,P-2,1500
+431,22-May-2026,2,Md Kamal,8,Slotted Channel 1 Inch,P-11,1200
+432,06-Jan-2026,9,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1200
+433,08-Apr-2026,1,Md Imran,11,Crossbar Arms,P-1,800
+434,04-May-2026,3,Md Masud,4,Crossbar Arms,P-1,1500
+435,28-Jul-2026,9,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1100
+436,12-Oct-2026,14,Md Sohel,9,Crossbar Arms,P-1,900
+437,20-Dec-2026,9,Md Alim,3,Rivet Shelf 4 Feet,P-22,1100
+438,27-Nov-2026,5,Md Masud,4,Double Slot Arms,P-2,1500
+439,09-Sep-2026,5,Md Alim,3,Gridwall Arms,P-3,1100
+440,09-Jan-2026,3,Md Alim,3,Slatwall Arms,P-4,800
+441,31-May-2026,6,Md Sohel,9,CNC Panel,P-6,900
+442,27-Jul-2026,5,Md Mahmud,12,Slatwall Arms,P-4,1500
+443,05-May-2026,12,Md Alim,3,Slotted Channel 2 Inch,P-12,1000
+444,06-Dec-2026,9,Md Rashed,10,Wall Mounted Arms,P-5,1200
+445,08-Jul-2026,10,Md Imran,11,Slotted Angle 4 Feet,P-19,1100
+446,11-Oct-2026,5,Md Imran,11,Slatwall Arms,P-4,1200
+447,26-Jun-2026,11,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1100
+448,09-Oct-2026,7,Md Rahim,7,Rivet Shelf Support,P-24,1000
+449,30-Jun-2026,10,Md Masud,4,Slotted Channel 2 Inch,P-12,1500
+450,21-Aug-2026,9,Md Mahmud,12,Capsule Punch Back Panel,P-7,1000
+451,06-Jun-2026,6,Md Alim,3,Slatwall Arms,P-4,1000
+452,29-Apr-2026,6,Md Sohel,9,Gondola Upright,P-15,800
+453,09-Apr-2026,1,Md Alim,3,Gondola Upright,P-15,1000
+454,03-Mar-2026,4,Md Mahmud,12,Rivet Shelf Support,P-24,1500
+455,02-Oct-2026,9,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1500
+456,05-Apr-2026,12,Md Masud,4,Rivet Shelf 5 Feet,P-23,900
+457,21-Apr-2026,8,Md Imran,11,Gridwall Panel,P-8,1500
+458,05-Sep-2026,1,Md Sohel,9,Gondola Base,P-17,1000
+459,29-Oct-2026,1,Md Hasan,6,Gondola Base,P-17,1200
+460,02-Nov-2026,10,Md Imran,11,Slotted Channel 2 Inch,P-12,1000
+461,21-Feb-2026,1,Md Sohel,9,Gondola Base,P-17,900
+462,01-Jun-2026,9,Md Rahim,7,Slotted Angle 5 Feet,P-20,900
+463,04-Jul-2026,13,Md Jamirul,1,Crossbar Arms,P-1,900
+464,04-Jun-2026,6,Md Hasan,6,Middle Rack Shelf,P-14,800
+465,29-Dec-2026,8,Md Rashed,10,Rivet Shelf Support,P-24,1200
+466,06-Mar-2026,5,Md Sohel,9,Capsule Punch Back Panel,P-7,1000
+467,24-Jan-2026,13,Md Parvez,2,Double Slot Arms,P-2,800
+468,11-Oct-2026,14,Md Rahim,7,Capsule Punch Back Panel,P-7,1000
+469,24-Dec-2026,15,Md Jamirul,1,Double Slot Arms,P-2,900
+470,23-Nov-2026,12,Md Imran,11,Crossbar Arms,P-1,1100
+471,22-Feb-2026,13,Md Parvez,2,Slatwall Arms,P-4,800
+472,21-Oct-2026,5,Md Imran,11,Middle Rack Shelf,P-14,1000
+473,29-Aug-2026,15,Md Alim,3,Slotted Tube 1 Inch,P-9,1100
+474,14-Aug-2026,13,Md Hasan,6,Gridwall Arms,P-3,1000
+475,05-Apr-2026,9,Md Jamirul,1,Slotted Tube 2 Inch,P-10,800
+476,10-May-2026,10,Md Mahmud,12,Slatwall Arms,P-4,1100
+477,28-Feb-2026,14,Md Rahim,7,Slotted Tube 1 Inch,P-9,800
+478,25-Jul-2026,4,Md Mahmud,12,Gondola Base,P-17,1100
+479,07-Feb-2026,6,Md Imran,11,Crossbar Arms,P-1,1200
+480,19-Nov-2026,7,Md Rashed,10,Crossbar Arms,P-1,1500
+481,28-Jan-2026,9,Md Jamirul,1,Slotted Angle 3 Feet,P-18,900
+482,18-Mar-2026,14,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1200
+483,05-Jun-2026,1,Md Jamirul,1,Slotted Channel 2 Inch,P-12,800
+484,08-May-2026,1,Md Masud,4,Gridwall Panel,P-8,800
+485,13-Oct-2026,9,Md Jamirul,1,Crossbar Arms,P-1,1100
+486,07-Nov-2026,8,Md Masud,4,Gondola Base,P-17,1200
+487,13-Nov-2026,2,Md Kamal,8,Capsule Punch Back Panel,P-7,900
+488,25-Sep-2026,14,Md Rashed,10,Slotted Channel 2 Inch,P-12,1100
+489,19-Aug-2026,12,Md Rakib,5,Slotted Angle 5 Feet,P-20,1100
+490,02-Jun-2026,5,Md Parvez,2,Double Slot Arms,P-2,1200
+491,08-Aug-2026,5,Md Alim,3,Slotted Angle 5 Feet,P-20,1000
+492,19-Oct-2026,4,Md Kamal,8,Middle Rack Shelf,P-14,1200
+493,31-Jan-2026,8,Md Hasan,6,Rivet Shelf Support,P-24,1200
+494,20-Feb-2026,8,Md Rakib,5,Rivet Shelf 4 Feet,P-22,900
+495,17-Nov-2026,11,Md Kamal,8,Slotted Tube 1 Inch,P-9,900
+496,16-May-2026,9,Md Imran,11,Slotted Channel 1 Inch,P-11,1500
+497,11-Feb-2026,14,Md Parvez,2,Slotted Angle 3 Feet,P-18,900
+498,03-May-2026,1,Md Rakib,5,Gondola Shelf,P-16,900
+499,10-Oct-2026,5,Md Masud,4,Gondola Upright,P-15,800
+500,22-Mar-2026,14,Md Rakib,5,Slotted Angle 4 Feet,P-19,800
+501,29-Jul-2026,11,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+502,19-Dec-2026,9,Md Masud,4,Middle Rack Shelf,P-14,1200
+503,29-Aug-2026,8,Md Rahim,7,Slotted Channel 2 Inch,P-12,1000
+504,17-Jan-2026,1,Md Masud,4,Slotted Channel 1 Inch,P-11,900
+505,28-May-2026,11,Md Imran,11,Gridwall Arms,P-3,1500
+506,25-May-2026,9,Md Jamirul,1,Capsule Punch Back Panel,P-7,1500
+507,21-Aug-2026,7,Md Rakib,5,Gondola Base,P-17,800
+508,18-Dec-2026,2,Md Rashed,10,Rivet Shelf 5 Feet,P-23,900
+509,16-May-2026,12,Md Rakib,5,Slotted Channel 2 Inch,P-12,1500
+510,29-Oct-2026,14,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1500
+511,12-Apr-2026,11,Md Parvez,2,Capsule Punch Back Panel,P-7,1100
+512,28-Feb-2026,1,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1200
+513,26-Apr-2026,10,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1500
+514,18-Mar-2026,11,Md Kamal,8,Rivet Shelf Support,P-24,1000
+515,14-Mar-2026,1,Md Rahim,7,Middle Rack Shelf,P-14,800
+516,31-Jan-2026,6,Md Mahmud,12,Gondola Shelf,P-16,900
+517,07-Jun-2026,5,Md Rakib,5,Slotted Channel 1 Inch,P-11,1200
+518,19-Oct-2026,14,Md Masud,4,Slotted Tube 2 Inch,P-10,1000
+519,13-Aug-2026,13,Md Hasan,6,Slotted Channel 2 Inch,P-12,800
+520,28-Aug-2026,9,Md Alim,3,Middle Rack Frame,P-13,1500
+521,05-Jun-2026,14,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1500
+522,26-Jul-2026,1,Md Rakib,5,Capsule Punch Back Panel,P-7,1000
+523,14-Sep-2026,13,Md Kamal,8,Gridwall Panel,P-8,1200
+524,10-Sep-2026,1,Md Rashed,10,Crossbar Arms,P-1,1100
+525,11-Feb-2026,9,Md Mahmud,12,Double Slot Arms,P-2,1200
+526,21-Jan-2026,8,Md Alim,3,Middle Rack Shelf,P-14,1100
+527,15-Jun-2026,10,Md Imran,11,Rivet Shelf 5 Feet,P-23,1200
+528,09-May-2026,4,Md Rahim,7,Middle Rack Frame,P-13,800
+529,16-Feb-2026,13,Md Rashed,10,Slotted Tube 1 Inch,P-9,900
+530,12-Dec-2026,1,Md Masud,4,Slotted Channel 2 Inch,P-12,1200
+531,28-Oct-2026,4,Md Rahim,7,Slotted Tube 1 Inch,P-9,800
+532,11-Dec-2026,11,Md Rahim,7,Slotted Channel 1 Inch,P-11,1000
+533,23-Oct-2026,8,Md Parvez,2,Rivet Shelf Support,P-24,800
+534,31-Mar-2026,9,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1100
+535,23-Sep-2026,14,Md Rahim,7,Gondola Base,P-17,1500
+536,15-Aug-2026,11,Md Hasan,6,Slotted Channel 2 Inch,P-12,1000
+537,03-Apr-2026,5,Md Alim,3,Slotted Channel 1 Inch,P-11,1200
+538,12-Aug-2026,2,Md Hasan,6,Middle Rack Frame,P-13,1500
+539,09-Sep-2026,14,Md Masud,4,Slotted Tube 1 Inch,P-9,800
+540,29-Aug-2026,12,Md Masud,4,Rivet Shelf 4 Feet,P-22,1000
+541,29-Jul-2026,11,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1000
+542,14-Jun-2026,12,Md Kamal,8,Slotted Tube 2 Inch,P-10,1500
+543,23-Feb-2026,4,Md Parvez,2,Gondola Shelf,P-16,900
+544,18-Jun-2026,1,Md Imran,11,Gridwall Arms,P-3,1100
+545,22-Dec-2026,15,Md Kamal,8,Gridwall Panel,P-8,1100
+546,28-May-2026,14,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,1500
+547,25-Jul-2026,7,Md Rashed,10,CNC Panel,P-6,1200
+548,19-Jan-2026,1,Md Rahim,7,Capsule Punch Back Panel,P-7,1100
+549,15-Feb-2026,11,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1000
+550,10-May-2026,11,Md Imran,11,Rivet Shelf 4 Feet,P-22,1000
+551,01-Mar-2026,8,Md Imran,11,Crossbar Arms,P-1,1100
+552,21-Sep-2026,6,Md Alim,3,Gridwall Arms,P-3,800
+553,03-Dec-2026,10,Md Mahmud,12,Double Slot Arms,P-2,1200
+554,25-Aug-2026,14,Md Masud,4,Slotted Angle 3 Feet,P-18,1100
+555,28-Jan-2026,1,Md Imran,11,Slotted Angle 5 Feet,P-20,900
+556,23-Sep-2026,10,Md Sohel,9,Wall Mounted Arms,P-5,1000
+557,15-Nov-2026,6,Md Imran,11,Middle Rack Shelf,P-14,1100
+558,17-Nov-2026,12,Md Rahim,7,Double Slot Arms,P-2,1100
+559,27-Jan-2026,15,Md Mahmud,12,Wall Mounted Arms,P-5,900
+560,17-May-2026,13,Md Mahmud,12,Middle Rack Shelf,P-14,1200
+561,09-Mar-2026,14,Md Hasan,6,Gridwall Arms,P-3,1000
+562,13-Aug-2026,3,Md Hasan,6,Gridwall Arms,P-3,1500
+563,06-Sep-2026,9,Md Alim,3,Rivet Shelf 3 Feet,P-21,800
+564,15-Jan-2026,4,Md Parvez,2,Wall Mounted Arms,P-5,1500
+565,08-Nov-2026,15,Md Rakib,5,Gondola Shelf,P-16,900
+566,30-Dec-2026,11,Md Alim,3,Slotted Tube 1 Inch,P-9,900
+567,09-Jun-2026,6,Md Sohel,9,Gridwall Arms,P-3,1200
+568,08-Jan-2026,3,Md Rahim,7,CNC Panel,P-6,1200
+569,28-Jul-2026,9,Md Rahim,7,Middle Rack Frame,P-13,800
+570,26-Apr-2026,5,Md Parvez,2,Crossbar Arms,P-1,800
+571,25-Aug-2026,8,Md Masud,4,Middle Rack Frame,P-13,800
+572,28-Nov-2026,15,Md Hasan,6,Rivet Shelf 5 Feet,P-23,900
+573,13-Sep-2026,12,Md Rashed,10,Slotted Angle 3 Feet,P-18,1500
+574,30-May-2026,15,Md Hasan,6,Double Slot Arms,P-2,1200
+575,28-Dec-2026,13,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1000
+576,01-Aug-2026,1,Md Imran,11,Rivet Shelf Support,P-24,1100
+577,30-Aug-2026,14,Md Jamirul,1,Middle Rack Frame,P-13,900
+578,22-Aug-2026,15,Md Mahmud,12,Gondola Base,P-17,1200
+579,16-Mar-2026,3,Md Masud,4,Wall Mounted Arms,P-5,1100
+580,08-Apr-2026,1,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1200
+581,18-Sep-2026,14,Md Alim,3,Slotted Angle 3 Feet,P-18,1500
+582,11-Mar-2026,4,Md Mahmud,12,Middle Rack Shelf,P-14,800
+583,22-May-2026,2,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1100
+584,24-Jun-2026,2,Md Jamirul,1,Double Slot Arms,P-2,1200
+585,17-May-2026,15,Md Mahmud,12,Slotted Tube 2 Inch,P-10,800
+586,25-May-2026,15,Md Parvez,2,Gondola Shelf,P-16,1500
+587,02-Jun-2026,5,Md Rahim,7,Middle Rack Shelf,P-14,1200
+588,24-Oct-2026,4,Md Rahim,7,Gondola Shelf,P-16,1500
+589,08-Sep-2026,3,Md Kamal,8,Double Slot Arms,P-2,900
+590,17-Aug-2026,13,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1200
+591,05-Sep-2026,5,Md Sohel,9,Slotted Channel 1 Inch,P-11,1000
+592,20-Jun-2026,9,Md Mahmud,12,Gondola Base,P-17,1200
+593,06-Oct-2026,5,Md Imran,11,Slotted Channel 2 Inch,P-12,1100
+594,22-Aug-2026,4,Md Jamirul,1,Gondola Base,P-17,1000
+595,07-Apr-2026,11,Md Rahim,7,Middle Rack Frame,P-13,1500
+596,03-May-2026,3,Md Kamal,8,Gondola Shelf,P-16,1200
+597,16-Jul-2026,4,Md Alim,3,Middle Rack Shelf,P-14,900
+598,30-Jul-2026,4,Md Mahmud,12,Slotted Channel 2 Inch,P-12,800
+599,12-Jun-2026,7,Md Imran,11,Slotted Angle 3 Feet,P-18,1500
+600,31-Aug-2026,6,Md Masud,4,Slotted Channel 1 Inch,P-11,1500
+601,15-Jul-2026,2,Md Mahmud,12,Gondola Shelf,P-16,1100
+602,06-Dec-2026,11,Md Rashed,10,Double Slot Arms,P-2,1500
+603,19-Mar-2026,13,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1100
+604,19-Jan-2026,14,Md Rashed,10,Slotted Channel 1 Inch,P-11,900
+605,15-Sep-2026,9,Md Hasan,6,Slotted Angle 3 Feet,P-18,1200
+606,19-Jun-2026,13,Md Rakib,5,Gridwall Panel,P-8,800
+607,14-Aug-2026,10,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+608,27-Sep-2026,10,Md Sohel,9,Gondola Shelf,P-16,1100
+609,08-Jan-2026,6,Md Mahmud,12,Gridwall Arms,P-3,1500
+610,15-Mar-2026,9,Md Hasan,6,Capsule Punch Back Panel,P-7,1100
+611,02-Dec-2026,4,Md Jamirul,1,Double Slot Arms,P-2,900
+612,08-Feb-2026,5,Md Sohel,9,Middle Rack Frame,P-13,1100
+613,16-May-2026,14,Md Alim,3,Capsule Punch Back Panel,P-7,1000
+614,16-Nov-2026,7,Md Jamirul,1,Wall Mounted Arms,P-5,1500
+615,23-Jul-2026,2,Md Mahmud,12,Middle Rack Frame,P-13,1500
+616,11-Feb-2026,13,Md Sohel,9,Slotted Channel 1 Inch,P-11,1000
+617,12-Dec-2026,14,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1200
+618,14-Jul-2026,3,Md Imran,11,CNC Panel,P-6,1000
+619,17-Nov-2026,10,Md Hasan,6,Middle Rack Frame,P-13,1500
+620,07-Sep-2026,14,Md Rahim,7,Gondola Base,P-17,1200
+621,19-Jan-2026,13,Md Sohel,9,Slotted Angle 4 Feet,P-19,1200
+622,05-Feb-2026,8,Md Rakib,5,CNC Panel,P-6,900
+623,20-Nov-2026,13,Md Imran,11,CNC Panel,P-6,1500
+624,28-May-2026,14,Md Rakib,5,Slotted Tube 2 Inch,P-10,900
+625,16-Feb-2026,6,Md Kamal,8,Crossbar Arms,P-1,1100
+626,20-Feb-2026,10,Md Masud,4,Slatwall Arms,P-4,1500
+627,27-Dec-2026,10,Md Sohel,9,Gridwall Panel,P-8,800
+628,16-Aug-2026,13,Md Alim,3,Gondola Base,P-17,900
+629,22-Dec-2026,10,Md Masud,4,Rivet Shelf 5 Feet,P-23,1000
+630,15-Jan-2026,13,Md Rakib,5,Slotted Tube 1 Inch,P-9,800
+631,16-Jun-2026,9,Md Mahmud,12,Wall Mounted Arms,P-5,800
+632,31-May-2026,13,Md Masud,4,Slotted Tube 1 Inch,P-9,1000
+633,11-Jul-2026,7,Md Rakib,5,Crossbar Arms,P-1,1100
+634,16-Mar-2026,8,Md Imran,11,Double Slot Arms,P-2,900
+635,29-Sep-2026,15,Md Mahmud,12,CNC Panel,P-6,1100
+636,17-Oct-2026,11,Md Rashed,10,Slotted Tube 1 Inch,P-9,1500
+637,03-Apr-2026,7,Md Hasan,6,Slotted Channel 1 Inch,P-11,900
+638,31-Mar-2026,12,Md Rakib,5,Capsule Punch Back Panel,P-7,800
+639,09-Nov-2026,4,Md Alim,3,Slotted Tube 2 Inch,P-10,1100
+640,14-Nov-2026,11,Md Hasan,6,Middle Rack Shelf,P-14,1500
+641,04-May-2026,5,Md Hasan,6,Wall Mounted Arms,P-5,1100
+642,26-Oct-2026,1,Md Alim,3,Gondola Upright,P-15,900
+643,29-Apr-2026,2,Md Rakib,5,Middle Rack Frame,P-13,1100
+644,23-Nov-2026,10,Md Hasan,6,Gridwall Panel,P-8,1000
+645,24-Aug-2026,3,Md Sohel,9,Double Slot Arms,P-2,1000
+646,08-Dec-2026,8,Md Sohel,9,Wall Mounted Arms,P-5,800
+647,27-Aug-2026,2,Md Imran,11,Slotted Angle 4 Feet,P-19,1000
+648,13-Dec-2026,6,Md Kamal,8,Gondola Base,P-17,1200
+649,22-Mar-2026,3,Md Sohel,9,Rivet Shelf Support,P-24,800
+650,15-Aug-2026,14,Md Kamal,8,Gridwall Arms,P-3,1000
+651,28-Oct-2026,2,Md Rahim,7,Rivet Shelf Support,P-24,1000
+652,24-Nov-2026,10,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1100
+653,20-Dec-2026,2,Md Imran,11,Rivet Shelf Support,P-24,1000
+654,22-Aug-2026,7,Md Rakib,5,Gridwall Panel,P-8,1000
+655,12-Apr-2026,11,Md Alim,3,Rivet Shelf 3 Feet,P-21,1100
+656,05-Sep-2026,3,Md Alim,3,Slotted Angle 4 Feet,P-19,800
+657,02-May-2026,11,Md Rakib,5,Slotted Channel 1 Inch,P-11,1100
+658,20-Oct-2026,8,Md Parvez,2,Double Slot Arms,P-2,1000
+659,22-Oct-2026,6,Md Masud,4,Slotted Angle 3 Feet,P-18,1000
+660,25-Dec-2026,15,Md Rakib,5,Slotted Tube 1 Inch,P-9,1000
+661,12-Jan-2026,9,Md Parvez,2,Wall Mounted Arms,P-5,1500
+662,22-Jul-2026,3,Md Masud,4,Slotted Tube 1 Inch,P-9,1000
+663,05-Jan-2026,12,Md Parvez,2,Slotted Tube 2 Inch,P-10,1200
+664,18-Dec-2026,4,Md Rakib,5,Gondola Upright,P-15,1500
+665,26-Jan-2026,12,Md Jamirul,1,Gondola Base,P-17,1200
+666,12-Sep-2026,9,Md Parvez,2,Crossbar Arms,P-1,1000
+667,28-Apr-2026,6,Md Rakib,5,CNC Panel,P-6,1200
+668,30-Jun-2026,8,Md Rahim,7,Slotted Angle 5 Feet,P-20,900
+669,22-Nov-2026,15,Md Sohel,9,Gondola Base,P-17,900
+670,14-Nov-2026,6,Md Masud,4,Rivet Shelf 4 Feet,P-22,1000
+671,14-Dec-2026,15,Md Jamirul,1,Capsule Punch Back Panel,P-7,1500
+672,04-Dec-2026,9,Md Rakib,5,Slotted Tube 2 Inch,P-10,1500
+673,12-Mar-2026,1,Md Rakib,5,Gridwall Arms,P-3,1500
+674,19-Feb-2026,1,Md Rahim,7,Rivet Shelf Support,P-24,1500
+675,27-Nov-2026,12,Md Parvez,2,Rivet Shelf 4 Feet,P-22,800
+676,08-Jun-2026,13,Md Masud,4,Slotted Angle 3 Feet,P-18,1100
+677,18-Jan-2026,13,Md Parvez,2,Wall Mounted Arms,P-5,1200
+678,06-Jul-2026,10,Md Rahim,7,Double Slot Arms,P-2,1500
+679,09-Mar-2026,1,Md Kamal,8,Gridwall Arms,P-3,800
+680,01-Jun-2026,10,Md Alim,3,Gridwall Panel,P-8,1000
+681,01-Aug-2026,1,Md Parvez,2,Wall Mounted Arms,P-5,900
+682,13-Apr-2026,5,Md Alim,3,Double Slot Arms,P-2,900
+683,04-Oct-2026,7,Md Kamal,8,Gondola Upright,P-15,1000
+684,29-Sep-2026,15,Md Mahmud,12,Gridwall Panel,P-8,1200
+685,20-May-2026,9,Md Jamirul,1,Gondola Base,P-17,900
+686,12-May-2026,14,Md Masud,4,Slotted Tube 2 Inch,P-10,1100
+687,01-Jun-2026,15,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1500
+688,23-Jun-2026,11,Md Sohel,9,Gridwall Arms,P-3,800
+689,28-Aug-2026,1,Md Jamirul,1,Double Slot Arms,P-2,800
+690,14-Mar-2026,5,Md Rahim,7,Middle Rack Shelf,P-14,900
+691,13-Dec-2026,7,Md Rakib,5,Slotted Angle 4 Feet,P-19,1500
+692,12-Dec-2026,7,Md Parvez,2,Slotted Angle 4 Feet,P-19,1100
+693,13-Oct-2026,12,Md Jamirul,1,Double Slot Arms,P-2,1000
+694,16-Feb-2026,7,Md Mahmud,12,Slatwall Arms,P-4,1100
+695,08-Jan-2026,4,Md Mahmud,12,Wall Mounted Arms,P-5,1000
+696,02-Oct-2026,5,Md Parvez,2,Slotted Angle 5 Feet,P-20,800
+697,21-Aug-2026,4,Md Kamal,8,Middle Rack Frame,P-13,1000
+698,11-Dec-2026,8,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1500
+699,11-Dec-2026,7,Md Imran,11,Slatwall Arms,P-4,1000
+700,27-Oct-2026,5,Md Imran,11,Gondola Base,P-17,1100
+701,23-Nov-2026,12,Md Masud,4,Crossbar Arms,P-1,1000
+702,25-Feb-2026,11,Md Alim,3,Rivet Shelf 5 Feet,P-23,1500
+703,30-Apr-2026,2,Md Rashed,10,Slotted Tube 1 Inch,P-9,1100
+704,13-Jan-2026,8,Md Rahim,7,Double Slot Arms,P-2,1200
+705,15-Oct-2026,2,Md Sohel,9,Gridwall Panel,P-8,1000
+706,09-Nov-2026,13,Md Jamirul,1,Gondola Shelf,P-16,900
+707,28-Nov-2026,15,Md Imran,11,Slotted Tube 1 Inch,P-9,800
+708,22-Nov-2026,1,Md Kamal,8,Slotted Tube 2 Inch,P-10,1100
+709,25-Dec-2026,12,Md Imran,11,Gondola Upright,P-15,1000
+710,29-Nov-2026,11,Md Rahim,7,Wall Mounted Arms,P-5,1100
+711,01-Mar-2026,8,Md Rahim,7,CNC Panel,P-6,900
+712,24-Jan-2026,5,Md Imran,11,Middle Rack Frame,P-13,800
+713,05-Jun-2026,15,Md Parvez,2,Slotted Angle 3 Feet,P-18,1100
+714,01-Mar-2026,6,Md Rashed,10,Rivet Shelf 3 Feet,P-21,800
+715,01-May-2026,7,Md Rakib,5,Slatwall Arms,P-4,1200
+716,11-Mar-2026,6,Md Alim,3,Middle Rack Shelf,P-14,1100
+717,21-Aug-2026,7,Md Hasan,6,Gondola Base,P-17,1000
+718,10-Dec-2026,5,Md Rakib,5,Gridwall Panel,P-8,1500
+719,23-Dec-2026,9,Md Mahmud,12,Slotted Angle 5 Feet,P-20,1200
+720,03-Aug-2026,8,Md Kamal,8,Double Slot Arms,P-2,1200
+721,21-Mar-2026,9,Md Parvez,2,Gridwall Panel,P-8,1100
+722,02-Dec-2026,15,Md Jamirul,1,Wall Mounted Arms,P-5,800
+723,08-Sep-2026,1,Md Rahim,7,Gondola Upright,P-15,1200
+724,28-Jul-2026,13,Md Jamirul,1,Middle Rack Shelf,P-14,1000
+725,17-Jan-2026,6,Md Kamal,8,Middle Rack Frame,P-13,1500
+726,09-Jul-2026,8,Md Alim,3,Rivet Shelf 3 Feet,P-21,900
+727,16-Aug-2026,1,Md Masud,4,Capsule Punch Back Panel,P-7,1100
+728,01-May-2026,12,Md Rakib,5,Gondola Base,P-17,1000
+729,20-Feb-2026,3,Md Masud,4,CNC Panel,P-6,1500
+730,08-Jul-2026,10,Md Hasan,6,Slotted Tube 2 Inch,P-10,1200
+731,27-Nov-2026,8,Md Jamirul,1,Gridwall Arms,P-3,1000
+732,01-Feb-2026,10,Md Rakib,5,Rivet Shelf 3 Feet,P-21,1100
+733,22-May-2026,13,Md Imran,11,Gondola Shelf,P-16,900
+734,04-Mar-2026,6,Md Sohel,9,Gondola Base,P-17,1100
+735,16-Feb-2026,12,Md Mahmud,12,Slotted Channel 1 Inch,P-11,1500
+736,19-Apr-2026,5,Md Imran,11,Slotted Channel 2 Inch,P-12,1500
+737,24-Nov-2026,1,Md Mahmud,12,Capsule Punch Back Panel,P-7,1200
+738,11-Jan-2026,15,Md Sohel,9,Slatwall Arms,P-4,800
+739,20-Jun-2026,1,Md Rashed,10,Slotted Channel 2 Inch,P-12,900
+740,06-Mar-2026,8,Md Imran,11,Rivet Shelf 5 Feet,P-23,1200
+741,16-Apr-2026,8,Md Sohel,9,Rivet Shelf 5 Feet,P-23,800
+742,11-Oct-2026,13,Md Hasan,6,Gridwall Arms,P-3,900
+743,28-Oct-2026,8,Md Rahim,7,Wall Mounted Arms,P-5,900
+744,30-Apr-2026,8,Md Imran,11,Slotted Channel 1 Inch,P-11,1000
+745,17-Mar-2026,1,Md Parvez,2,Slotted Tube 1 Inch,P-9,1200
+746,02-Jan-2026,15,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1000
+747,16-Mar-2026,4,Md Rakib,5,CNC Panel,P-6,900
+748,04-Oct-2026,5,Md Rashed,10,Slotted Tube 2 Inch,P-10,1000
+749,31-Mar-2026,12,Md Kamal,8,Crossbar Arms,P-1,800
+750,05-Dec-2026,11,Md Alim,3,Capsule Punch Back Panel,P-7,800
+751,09-Mar-2026,4,Md Rashed,10,Gondola Shelf,P-16,800
+752,03-Jul-2026,4,Md Sohel,9,Wall Mounted Arms,P-5,900
+753,29-Oct-2026,15,Md Imran,11,Slotted Channel 1 Inch,P-11,1000
+754,09-Jan-2026,6,Md Hasan,6,Gridwall Arms,P-3,900
+755,16-May-2026,10,Md Hasan,6,Middle Rack Shelf,P-14,800
+756,06-Mar-2026,5,Md Parvez,2,Gondola Shelf,P-16,1500
+757,04-Aug-2026,8,Md Rakib,5,Slotted Angle 4 Feet,P-19,1200
+758,28-Feb-2026,12,Md Imran,11,Slotted Angle 3 Feet,P-18,1500
+759,02-Feb-2026,12,Md Rashed,10,Middle Rack Frame,P-13,1100
+760,18-Aug-2026,5,Md Rakib,5,Double Slot Arms,P-2,1000
+761,20-Sep-2026,3,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1200
+762,25-Feb-2026,3,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+763,15-Sep-2026,10,Md Rashed,10,Slotted Channel 2 Inch,P-12,900
+764,11-Nov-2026,7,Md Sohel,9,Slotted Angle 4 Feet,P-19,800
+765,04-Dec-2026,3,Md Alim,3,Slotted Tube 2 Inch,P-10,1200
+766,04-Jun-2026,11,Md Alim,3,Slotted Angle 3 Feet,P-18,1100
+767,26-Nov-2026,9,Md Hasan,6,Slatwall Arms,P-4,800
+768,01-Feb-2026,3,Md Parvez,2,Slatwall Arms,P-4,1100
+769,25-Jul-2026,10,Md Kamal,8,Slatwall Arms,P-4,1100
+770,18-Dec-2026,13,Md Hasan,6,Slotted Angle 4 Feet,P-19,800
+771,09-Sep-2026,6,Md Masud,4,Slotted Channel 1 Inch,P-11,1500
+772,16-Aug-2026,9,Md Parvez,2,Rivet Shelf 4 Feet,P-22,800
+773,11-Feb-2026,3,Md Rakib,5,Slotted Tube 2 Inch,P-10,1000
+774,08-Nov-2026,3,Md Sohel,9,Slotted Angle 3 Feet,P-18,900
+775,03-Feb-2026,12,Md Rakib,5,CNC Panel,P-6,900
+776,21-May-2026,10,Md Alim,3,Gridwall Panel,P-8,1200
+777,21-Nov-2026,2,Md Kamal,8,Double Slot Arms,P-2,1200
+778,08-Oct-2026,7,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1500
+779,16-Jun-2026,9,Md Hasan,6,Slatwall Arms,P-4,1100
+780,02-Nov-2026,15,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+781,31-May-2026,12,Md Alim,3,Rivet Shelf 4 Feet,P-22,1100
+782,16-Sep-2026,10,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1200
+783,09-Aug-2026,7,Md Rahim,7,CNC Panel,P-6,800
+784,26-Dec-2026,5,Md Masud,4,Capsule Punch Back Panel,P-7,800
+785,02-Dec-2026,1,Md Rahim,7,Crossbar Arms,P-1,1500
+786,10-Oct-2026,1,Md Alim,3,Gondola Upright,P-15,1500
+787,21-Apr-2026,15,Md Rakib,5,Rivet Shelf Support,P-24,1100
+788,20-Aug-2026,1,Md Rakib,5,Wall Mounted Arms,P-5,900
+789,31-Jul-2026,4,Md Mahmud,12,Capsule Punch Back Panel,P-7,1000
+790,21-Aug-2026,3,Md Sohel,9,Slotted Channel 1 Inch,P-11,1100
+791,01-Aug-2026,3,Md Rahim,7,Middle Rack Shelf,P-14,1500
+792,18-Feb-2026,8,Md Alim,3,Double Slot Arms,P-2,1000
+793,07-Aug-2026,2,Md Imran,11,Gridwall Arms,P-3,1000
+794,07-Dec-2026,5,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+795,11-Jul-2026,8,Md Rakib,5,CNC Panel,P-6,900
+796,18-Dec-2026,4,Md Rakib,5,Rivet Shelf Support,P-24,1100
+797,04-Feb-2026,10,Md Masud,4,CNC Panel,P-6,800
+798,13-Feb-2026,15,Md Jamirul,1,Capsule Punch Back Panel,P-7,800
+799,10-Aug-2026,3,Md Sohel,9,Rivet Shelf 5 Feet,P-23,800
+800,10-Jul-2026,9,Md Rashed,10,Rivet Shelf 3 Feet,P-21,900
+801,12-Oct-2026,11,Md Sohel,9,Slotted Angle 3 Feet,P-18,800
+802,28-Oct-2026,8,Md Rahim,7,Wall Mounted Arms,P-5,1200
+803,15-Oct-2026,1,Md Rahim,7,Slotted Tube 2 Inch,P-10,1000
+804,10-Dec-2026,14,Md Imran,11,Gridwall Panel,P-8,800
+805,30-Jul-2026,10,Md Masud,4,Middle Rack Shelf,P-14,1000
+806,07-Dec-2026,1,Md Rakib,5,Double Slot Arms,P-2,1100
+807,27-Jan-2026,1,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1000
+808,04-Nov-2026,8,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1000
+809,30-Jun-2026,2,Md Mahmud,12,Rivet Shelf Support,P-24,800
+810,23-Oct-2026,10,Md Parvez,2,Gondola Upright,P-15,1200
+811,19-Apr-2026,8,Md Hasan,6,Capsule Punch Back Panel,P-7,900
+812,03-Dec-2026,8,Md Rakib,5,Capsule Punch Back Panel,P-7,1100
+813,25-Apr-2026,7,Md Rashed,10,Gridwall Arms,P-3,800
+814,29-Jun-2026,4,Md Alim,3,Middle Rack Frame,P-13,1200
+815,08-Jul-2026,5,Md Parvez,2,Slotted Angle 5 Feet,P-20,800
+816,23-May-2026,8,Md Alim,3,Middle Rack Shelf,P-14,1200
+817,26-Apr-2026,7,Md Alim,3,Middle Rack Shelf,P-14,1100
+818,15-Oct-2026,4,Md Kamal,8,Slotted Angle 5 Feet,P-20,1200
+819,11-Nov-2026,12,Md Rashed,10,Slotted Tube 1 Inch,P-9,1500
+820,26-Nov-2026,14,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1200
+821,14-Jan-2026,5,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1200
+822,03-Dec-2026,13,Md Jamirul,1,Gondola Base,P-17,1500
+823,17-May-2026,3,Md Rashed,10,Wall Mounted Arms,P-5,800
+824,03-Apr-2026,1,Md Rashed,10,Slatwall Arms,P-4,1000
+825,26-Dec-2026,1,Md Alim,3,Double Slot Arms,P-2,1000
+826,23-Jun-2026,7,Md Kamal,8,Middle Rack Frame,P-13,1000
+827,04-Jan-2026,7,Md Imran,11,Slatwall Arms,P-4,900
+828,15-Mar-2026,2,Md Masud,4,Rivet Shelf 3 Feet,P-21,1200
+829,03-Dec-2026,9,Md Alim,3,Gridwall Arms,P-3,1100
+830,05-Feb-2026,13,Md Parvez,2,Slotted Channel 2 Inch,P-12,900
+831,21-Nov-2026,6,Md Imran,11,Rivet Shelf 4 Feet,P-22,800
+832,16-Feb-2026,11,Md Imran,11,Rivet Shelf 4 Feet,P-22,1500
+833,29-Sep-2026,4,Md Rashed,10,Slotted Angle 3 Feet,P-18,900
+834,12-Jul-2026,14,Md Mahmud,12,Middle Rack Shelf,P-14,1100
+835,21-Aug-2026,5,Md Jamirul,1,Capsule Punch Back Panel,P-7,1000
+836,22-Mar-2026,9,Md Mahmud,12,Capsule Punch Back Panel,P-7,1000
+837,09-Jun-2026,6,Md Rakib,5,Gondola Shelf,P-16,1500
+838,16-Jun-2026,15,Md Kamal,8,CNC Panel,P-6,1200
+839,02-Nov-2026,10,Md Parvez,2,Rivet Shelf 3 Feet,P-21,800
+840,27-Jan-2026,1,Md Rashed,10,Capsule Punch Back Panel,P-7,900
+841,22-Mar-2026,4,Md Masud,4,Rivet Shelf 3 Feet,P-21,1200
+842,26-Jan-2026,9,Md Rashed,10,CNC Panel,P-6,1500
+843,11-Feb-2026,6,Md Masud,4,Crossbar Arms,P-1,1000
+844,15-Aug-2026,10,Md Rakib,5,Crossbar Arms,P-1,1500
+845,06-Aug-2026,11,Md Rakib,5,Slotted Angle 5 Feet,P-20,1100
+846,07-Nov-2026,10,Md Jamirul,1,CNC Panel,P-6,1100
+847,01-Aug-2026,4,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+848,21-Apr-2026,14,Md Alim,3,Slotted Angle 5 Feet,P-20,1200
+849,28-Feb-2026,12,Md Rashed,10,Capsule Punch Back Panel,P-7,1000
+850,09-Aug-2026,14,Md Rakib,5,Slotted Angle 4 Feet,P-19,800
+851,26-May-2026,8,Md Imran,11,Rivet Shelf 3 Feet,P-21,1500
+852,14-Dec-2026,1,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1200
+853,07-Sep-2026,10,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1200
+854,08-Dec-2026,13,Md Mahmud,12,Slatwall Arms,P-4,1000
+855,24-Jan-2026,6,Md Imran,11,Slotted Tube 1 Inch,P-9,900
+856,22-Jul-2026,11,Md Rahim,7,Slotted Channel 2 Inch,P-12,1200
+857,29-Jan-2026,10,Md Imran,11,Slotted Tube 1 Inch,P-9,800
+858,15-Apr-2026,7,Md Alim,3,Crossbar Arms,P-1,1000
+859,19-Apr-2026,6,Md Rashed,10,Rivet Shelf 3 Feet,P-21,900
+860,11-May-2026,8,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1000
+861,17-Jun-2026,6,Md Masud,4,Slotted Channel 1 Inch,P-11,800
+862,04-Jan-2026,11,Md Rahim,7,Capsule Punch Back Panel,P-7,1100
+863,09-Aug-2026,2,Md Rahim,7,Middle Rack Frame,P-13,900
+864,08-Mar-2026,5,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1100
+865,30-Sep-2026,14,Md Rashed,10,Gondola Upright,P-15,1500
+866,28-Apr-2026,7,Md Rashed,10,Capsule Punch Back Panel,P-7,1200
+867,14-Oct-2026,3,Md Hasan,6,Gondola Shelf,P-16,1500
+868,01-Jul-2026,12,Md Masud,4,Middle Rack Frame,P-13,800
+869,23-Jul-2026,10,Md Rahim,7,Gridwall Panel,P-8,1500
+870,22-Jan-2026,13,Md Imran,11,Gondola Shelf,P-16,1100
+871,10-Jan-2026,11,Md Hasan,6,Gondola Shelf,P-16,1100
+872,09-Feb-2026,11,Md Rahim,7,Slotted Angle 4 Feet,P-19,1000
+873,22-Oct-2026,10,Md Hasan,6,Double Slot Arms,P-2,1100
+874,21-Oct-2026,7,Md Mahmud,12,Middle Rack Frame,P-13,1100
+875,30-Dec-2026,11,Md Sohel,9,Slotted Angle 3 Feet,P-18,1500
+876,02-Aug-2026,1,Md Alim,3,CNC Panel,P-6,1000
+877,28-Feb-2026,7,Md Kamal,8,Slotted Tube 2 Inch,P-10,1100
+878,11-Jan-2026,12,Md Sohel,9,Slotted Channel 1 Inch,P-11,1000
+879,29-Mar-2026,5,Md Parvez,2,Slotted Angle 5 Feet,P-20,1200
+880,24-Aug-2026,15,Md Rahim,7,Rivet Shelf Support,P-24,1500
+881,05-Jul-2026,4,Md Hasan,6,Slotted Angle 4 Feet,P-19,800
+882,12-Aug-2026,1,Md Rakib,5,Middle Rack Frame,P-13,800
+883,05-May-2026,15,Md Imran,11,Slotted Tube 1 Inch,P-9,1100
+884,29-Oct-2026,13,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1100
+885,26-Sep-2026,7,Md Imran,11,Wall Mounted Arms,P-5,800
+886,22-Jul-2026,4,Md Rakib,5,Slatwall Arms,P-4,1000
+887,23-Jun-2026,2,Md Rashed,10,Slotted Tube 1 Inch,P-9,900
+888,20-Jun-2026,3,Md Masud,4,Slotted Channel 1 Inch,P-11,900
+889,09-Feb-2026,6,Md Mahmud,12,Gondola Upright,P-15,1200
+890,21-Nov-2026,15,Md Parvez,2,Slotted Tube 1 Inch,P-9,800
+891,29-Sep-2026,5,Md Rahim,7,Middle Rack Shelf,P-14,1200
+892,10-Apr-2026,9,Md Masud,4,Slatwall Arms,P-4,1000
+893,29-Jun-2026,13,Md Sohel,9,Slotted Angle 3 Feet,P-18,1500
+894,27-Nov-2026,8,Md Parvez,2,Gondola Upright,P-15,900
+895,01-May-2026,5,Md Alim,3,Slatwall Arms,P-4,800
+896,16-Mar-2026,14,Md Rashed,10,Slotted Channel 2 Inch,P-12,1000
+897,12-Apr-2026,11,Md Alim,3,Gondola Upright,P-15,900
+898,05-Nov-2026,9,Md Jamirul,1,Gondola Upright,P-15,900
+899,02-Dec-2026,4,Md Masud,4,Rivet Shelf 5 Feet,P-23,800
+900,01-Apr-2026,6,Md Parvez,2,Gridwall Arms,P-3,1500
+901,10-Sep-2026,11,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1100
+902,16-Oct-2026,11,Md Jamirul,1,Middle Rack Frame,P-13,1200
+903,18-Aug-2026,9,Md Imran,11,Slotted Channel 1 Inch,P-11,1500
+904,17-Oct-2026,2,Md Rakib,5,Slotted Angle 3 Feet,P-18,1500
+905,22-Nov-2026,13,Md Jamirul,1,Wall Mounted Arms,P-5,1200
+906,15-Jun-2026,6,Md Imran,11,Gridwall Panel,P-8,1500
+907,11-Jun-2026,4,Md Sohel,9,Slotted Angle 3 Feet,P-18,900
+908,14-Aug-2026,6,Md Rahim,7,Slotted Tube 1 Inch,P-9,800
+909,29-Aug-2026,8,Md Sohel,9,Double Slot Arms,P-2,1100
+910,20-Nov-2026,4,Md Masud,4,Wall Mounted Arms,P-5,1000
+911,21-May-2026,11,Md Rakib,5,Slotted Angle 5 Feet,P-20,1200
+912,29-Jan-2026,15,Md Sohel,9,Gridwall Panel,P-8,1000
+913,17-Sep-2026,3,Md Rashed,10,Slotted Tube 2 Inch,P-10,800
+914,08-Jun-2026,10,Md Hasan,6,Wall Mounted Arms,P-5,1100
+915,20-Aug-2026,4,Md Hasan,6,Double Slot Arms,P-2,800
+916,30-Jan-2026,14,Md Hasan,6,Middle Rack Shelf,P-14,1000
+917,27-May-2026,10,Md Parvez,2,Rivet Shelf 5 Feet,P-23,800
+918,27-Nov-2026,11,Md Jamirul,1,Double Slot Arms,P-2,800
+919,11-Nov-2026,13,Md Rahim,7,Double Slot Arms,P-2,1200
+920,17-Sep-2026,6,Md Kamal,8,Gridwall Panel,P-8,1100
+921,25-Aug-2026,7,Md Rashed,10,CNC Panel,P-6,1200
+922,11-Oct-2026,11,Md Sohel,9,Slatwall Arms,P-4,1500
+923,22-Jan-2026,15,Md Masud,4,Slotted Angle 5 Feet,P-20,1100
+924,20-Oct-2026,7,Md Mahmud,12,Gridwall Panel,P-8,1500
+925,07-Apr-2026,1,Md Alim,3,CNC Panel,P-6,1000
+926,06-Nov-2026,14,Md Parvez,2,CNC Panel,P-6,1100
+927,14-Sep-2026,6,Md Mahmud,12,Slotted Channel 2 Inch,P-12,900
+928,01-Feb-2026,12,Md Rashed,10,Gondola Upright,P-15,1100
+929,22-Feb-2026,8,Md Jamirul,1,Gridwall Panel,P-8,1000
+930,13-Feb-2026,13,Md Mahmud,12,Gridwall Panel,P-8,1200
+931,27-Nov-2026,3,Md Kamal,8,Middle Rack Shelf,P-14,900
+932,21-Jan-2026,9,Md Jamirul,1,Gridwall Panel,P-8,900
+933,29-Dec-2026,12,Md Mahmud,12,Capsule Punch Back Panel,P-7,1100
+934,13-Aug-2026,5,Md Kamal,8,Slotted Channel 2 Inch,P-12,1200
+935,25-Sep-2026,5,Md Parvez,2,Gridwall Arms,P-3,1200
+936,23-Mar-2026,8,Md Sohel,9,Slotted Channel 2 Inch,P-12,1000
+937,10-Jul-2026,4,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1000
+938,18-Jul-2026,1,Md Rashed,10,Rivet Shelf 4 Feet,P-22,1100
+939,23-Jun-2026,11,Md Mahmud,12,Middle Rack Shelf,P-14,1500
+940,03-Nov-2026,6,Md Parvez,2,Middle Rack Shelf,P-14,800
+941,20-Nov-2026,1,Md Sohel,9,Gondola Shelf,P-16,1500
+942,21-Jun-2026,2,Md Rahim,7,Crossbar Arms,P-1,800
+943,18-Jun-2026,8,Md Rashed,10,Crossbar Arms,P-1,800
+944,13-Oct-2026,9,Md Mahmud,12,Gondola Base,P-17,1500
+945,17-Jul-2026,3,Md Rahim,7,Slotted Tube 2 Inch,P-10,1000
+946,10-May-2026,1,Md Mahmud,12,Slotted Angle 3 Feet,P-18,1500
+947,03-Dec-2026,8,Md Imran,11,Rivet Shelf 5 Feet,P-23,1200
+948,18-Mar-2026,12,Md Rashed,10,Rivet Shelf 4 Feet,P-22,1000
+949,11-Feb-2026,6,Md Rakib,5,Gondola Shelf,P-16,1200
+950,06-Dec-2026,5,Md Rahim,7,Slotted Angle 3 Feet,P-18,900
+951,29-Jun-2026,10,Md Parvez,2,Capsule Punch Back Panel,P-7,1000
+952,02-Dec-2026,9,Md Jamirul,1,Gondola Upright,P-15,1500
+953,06-Dec-2026,10,Md Parvez,2,Middle Rack Frame,P-13,1100
+954,08-Mar-2026,6,Md Hasan,6,Rivet Shelf Support,P-24,1200
+955,29-Dec-2026,5,Md Imran,11,Double Slot Arms,P-2,800
+956,08-Jun-2026,6,Md Parvez,2,Slotted Angle 5 Feet,P-20,1200
+957,12-Jul-2026,12,Md Sohel,9,Middle Rack Frame,P-13,1500
+958,18-Jun-2026,15,Md Rahim,7,Rivet Shelf 3 Feet,P-21,900
+959,10-Dec-2026,2,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1500
+960,17-Dec-2026,5,Md Rakib,5,Double Slot Arms,P-2,1200
+961,17-Feb-2026,13,Md Alim,3,Slotted Angle 3 Feet,P-18,1500
+962,10-Dec-2026,5,Md Parvez,2,Gridwall Panel,P-8,1100
+963,18-Sep-2026,6,Md Mahmud,12,Capsule Punch Back Panel,P-7,1000
+964,10-Jan-2026,7,Md Imran,11,Rivet Shelf 5 Feet,P-23,1000
+965,08-Jun-2026,12,Md Rakib,5,Slotted Channel 1 Inch,P-11,900
+966,20-Apr-2026,14,Md Masud,4,Double Slot Arms,P-2,1000
+967,06-Sep-2026,1,Md Rakib,5,Gondola Upright,P-15,900
+968,26-Apr-2026,14,Md Mahmud,12,Slotted Tube 1 Inch,P-9,900
+969,21-Mar-2026,8,Md Imran,11,Double Slot Arms,P-2,800
+970,01-Jun-2026,4,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,800
+971,17-Sep-2026,3,Md Hasan,6,Slotted Angle 3 Feet,P-18,1200
+972,27-Sep-2026,2,Md Mahmud,12,Slotted Angle 5 Feet,P-20,800
+973,05-Dec-2026,5,Md Imran,11,Slotted Channel 2 Inch,P-12,1000
+974,13-Nov-2026,8,Md Rahim,7,Gondola Upright,P-15,900
+975,02-Nov-2026,7,Md Sohel,9,Middle Rack Shelf,P-14,1100
+976,20-Mar-2026,10,Md Jamirul,1,Crossbar Arms,P-1,900
+977,03-Apr-2026,6,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1500
+978,16-Nov-2026,4,Md Rahim,7,Slotted Channel 1 Inch,P-11,900
+979,13-Aug-2026,5,Md Alim,3,Middle Rack Shelf,P-14,800
+980,30-Jul-2026,13,Md Rahim,7,Slotted Channel 2 Inch,P-12,1000
+981,13-Dec-2026,15,Md Jamirul,1,Gondola Upright,P-15,1500
+982,02-May-2026,1,Md Mahmud,12,Gondola Shelf,P-16,1100
+983,09-Nov-2026,12,Md Rashed,10,Rivet Shelf 5 Feet,P-23,1000
+984,18-Aug-2026,6,Md Rakib,5,Middle Rack Shelf,P-14,900
+985,01-Oct-2026,7,Md Imran,11,Slotted Tube 2 Inch,P-10,900
+986,08-Jun-2026,7,Md Rashed,10,Middle Rack Frame,P-13,1100
+987,10-Apr-2026,9,Md Kamal,8,Slotted Angle 3 Feet,P-18,1000
+988,14-Dec-2026,8,Md Imran,11,Slotted Channel 1 Inch,P-11,1200
+989,14-Aug-2026,3,Md Sohel,9,Gridwall Arms,P-3,1100
+990,25-May-2026,9,Md Jamirul,1,Double Slot Arms,P-2,1100
+991,15-Sep-2026,2,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1200
+992,03-Aug-2026,14,Md Imran,11,Slotted Tube 1 Inch,P-9,900
+993,13-Apr-2026,10,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1200
+994,12-Mar-2026,10,Md Hasan,6,Gridwall Arms,P-3,1000
+995,27-Jan-2026,10,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1500
+996,04-Sep-2026,4,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+997,11-Oct-2026,9,Md Kamal,8,Gondola Base,P-17,800
+998,31-Dec-2026,2,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1200
+999,05-Mar-2026,7,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+1000,12-Feb-2026,6,Md Parvez,2,Rivet Shelf Support,P-24,900
+1001,20-May-2026,8,Md Masud,4,Rivet Shelf 5 Feet,P-23,1100
+1002,20-Sep-2026,7,Md Jamirul,1,Gridwall Arms,P-3,900
+1003,12-Aug-2026,1,Md Rahim,7,Gondola Base,P-17,800
+1004,24-Apr-2026,3,Md Alim,3,Middle Rack Frame,P-13,1100
+1005,28-Jun-2026,14,Md Hasan,6,Double Slot Arms,P-2,800
+1006,01-Aug-2026,7,Md Imran,11,Gondola Base,P-17,800
+1007,22-Jul-2026,14,Md Kamal,8,Middle Rack Frame,P-13,1200
+1008,11-Jul-2026,3,Md Parvez,2,Slotted Angle 4 Feet,P-19,900
+1009,17-Jul-2026,5,Md Rahim,7,Rivet Shelf 5 Feet,P-23,800
+1010,11-Jul-2026,8,Md Mahmud,12,Gondola Shelf,P-16,900
+1011,15-Jan-2026,7,Md Sohel,9,Wall Mounted Arms,P-5,1000
+1012,20-Feb-2026,5,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,1500
+1013,29-Nov-2026,10,Md Alim,3,Slotted Angle 4 Feet,P-19,1000
+1014,16-Mar-2026,11,Md Kamal,8,Middle Rack Shelf,P-14,900
+1015,20-Jan-2026,3,Md Imran,11,Gondola Shelf,P-16,1000
+1016,30-Aug-2026,3,Md Hasan,6,Slotted Channel 2 Inch,P-12,1500
+1017,13-Mar-2026,11,Md Alim,3,Crossbar Arms,P-1,1500
+1018,29-Aug-2026,4,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1100
+1019,12-Nov-2026,13,Md Rahim,7,Slotted Channel 2 Inch,P-12,800
+1020,10-Feb-2026,5,Md Hasan,6,Rivet Shelf 5 Feet,P-23,800
+1021,12-May-2026,14,Md Parvez,2,Slotted Tube 2 Inch,P-10,900
+1022,18-Mar-2026,1,Md Rahim,7,Gridwall Arms,P-3,1200
+1023,08-Nov-2026,11,Md Masud,4,Middle Rack Frame,P-13,1200
+1024,05-Aug-2026,6,Md Mahmud,12,Slatwall Arms,P-4,800
+1025,28-May-2026,7,Md Sohel,9,Crossbar Arms,P-1,900
+1026,04-Jun-2026,2,Md Masud,4,Slotted Angle 3 Feet,P-18,800
+1027,25-Jan-2026,3,Md Masud,4,Slotted Tube 2 Inch,P-10,900
+1028,03-Aug-2026,14,Md Rahim,7,Gondola Shelf,P-16,1500
+1029,15-Nov-2026,12,Md Rashed,10,Wall Mounted Arms,P-5,1100
+1030,02-Feb-2026,10,Md Imran,11,Slotted Channel 2 Inch,P-12,800
+1031,13-Sep-2026,10,Md Rashed,10,Slotted Angle 4 Feet,P-19,1200
+1032,02-Oct-2026,4,Md Parvez,2,Crossbar Arms,P-1,800
+1033,20-Nov-2026,13,Md Alim,3,Rivet Shelf 5 Feet,P-23,1200
+1034,22-Oct-2026,8,Md Rakib,5,Slotted Tube 1 Inch,P-9,900
+1035,15-Mar-2026,15,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,1000
+1036,08-Aug-2026,12,Md Rashed,10,Rivet Shelf 4 Feet,P-22,800
+1037,11-Nov-2026,12,Md Rahim,7,Capsule Punch Back Panel,P-7,1000
+1038,04-May-2026,5,Md Rakib,5,Middle Rack Frame,P-13,1200
+1039,02-Aug-2026,13,Md Masud,4,Rivet Shelf 5 Feet,P-23,900
+1040,07-Dec-2026,7,Md Sohel,9,Middle Rack Frame,P-13,1500
+1041,13-Feb-2026,10,Md Imran,11,Crossbar Arms,P-1,1200
+1042,04-Jul-2026,5,Md Imran,11,Rivet Shelf 5 Feet,P-23,800
+1043,27-Sep-2026,13,Md Alim,3,Slotted Channel 2 Inch,P-12,1200
+1044,17-Sep-2026,9,Md Masud,4,Slotted Tube 1 Inch,P-9,1200
+1045,11-Oct-2026,4,Md Kamal,8,Double Slot Arms,P-2,800
+1046,19-Jul-2026,4,Md Alim,3,Slotted Tube 2 Inch,P-10,1100
+1047,23-Jan-2026,10,Md Rashed,10,Wall Mounted Arms,P-5,1500
+1048,18-Jul-2026,1,Md Masud,4,Capsule Punch Back Panel,P-7,1000
+1049,10-May-2026,12,Md Alim,3,Slotted Angle 3 Feet,P-18,1500
+1050,09-Jan-2026,12,Md Kamal,8,Capsule Punch Back Panel,P-7,1000
+1051,04-Feb-2026,4,Md Parvez,2,Gondola Upright,P-15,1000
+1052,04-May-2026,3,Md Alim,3,Crossbar Arms,P-1,1500
+1053,03-Dec-2026,2,Md Rahim,7,Gridwall Arms,P-3,1500
+1054,23-Feb-2026,13,Md Rahim,7,Slatwall Arms,P-4,1200
+1055,20-Jun-2026,13,Md Parvez,2,Gondola Base,P-17,900
+1056,23-Jan-2026,2,Md Rahim,7,Middle Rack Frame,P-13,1000
+1057,07-Oct-2026,11,Md Alim,3,Slotted Angle 3 Feet,P-18,1000
+1058,26-Nov-2026,5,Md Sohel,9,Slotted Channel 1 Inch,P-11,900
+1059,17-Dec-2026,7,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1100
+1060,23-Dec-2026,12,Md Sohel,9,Crossbar Arms,P-1,1100
+1061,20-Nov-2026,5,Md Rakib,5,Slotted Channel 2 Inch,P-12,900
+1062,11-Mar-2026,9,Md Jamirul,1,Slotted Angle 3 Feet,P-18,800
+1063,23-Aug-2026,8,Md Alim,3,Slotted Tube 2 Inch,P-10,800
+1064,31-May-2026,7,Md Hasan,6,Gridwall Panel,P-8,900
+1065,23-Jan-2026,12,Md Parvez,2,Slotted Channel 1 Inch,P-11,900
+1066,22-Jan-2026,1,Md Rashed,10,Middle Rack Shelf,P-14,1000
+1067,08-Jun-2026,3,Md Alim,3,Slotted Channel 2 Inch,P-12,1200
+1068,23-Jul-2026,15,Md Rashed,10,Gondola Shelf,P-16,1200
+1069,31-Aug-2026,14,Md Jamirul,1,Middle Rack Frame,P-13,1000
+1070,19-Jan-2026,6,Md Hasan,6,Slotted Tube 2 Inch,P-10,1500
+1071,08-Apr-2026,11,Md Kamal,8,Gondola Base,P-17,1000
+1072,02-Jul-2026,14,Md Imran,11,Gondola Shelf,P-16,800
+1073,02-Dec-2026,1,Md Rahim,7,Middle Rack Frame,P-13,1000
+1074,20-May-2026,14,Md Jamirul,1,Wall Mounted Arms,P-5,800
+1075,08-Jul-2026,4,Md Mahmud,12,Gridwall Arms,P-3,1100
+1076,24-Jul-2026,14,Md Rakib,5,Rivet Shelf Support,P-24,1500
+1077,14-Aug-2026,11,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1100
+1078,23-Jun-2026,2,Md Rashed,10,Rivet Shelf 4 Feet,P-22,900
+1079,12-Sep-2026,1,Md Parvez,2,Gridwall Panel,P-8,1500
+1080,12-Sep-2026,11,Md Masud,4,Rivet Shelf 3 Feet,P-21,1000
+1081,23-Sep-2026,10,Md Rakib,5,Slotted Channel 2 Inch,P-12,1000
+1082,12-Feb-2026,5,Md Imran,11,CNC Panel,P-6,1500
+1083,06-Aug-2026,3,Md Kamal,8,Crossbar Arms,P-1,800
+1084,09-Aug-2026,15,Md Parvez,2,Gondola Upright,P-15,1200
+1085,03-Apr-2026,12,Md Rashed,10,Wall Mounted Arms,P-5,1200
+1086,31-May-2026,9,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1000
+1087,22-Feb-2026,7,Md Jamirul,1,Slotted Angle 4 Feet,P-19,800
+1088,17-Jun-2026,5,Md Parvez,2,Gondola Base,P-17,1500
+1089,01-Jun-2026,13,Md Hasan,6,Slotted Channel 2 Inch,P-12,1000
+1090,17-Aug-2026,2,Md Parvez,2,Crossbar Arms,P-1,1200
+1091,07-Aug-2026,4,Md Alim,3,Gridwall Arms,P-3,900
+1092,20-Dec-2026,6,Md Hasan,6,Gridwall Arms,P-3,1100
+1093,29-Jun-2026,2,Md Rashed,10,Gridwall Panel,P-8,1100
+1094,22-Jan-2026,5,Md Rahim,7,Gondola Shelf,P-16,1500
+1095,30-Jun-2026,1,Md Rahim,7,Double Slot Arms,P-2,1200
+1096,11-Aug-2026,4,Md Alim,3,Slotted Channel 1 Inch,P-11,1000
+1097,24-Nov-2026,2,Md Alim,3,Slotted Tube 1 Inch,P-9,800
+1098,08-Feb-2026,4,Md Rakib,5,CNC Panel,P-6,1500
+1099,23-Nov-2026,1,Md Sohel,9,Double Slot Arms,P-2,1100
+1100,06-Jul-2026,8,Md Parvez,2,Rivet Shelf 4 Feet,P-22,1200
+1101,14-Dec-2026,4,Md Alim,3,Gondola Shelf,P-16,900
+1102,16-Jan-2026,1,Md Alim,3,Middle Rack Frame,P-13,900
+1103,08-Nov-2026,13,Md Rakib,5,Slatwall Arms,P-4,1500
+1104,13-Aug-2026,13,Md Rashed,10,Double Slot Arms,P-2,800
+1105,06-Mar-2026,1,Md Hasan,6,Middle Rack Shelf,P-14,800
+1106,01-May-2026,4,Md Mahmud,12,Capsule Punch Back Panel,P-7,1500
+1107,07-Jul-2026,9,Md Rashed,10,Wall Mounted Arms,P-5,1000
+1108,16-Jul-2026,3,Md Masud,4,Middle Rack Frame,P-13,1200
+1109,17-Jan-2026,7,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1200
+1110,20-Mar-2026,3,Md Imran,11,Capsule Punch Back Panel,P-7,1500
+1111,19-Aug-2026,10,Md Hasan,6,Capsule Punch Back Panel,P-7,1000
+1112,10-Jul-2026,15,Md Imran,11,Crossbar Arms,P-1,1100
+1113,09-Feb-2026,9,Md Jamirul,1,Middle Rack Shelf,P-14,1200
+1114,12-Mar-2026,2,Md Hasan,6,Gridwall Panel,P-8,1200
+1115,07-Jul-2026,6,Md Sohel,9,Slotted Channel 2 Inch,P-12,1100
+1116,10-Jun-2026,11,Md Hasan,6,Slotted Tube 2 Inch,P-10,1500
+1117,23-May-2026,5,Md Rakib,5,Slotted Channel 2 Inch,P-12,900
+1118,28-Feb-2026,4,Md Rahim,7,Slotted Angle 4 Feet,P-19,800
+1119,06-Apr-2026,7,Md Rakib,5,Slotted Channel 2 Inch,P-12,1100
+1120,23-Sep-2026,9,Md Imran,11,Gondola Shelf,P-16,1100
+1121,15-Oct-2026,15,Md Rakib,5,Slotted Angle 5 Feet,P-20,800
+1122,15-May-2026,1,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1000
+1123,27-Dec-2026,6,Md Imran,11,Rivet Shelf 5 Feet,P-23,1100
+1124,20-Apr-2026,10,Md Alim,3,Capsule Punch Back Panel,P-7,1200
+1125,27-May-2026,7,Md Hasan,6,Middle Rack Shelf,P-14,1500
+1126,09-Sep-2026,13,Md Imran,11,Slatwall Arms,P-4,900
+1127,04-Mar-2026,15,Md Kamal,8,Slotted Angle 4 Feet,P-19,900
+1128,07-Feb-2026,7,Md Kamal,8,Gondola Shelf,P-16,1100
+1129,30-Mar-2026,10,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+1130,16-Aug-2026,14,Md Imran,11,Gondola Base,P-17,800
+1131,16-Dec-2026,8,Md Kamal,8,Gondola Shelf,P-16,1000
+1132,08-Dec-2026,7,Md Sohel,9,Slotted Channel 1 Inch,P-11,1000
+1133,30-Dec-2026,4,Md Hasan,6,Slotted Angle 3 Feet,P-18,800
+1134,09-Oct-2026,6,Md Masud,4,Gondola Shelf,P-16,1200
+1135,29-May-2026,3,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1000
+1136,22-Mar-2026,8,Md Imran,11,Gondola Upright,P-15,1500
+1137,30-Dec-2026,14,Md Mahmud,12,Slotted Angle 5 Feet,P-20,1500
+1138,23-Nov-2026,2,Md Rashed,10,Wall Mounted Arms,P-5,900
+1139,05-Jul-2026,12,Md Sohel,9,Slotted Angle 5 Feet,P-20,1200
+1140,25-Apr-2026,2,Md Sohel,9,Gondola Upright,P-15,800
+1141,13-Apr-2026,3,Md Rakib,5,Middle Rack Frame,P-13,900
+1142,02-May-2026,1,Md Rakib,5,Capsule Punch Back Panel,P-7,1100
+1143,14-Jan-2026,5,Md Rashed,10,Slotted Tube 1 Inch,P-9,1000
+1144,11-Oct-2026,8,Md Rahim,7,Gondola Upright,P-15,1200
+1145,08-Jul-2026,8,Md Rashed,10,Slotted Channel 2 Inch,P-12,1100
+1146,10-Oct-2026,4,Md Masud,4,Gondola Base,P-17,900
+1147,10-Nov-2026,10,Md Mahmud,12,Middle Rack Shelf,P-14,800
+1148,03-Feb-2026,7,Md Imran,11,Capsule Punch Back Panel,P-7,1000
+1149,23-Jul-2026,13,Md Kamal,8,Slotted Tube 1 Inch,P-9,1500
+1150,03-Sep-2026,4,Md Rahim,7,Slotted Angle 4 Feet,P-19,1200
+1151,30-Jul-2026,12,Md Rahim,7,Gridwall Panel,P-8,1100
+1152,22-Oct-2026,1,Md Rahim,7,Gridwall Panel,P-8,800
+1153,06-Mar-2026,14,Md Rahim,7,Gridwall Arms,P-3,1000
+1154,25-Nov-2026,10,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+1155,19-Aug-2026,9,Md Parvez,2,Double Slot Arms,P-2,1100
+1156,15-Dec-2026,12,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1200
+1157,26-Jun-2026,14,Md Alim,3,Slotted Angle 4 Feet,P-19,900
+1158,10-Oct-2026,11,Md Alim,3,Slatwall Arms,P-4,1500
+1159,28-Oct-2026,3,Md Mahmud,12,CNC Panel,P-6,900
+1160,08-Mar-2026,1,Md Parvez,2,Capsule Punch Back Panel,P-7,1100
+1161,15-Sep-2026,3,Md Sohel,9,Gridwall Arms,P-3,800
+1162,05-Mar-2026,9,Md Imran,11,Slotted Tube 2 Inch,P-10,1200
+1163,20-Mar-2026,13,Md Kamal,8,Double Slot Arms,P-2,1000
+1164,26-Mar-2026,11,Md Hasan,6,Gondola Upright,P-15,900
+1165,15-Jun-2026,6,Md Jamirul,1,Middle Rack Frame,P-13,1500
+1166,26-Apr-2026,11,Md Masud,4,Gondola Shelf,P-16,1000
+1167,23-Sep-2026,5,Md Parvez,2,Slotted Channel 1 Inch,P-11,1000
+1168,10-Feb-2026,1,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1000
+1169,11-Apr-2026,8,Md Imran,11,Rivet Shelf 3 Feet,P-21,1500
+1170,10-Oct-2026,12,Md Rakib,5,Wall Mounted Arms,P-5,1000
+1171,06-Mar-2026,13,Md Masud,4,Gondola Upright,P-15,1500
+1172,05-Jun-2026,6,Md Rakib,5,Capsule Punch Back Panel,P-7,1200
+1173,01-Oct-2026,5,Md Hasan,6,Slotted Angle 4 Feet,P-19,800
+1174,15-Sep-2026,1,Md Mahmud,12,Gridwall Panel,P-8,1500
+1175,28-Mar-2026,15,Md Kamal,8,Gridwall Panel,P-8,1200
+1176,25-Oct-2026,2,Md Rakib,5,Gridwall Arms,P-3,900
+1177,29-Mar-2026,9,Md Sohel,9,Slotted Channel 2 Inch,P-12,1500
+1178,16-Nov-2026,14,Md Alim,3,Slotted Channel 1 Inch,P-11,1500
+1179,06-Nov-2026,2,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1000
+1180,16-Oct-2026,13,Md Rakib,5,Gondola Shelf,P-16,800
+1181,15-Jan-2026,5,Md Sohel,9,Slatwall Arms,P-4,800
+1182,24-Jan-2026,2,Md Parvez,2,Middle Rack Shelf,P-14,1500
+1183,23-Oct-2026,10,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1000
+1184,30-Nov-2026,10,Md Kamal,8,Slotted Angle 4 Feet,P-19,900
+1185,20-Oct-2026,11,Md Alim,3,Gondola Shelf,P-16,1100
+1186,13-Nov-2026,9,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1500
+1187,16-Jan-2026,10,Md Sohel,9,Slotted Channel 2 Inch,P-12,1100
+1188,18-Nov-2026,7,Md Imran,11,Slotted Angle 4 Feet,P-19,1200
+1189,29-May-2026,5,Md Rakib,5,Gridwall Arms,P-3,1500
+1190,04-Jun-2026,7,Md Hasan,6,Slotted Channel 1 Inch,P-11,1100
+1191,06-May-2026,12,Md Masud,4,Wall Mounted Arms,P-5,1500
+1192,27-Jul-2026,12,Md Masud,4,Middle Rack Shelf,P-14,1000
+1193,21-Aug-2026,8,Md Rakib,5,Gondola Shelf,P-16,800
+1194,19-Dec-2026,3,Md Alim,3,Slotted Angle 4 Feet,P-19,800
+1195,22-Mar-2026,3,Md Sohel,9,Rivet Shelf Support,P-24,1100
+1196,01-Aug-2026,6,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1100
+1197,26-Aug-2026,6,Md Rakib,5,Capsule Punch Back Panel,P-7,900
+1198,24-Jun-2026,5,Md Sohel,9,Slatwall Arms,P-4,1200
+1199,15-Mar-2026,4,Md Sohel,9,Slotted Tube 2 Inch,P-10,1000
+1200,13-Jun-2026,5,Md Rashed,10,Slatwall Arms,P-4,1500
+1201,26-Jun-2026,8,Md Imran,11,Slotted Tube 1 Inch,P-9,1100
+1202,08-Mar-2026,11,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1000
+1203,21-Sep-2026,12,Md Alim,3,Crossbar Arms,P-1,1200
+1204,24-Feb-2026,6,Md Alim,3,Rivet Shelf 4 Feet,P-22,1000
+1205,04-May-2026,9,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1100
+1206,04-Mar-2026,6,Md Rahim,7,Slotted Angle 4 Feet,P-19,1000
+1207,19-Aug-2026,12,Md Rashed,10,Middle Rack Frame,P-13,900
+1208,14-Mar-2026,15,Md Rakib,5,Rivet Shelf 5 Feet,P-23,800
+1209,26-Jan-2026,4,Md Kamal,8,Slotted Tube 1 Inch,P-9,1000
+1210,16-Jul-2026,5,Md Rashed,10,Slotted Channel 1 Inch,P-11,1200
+1211,03-Aug-2026,2,Md Parvez,2,Slotted Tube 2 Inch,P-10,900
+1212,23-Mar-2026,2,Md Masud,4,Capsule Punch Back Panel,P-7,1000
+1213,23-Oct-2026,15,Md Jamirul,1,Double Slot Arms,P-2,1500
+1214,10-Jun-2026,8,Md Mahmud,12,CNC Panel,P-6,900
+1215,23-Mar-2026,3,Md Imran,11,Slotted Angle 5 Feet,P-20,1100
+1216,21-Sep-2026,8,Md Rashed,10,Crossbar Arms,P-1,1100
+1217,13-Sep-2026,15,Md Sohel,9,Crossbar Arms,P-1,1000
+1218,12-Sep-2026,14,Md Rahim,7,Gridwall Arms,P-3,800
+1219,16-Feb-2026,9,Md Rahim,7,Rivet Shelf Support,P-24,1100
+1220,16-Sep-2026,8,Md Rakib,5,Crossbar Arms,P-1,1100
+1221,04-May-2026,11,Md Mahmud,12,Middle Rack Shelf,P-14,900
+1222,26-Oct-2026,7,Md Jamirul,1,Middle Rack Frame,P-13,1000
+1223,25-Jan-2026,14,Md Sohel,9,Slotted Tube 1 Inch,P-9,800
+1224,25-May-2026,14,Md Masud,4,Slatwall Arms,P-4,1100
+1225,02-Nov-2026,6,Md Imran,11,Slotted Angle 3 Feet,P-18,1500
+1226,11-Dec-2026,10,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1100
+1227,27-May-2026,6,Md Mahmud,12,Middle Rack Frame,P-13,1200
+1228,05-Jan-2026,12,Md Kamal,8,Gondola Upright,P-15,800
+1229,09-Aug-2026,3,Md Parvez,2,Slotted Channel 2 Inch,P-12,900
+1230,16-May-2026,6,Md Rakib,5,Slatwall Arms,P-4,1500
+1231,07-Jul-2026,11,Md Rashed,10,Rivet Shelf Support,P-24,1100
+1232,07-Jul-2026,8,Md Rakib,5,Crossbar Arms,P-1,800
+1233,25-Jul-2026,10,Md Sohel,9,Gridwall Arms,P-3,800
+1234,19-Oct-2026,7,Md Jamirul,1,Gondola Base,P-17,1200
+1235,10-Apr-2026,14,Md Masud,4,Slotted Channel 1 Inch,P-11,1000
+1236,11-Oct-2026,3,Md Rashed,10,Slotted Tube 1 Inch,P-9,1000
+1237,07-Feb-2026,9,Md Masud,4,Slotted Tube 1 Inch,P-9,1100
+1238,16-Sep-2026,3,Md Rashed,10,Slotted Channel 1 Inch,P-11,1100
+1239,09-Oct-2026,3,Md Parvez,2,Double Slot Arms,P-2,1000
+1240,16-Nov-2026,3,Md Masud,4,Slatwall Arms,P-4,1500
+1241,09-Nov-2026,10,Md Parvez,2,Rivet Shelf 3 Feet,P-21,800
+1242,07-Mar-2026,3,Md Jamirul,1,Gridwall Panel,P-8,800
+1243,21-Jul-2026,10,Md Parvez,2,Middle Rack Frame,P-13,1000
+1244,23-Jun-2026,12,Md Rakib,5,Slotted Angle 4 Feet,P-19,1200
+1245,07-Jul-2026,13,Md Masud,4,Wall Mounted Arms,P-5,900
+1246,12-Apr-2026,3,Md Imran,11,Wall Mounted Arms,P-5,1200
+1247,18-Sep-2026,9,Md Imran,11,Rivet Shelf 4 Feet,P-22,1100
+1248,14-Sep-2026,11,Md Jamirul,1,Slotted Channel 1 Inch,P-11,800
+1249,24-Jan-2026,3,Md Sohel,9,Capsule Punch Back Panel,P-7,800
+1250,12-Mar-2026,10,Md Rakib,5,Gridwall Arms,P-3,1500
+1251,20-Jun-2026,5,Md Imran,11,Wall Mounted Arms,P-5,1100
+1252,23-Sep-2026,9,Md Rakib,5,CNC Panel,P-6,1100
+1253,18-Mar-2026,5,Md Hasan,6,Gondola Base,P-17,1200
+1254,21-Sep-2026,7,Md Mahmud,12,Wall Mounted Arms,P-5,900
+1255,17-Jun-2026,9,Md Rakib,5,Slotted Angle 3 Feet,P-18,1200
+1256,13-Jun-2026,15,Md Parvez,2,Crossbar Arms,P-1,900
+1257,21-Jul-2026,8,Md Rashed,10,Gondola Base,P-17,1200
+1258,03-Jun-2026,14,Md Hasan,6,Slotted Channel 2 Inch,P-12,1200
+1259,22-Jun-2026,13,Md Alim,3,Slatwall Arms,P-4,1200
+1260,18-Sep-2026,7,Md Sohel,9,Middle Rack Frame,P-13,1200
+1261,08-Sep-2026,15,Md Rahim,7,Slotted Channel 1 Inch,P-11,1500
+1262,16-Oct-2026,5,Md Imran,11,Slatwall Arms,P-4,1000
+1263,01-Sep-2026,2,Md Alim,3,Slotted Channel 1 Inch,P-11,800
+1264,08-Jul-2026,4,Md Rakib,5,Gondola Base,P-17,1000
+1265,11-Dec-2026,3,Md Jamirul,1,Double Slot Arms,P-2,800
+1266,02-Aug-2026,5,Md Rahim,7,Capsule Punch Back Panel,P-7,1200
+1267,07-Jun-2026,1,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1500
+1268,19-Dec-2026,10,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1500
+1269,14-Jan-2026,11,Md Rakib,5,Gondola Shelf,P-16,1200
+1270,31-Aug-2026,8,Md Rashed,10,Gondola Shelf,P-16,1000
+1271,02-Dec-2026,1,Md Rashed,10,Gondola Base,P-17,1200
+1272,23-Oct-2026,11,Md Kamal,8,Rivet Shelf 5 Feet,P-23,900
+1273,27-Jan-2026,1,Md Sohel,9,Gridwall Arms,P-3,1200
+1274,03-Sep-2026,3,Md Imran,11,Slotted Angle 5 Feet,P-20,900
+1275,26-Sep-2026,5,Md Rashed,10,Rivet Shelf 5 Feet,P-23,1500
+1276,14-Nov-2026,9,Md Mahmud,12,Slotted Channel 2 Inch,P-12,1100
+1277,17-Mar-2026,15,Md Masud,4,Slotted Angle 5 Feet,P-20,1500
+1278,05-May-2026,7,Md Hasan,6,Slotted Angle 4 Feet,P-19,800
+1279,21-Oct-2026,15,Md Kamal,8,Double Slot Arms,P-2,1500
+1280,26-Feb-2026,4,Md Sohel,9,Gridwall Panel,P-8,900
+1281,10-Jan-2026,5,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1100
+1282,10-Jun-2026,11,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+1283,19-Mar-2026,6,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1100
+1284,20-Dec-2026,7,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,900
+1285,30-Jul-2026,1,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1200
+1286,10-Nov-2026,5,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,1100
+1287,01-Feb-2026,14,Md Masud,4,Slotted Channel 2 Inch,P-12,1500
+1288,12-Mar-2026,7,Md Sohel,9,Slotted Channel 2 Inch,P-12,1200
+1289,17-Apr-2026,7,Md Rakib,5,Gondola Shelf,P-16,1200
+1290,16-Jun-2026,12,Md Hasan,6,Slotted Tube 1 Inch,P-9,1500
+1291,02-Sep-2026,1,Md Masud,4,Gondola Upright,P-15,1200
+1292,12-Jul-2026,8,Md Rahim,7,Slatwall Arms,P-4,1000
+1293,30-Mar-2026,6,Md Sohel,9,Rivet Shelf Support,P-24,1100
+1294,30-Sep-2026,5,Md Rashed,10,Rivet Shelf 3 Feet,P-21,1000
+1295,07-Oct-2026,2,Md Rashed,10,Rivet Shelf 3 Feet,P-21,1000
+1296,13-Dec-2026,11,Md Alim,3,Gridwall Panel,P-8,1500
+1297,15-Dec-2026,6,Md Masud,4,Slotted Angle 4 Feet,P-19,1500
+1298,21-Dec-2026,11,Md Masud,4,CNC Panel,P-6,1000
+1299,09-Nov-2026,11,Md Jamirul,1,Gridwall Panel,P-8,1100
+1300,09-Apr-2026,11,Md Kamal,8,Gondola Base,P-17,900
+1301,23-May-2026,6,Md Mahmud,12,Gondola Base,P-17,1200
+1302,02-Jun-2026,4,Md Sohel,9,CNC Panel,P-6,900
+1303,02-Jun-2026,4,Md Rahim,7,Gondola Base,P-17,1000
+1304,27-Dec-2026,15,Md Sohel,9,Double Slot Arms,P-2,900
+1305,20-Dec-2026,4,Md Parvez,2,Slotted Angle 3 Feet,P-18,1500
+1306,08-Sep-2026,6,Md Sohel,9,Slotted Channel 2 Inch,P-12,1000
+1307,03-Sep-2026,13,Md Imran,11,Capsule Punch Back Panel,P-7,1000
+1308,14-Oct-2026,6,Md Rakib,5,Gondola Base,P-17,1500
+1309,21-May-2026,4,Md Imran,11,Gridwall Arms,P-3,1000
+1310,04-Mar-2026,13,Md Rakib,5,Double Slot Arms,P-2,1200
+1311,13-Dec-2026,10,Md Rahim,7,Slotted Angle 3 Feet,P-18,1200
+1312,14-Jul-2026,5,Md Rakib,5,Capsule Punch Back Panel,P-7,1100
+1313,26-Jun-2026,13,Md Parvez,2,Capsule Punch Back Panel,P-7,900
+1314,29-May-2026,5,Md Rahim,7,Gondola Shelf,P-16,800
+1315,28-May-2026,4,Md Hasan,6,Slotted Channel 1 Inch,P-11,1500
+1316,10-Feb-2026,13,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,1000
+1317,15-Aug-2026,4,Md Masud,4,Rivet Shelf 4 Feet,P-22,1500
+1318,12-May-2026,10,Md Alim,3,Double Slot Arms,P-2,1500
+1319,03-Sep-2026,15,Md Kamal,8,Slotted Angle 3 Feet,P-18,900
+1320,14-Apr-2026,9,Md Imran,11,Gondola Upright,P-15,1200
+1321,19-May-2026,13,Md Masud,4,Gridwall Panel,P-8,1200
+1322,23-Dec-2026,11,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1000
+1323,12-Mar-2026,5,Md Imran,11,Wall Mounted Arms,P-5,800
+1324,12-Nov-2026,2,Md Kamal,8,Gridwall Panel,P-8,1500
+1325,28-Oct-2026,8,Md Masud,4,Gondola Base,P-17,900
+1326,05-May-2026,13,Md Masud,4,Slatwall Arms,P-4,800
+1327,09-Dec-2026,4,Md Rashed,10,Slotted Channel 2 Inch,P-12,1200
+1328,26-Apr-2026,1,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1500
+1329,30-Apr-2026,6,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+1330,21-Feb-2026,8,Md Alim,3,Slotted Angle 4 Feet,P-19,1100
+1331,19-Jun-2026,2,Md Rakib,5,Capsule Punch Back Panel,P-7,1500
+1332,30-Aug-2026,2,Md Parvez,2,Slotted Tube 1 Inch,P-9,800
+1333,15-Dec-2026,12,Md Hasan,6,Slotted Angle 4 Feet,P-19,900
+1334,03-Jan-2026,12,Md Masud,4,CNC Panel,P-6,1200
+1335,22-Mar-2026,15,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1100
+1336,01-Dec-2026,5,Md Hasan,6,Slotted Angle 3 Feet,P-18,1100
+1337,02-Sep-2026,14,Md Rashed,10,Slotted Channel 1 Inch,P-11,1500
+1338,13-Apr-2026,10,Md Alim,3,Double Slot Arms,P-2,1000
+1339,14-Jun-2026,8,Md Hasan,6,Slotted Channel 2 Inch,P-12,1000
+1340,27-Nov-2026,10,Md Rakib,5,Gondola Base,P-17,800
+1341,15-Feb-2026,11,Md Kamal,8,Gondola Base,P-17,1500
+1342,21-Oct-2026,8,Md Kamal,8,Gondola Shelf,P-16,900
+1343,01-Oct-2026,1,Md Masud,4,CNC Panel,P-6,1500
+1344,20-Jan-2026,11,Md Mahmud,12,Slotted Tube 2 Inch,P-10,900
+1345,02-Aug-2026,11,Md Imran,11,Slotted Angle 3 Feet,P-18,900
+1346,19-Jan-2026,15,Md Masud,4,Slotted Channel 2 Inch,P-12,1100
+1347,11-Sep-2026,4,Md Jamirul,1,Gondola Shelf,P-16,900
+1348,29-May-2026,13,Md Imran,11,Rivet Shelf 3 Feet,P-21,800
+1349,05-Jan-2026,11,Md Rakib,5,Slotted Angle 4 Feet,P-19,1000
+1350,18-Oct-2026,7,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1200
+1351,24-Feb-2026,10,Md Kamal,8,Gridwall Panel,P-8,1000
+1352,26-May-2026,11,Md Rashed,10,Slotted Angle 3 Feet,P-18,1100
+1353,25-Nov-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,1200
+1354,26-Sep-2026,6,Md Parvez,2,Middle Rack Frame,P-13,1100
+1355,10-Mar-2026,9,Md Hasan,6,Rivet Shelf Support,P-24,1200
+1356,28-Aug-2026,5,Md Masud,4,Wall Mounted Arms,P-5,1000
+1357,09-Apr-2026,7,Md Jamirul,1,Rivet Shelf Support,P-24,800
+1358,19-Jun-2026,4,Md Rahim,7,Wall Mounted Arms,P-5,900
+1359,23-Aug-2026,1,Md Rahim,7,Crossbar Arms,P-1,1500
+1360,12-May-2026,14,Md Sohel,9,Gondola Shelf,P-16,1500
+1361,06-Apr-2026,15,Md Masud,4,Crossbar Arms,P-1,800
+1362,22-Jun-2026,12,Md Masud,4,Gondola Shelf,P-16,1000
+1363,18-Oct-2026,2,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1500
+1364,09-Apr-2026,9,Md Rashed,10,Gondola Upright,P-15,900
+1365,09-Nov-2026,10,Md Jamirul,1,Gondola Shelf,P-16,1500
+1366,27-Jul-2026,10,Md Kamal,8,Gridwall Panel,P-8,1100
+1367,21-Sep-2026,5,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1000
+1368,14-Feb-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,1100
+1369,09-Dec-2026,6,Md Parvez,2,Slotted Tube 1 Inch,P-9,800
+1370,05-Apr-2026,10,Md Parvez,2,Slotted Angle 3 Feet,P-18,900
+1371,02-Sep-2026,15,Md Parvez,2,Slotted Angle 4 Feet,P-19,1000
+1372,08-May-2026,12,Md Alim,3,Slotted Channel 2 Inch,P-12,800
+1373,14-May-2026,9,Md Kamal,8,Middle Rack Shelf,P-14,1100
+1374,01-May-2026,13,Md Hasan,6,CNC Panel,P-6,1100
+1375,17-May-2026,4,Md Kamal,8,Gondola Shelf,P-16,1000
+1376,04-Jun-2026,10,Md Imran,11,Slotted Tube 1 Inch,P-9,1200
+1377,21-Oct-2026,7,Md Masud,4,Capsule Punch Back Panel,P-7,800
+1378,14-May-2026,1,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1500
+1379,04-Jul-2026,6,Md Rakib,5,Middle Rack Frame,P-13,1500
+1380,01-May-2026,11,Md Rahim,7,Slotted Tube 1 Inch,P-9,800
+1381,08-Dec-2026,7,Md Parvez,2,Middle Rack Shelf,P-14,800
+1382,27-Aug-2026,15,Md Masud,4,Wall Mounted Arms,P-5,1000
+1383,23-Mar-2026,12,Md Alim,3,Wall Mounted Arms,P-5,1100
+1384,18-Dec-2026,10,Md Hasan,6,Slotted Channel 2 Inch,P-12,1200
+1385,27-Dec-2026,11,Md Alim,3,Slotted Angle 5 Feet,P-20,1000
+1386,20-Dec-2026,4,Md Imran,11,Slotted Channel 1 Inch,P-11,800
+1387,24-Nov-2026,7,Md Imran,11,Middle Rack Shelf,P-14,1000
+1388,08-Jul-2026,12,Md Imran,11,Capsule Punch Back Panel,P-7,1200
+1389,24-Apr-2026,12,Md Rakib,5,Gridwall Panel,P-8,900
+1390,10-Mar-2026,6,Md Kamal,8,CNC Panel,P-6,1100
+1391,20-Mar-2026,7,Md Hasan,6,Crossbar Arms,P-1,1100
+1392,07-Nov-2026,12,Md Alim,3,Crossbar Arms,P-1,1000
+1393,01-Aug-2026,12,Md Masud,4,CNC Panel,P-6,1500
+1394,09-Oct-2026,15,Md Kamal,8,Crossbar Arms,P-1,1100
+1395,03-Oct-2026,4,Md Kamal,8,Slotted Angle 5 Feet,P-20,1500
+1396,22-Apr-2026,13,Md Sohel,9,Rivet Shelf 3 Feet,P-21,900
+1397,15-Dec-2026,7,Md Parvez,2,Middle Rack Shelf,P-14,1200
+1398,11-Feb-2026,9,Md Imran,11,Slatwall Arms,P-4,1200
+1399,17-Aug-2026,14,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1200
+1400,27-Dec-2026,6,Md Masud,4,Gridwall Panel,P-8,1000
+1401,09-Feb-2026,7,Md Parvez,2,Gondola Shelf,P-16,1200
+1402,27-Feb-2026,2,Md Masud,4,CNC Panel,P-6,800
+1403,08-Oct-2026,12,Md Sohel,9,Slotted Channel 1 Inch,P-11,1200
+1404,14-Apr-2026,15,Md Rakib,5,Rivet Shelf Support,P-24,1200
+1405,02-Oct-2026,10,Md Mahmud,12,Slotted Channel 2 Inch,P-12,900
+1406,26-Mar-2026,2,Md Alim,3,Slotted Angle 3 Feet,P-18,1000
+1407,24-Sep-2026,2,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1100
+1408,01-Mar-2026,10,Md Jamirul,1,Slatwall Arms,P-4,1500
+1409,16-Apr-2026,5,Md Hasan,6,Slotted Tube 1 Inch,P-9,1500
+1410,26-Oct-2026,7,Md Rahim,7,Slotted Tube 1 Inch,P-9,1100
+1411,16-Feb-2026,6,Md Masud,4,Rivet Shelf 5 Feet,P-23,1200
+1412,17-Aug-2026,3,Md Hasan,6,Rivet Shelf 3 Feet,P-21,800
+1413,21-Aug-2026,14,Md Imran,11,Rivet Shelf Support,P-24,900
+1414,20-Sep-2026,3,Md Imran,11,Slotted Channel 1 Inch,P-11,1100
+1415,22-Aug-2026,7,Md Rashed,10,Slotted Angle 3 Feet,P-18,1200
+1416,30-Jan-2026,5,Md Imran,11,Rivet Shelf 3 Feet,P-21,1200
+1417,25-Aug-2026,15,Md Masud,4,Wall Mounted Arms,P-5,1500
+1418,07-Jun-2026,12,Md Imran,11,Rivet Shelf 3 Feet,P-21,1500
+1419,12-Jan-2026,11,Md Rashed,10,Crossbar Arms,P-1,1100
+1420,11-May-2026,14,Md Rashed,10,Slotted Angle 3 Feet,P-18,800
+1421,22-Apr-2026,14,Md Jamirul,1,Gridwall Panel,P-8,1200
+1422,07-Feb-2026,6,Md Kamal,8,Rivet Shelf Support,P-24,800
+1423,05-Aug-2026,5,Md Hasan,6,Double Slot Arms,P-2,1000
+1424,25-Dec-2026,5,Md Hasan,6,Double Slot Arms,P-2,800
+1425,05-Oct-2026,13,Md Rakib,5,Gridwall Panel,P-8,800
+1426,05-Feb-2026,8,Md Parvez,2,Slotted Channel 2 Inch,P-12,1100
+1427,17-Jan-2026,14,Md Kamal,8,Middle Rack Frame,P-13,1000
+1428,29-Jul-2026,6,Md Hasan,6,Slotted Channel 2 Inch,P-12,900
+1429,11-Mar-2026,12,Md Parvez,2,Gondola Base,P-17,1500
+1430,27-Nov-2026,14,Md Rahim,7,Capsule Punch Back Panel,P-7,1100
+1431,11-Jul-2026,6,Md Rakib,5,Middle Rack Frame,P-13,1100
+1432,18-Aug-2026,2,Md Rashed,10,Slotted Tube 1 Inch,P-9,1100
+1433,12-Jul-2026,11,Md Kamal,8,Rivet Shelf Support,P-24,800
+1434,16-Dec-2026,9,Md Sohel,9,Gondola Shelf,P-16,1500
+1435,04-Oct-2026,15,Md Sohel,9,Slotted Angle 5 Feet,P-20,900
+1436,01-Dec-2026,2,Md Sohel,9,Rivet Shelf 5 Feet,P-23,1000
+1437,02-Mar-2026,15,Md Rakib,5,Middle Rack Shelf,P-14,900
+1438,03-Oct-2026,6,Md Imran,11,Middle Rack Shelf,P-14,1100
+1439,28-Sep-2026,11,Md Rashed,10,Middle Rack Frame,P-13,900
+1440,25-Apr-2026,8,Md Masud,4,Slatwall Arms,P-4,800
+1441,12-Jan-2026,1,Md Rashed,10,Crossbar Arms,P-1,1000
+1442,26-Aug-2026,8,Md Parvez,2,Wall Mounted Arms,P-5,1500
+1443,06-Oct-2026,13,Md Masud,4,Slotted Channel 1 Inch,P-11,1100
+1444,30-Sep-2026,13,Md Hasan,6,Slotted Tube 2 Inch,P-10,1100
+1445,28-Apr-2026,8,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+1446,24-Aug-2026,1,Md Kamal,8,Slotted Tube 1 Inch,P-9,1000
+1447,21-Mar-2026,11,Md Hasan,6,CNC Panel,P-6,1000
+1448,07-Apr-2026,3,Md Masud,4,Wall Mounted Arms,P-5,1500
+1449,27-Feb-2026,4,Md Hasan,6,Slotted Tube 1 Inch,P-9,800
+1450,05-Dec-2026,7,Md Imran,11,Slatwall Arms,P-4,1100
+1451,11-Nov-2026,2,Md Hasan,6,Middle Rack Shelf,P-14,800
+1452,04-May-2026,4,Md Rakib,5,Gondola Base,P-17,900
+1453,04-Feb-2026,7,Md Rakib,5,Gondola Base,P-17,800
+1454,01-Nov-2026,7,Md Rahim,7,Gridwall Panel,P-8,800
+1455,17-Aug-2026,14,Md Hasan,6,Double Slot Arms,P-2,1200
+1456,11-Dec-2026,10,Md Rakib,5,Wall Mounted Arms,P-5,1500
+1457,25-Jan-2026,2,Md Sohel,9,Middle Rack Frame,P-13,900
+1458,23-Jan-2026,12,Md Rakib,5,Rivet Shelf 3 Feet,P-21,1100
+1459,13-Aug-2026,15,Md Kamal,8,Double Slot Arms,P-2,900
+1460,04-Oct-2026,5,Md Rashed,10,Slotted Angle 5 Feet,P-20,900
+1461,29-Jan-2026,2,Md Parvez,2,Wall Mounted Arms,P-5,900
+1462,15-Sep-2026,3,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+1463,30-Apr-2026,11,Md Rakib,5,Gondola Shelf,P-16,1500
+1464,22-Oct-2026,7,Md Kamal,8,Double Slot Arms,P-2,1000
+1465,23-Oct-2026,15,Md Rahim,7,Slotted Angle 5 Feet,P-20,1200
+1466,11-Dec-2026,3,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1000
+1467,02-May-2026,6,Md Kamal,8,CNC Panel,P-6,1000
+1468,15-Mar-2026,5,Md Rakib,5,Gondola Base,P-17,1500
+1469,24-Sep-2026,15,Md Alim,3,Gondola Shelf,P-16,900
+1470,31-Jul-2026,13,Md Parvez,2,Slotted Channel 2 Inch,P-12,1000
+1471,21-May-2026,8,Md Hasan,6,Slotted Channel 1 Inch,P-11,800
+1472,13-Oct-2026,12,Md Sohel,9,Rivet Shelf 3 Feet,P-21,1200
+1473,31-Mar-2026,3,Md Alim,3,Capsule Punch Back Panel,P-7,1500
+1474,14-Dec-2026,15,Md Imran,11,Middle Rack Shelf,P-14,1100
+1475,12-Oct-2026,9,Md Rakib,5,Wall Mounted Arms,P-5,1100
+1476,25-Jan-2026,1,Md Alim,3,Slotted Tube 2 Inch,P-10,1000
+1477,26-Nov-2026,8,Md Rashed,10,Capsule Punch Back Panel,P-7,1500
+1478,15-Jul-2026,8,Md Masud,4,Slatwall Arms,P-4,1200
+1479,13-Jun-2026,4,Md Alim,3,Wall Mounted Arms,P-5,1500
+1480,02-Aug-2026,10,Md Rashed,10,Slotted Angle 3 Feet,P-18,1100
+1481,18-Mar-2026,1,Md Kamal,8,Gridwall Panel,P-8,1000
+1482,12-Jul-2026,15,Md Jamirul,1,Slotted Tube 2 Inch,P-10,900
+1483,03-Oct-2026,8,Md Rakib,5,Gridwall Arms,P-3,1100
+1484,04-May-2026,2,Md Masud,4,Slatwall Arms,P-4,900
+1485,03-Jun-2026,5,Md Rahim,7,Gondola Shelf,P-16,1500
+1486,15-Mar-2026,8,Md Sohel,9,Slotted Channel 2 Inch,P-12,1100
+1487,30-Jan-2026,15,Md Alim,3,Double Slot Arms,P-2,1200
+1488,31-Jul-2026,12,Md Rahim,7,Middle Rack Frame,P-13,1100
+1489,13-Oct-2026,3,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1200
+1490,10-Mar-2026,5,Md Rahim,7,Double Slot Arms,P-2,1100
+1491,05-May-2026,13,Md Mahmud,12,Rivet Shelf Support,P-24,1000
+1492,15-Apr-2026,9,Md Rakib,5,Slotted Angle 3 Feet,P-18,1000
+1493,28-Nov-2026,9,Md Mahmud,12,Gondola Base,P-17,800
+1494,19-Aug-2026,1,Md Masud,4,Slotted Angle 5 Feet,P-20,1000
+1495,17-Feb-2026,10,Md Rakib,5,Slotted Channel 2 Inch,P-12,1200
+1496,08-Apr-2026,4,Md Imran,11,Slotted Channel 2 Inch,P-12,800
+1497,18-May-2026,5,Md Parvez,2,Slotted Tube 2 Inch,P-10,1100
+1498,11-Dec-2026,8,Md Rashed,10,Capsule Punch Back Panel,P-7,1200
+1499,05-Nov-2026,6,Md Rakib,5,Rivet Shelf 5 Feet,P-23,800
+1500,07-Feb-2026,10,Md Imran,11,CNC Panel,P-6,900
+1501,28-Oct-2026,1,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1500
+1502,10-Dec-2026,11,Md Mahmud,12,Rivet Shelf Support,P-24,1200
+1503,22-Apr-2026,7,Md Hasan,6,Slotted Angle 5 Feet,P-20,1100
+1504,17-Apr-2026,15,Md Rakib,5,Slotted Channel 2 Inch,P-12,1000
+1505,05-Jun-2026,3,Md Mahmud,12,Slatwall Arms,P-4,800
+1506,19-Apr-2026,3,Md Rakib,5,Crossbar Arms,P-1,900
+1507,02-Mar-2026,9,Md Rahim,7,Slotted Channel 2 Inch,P-12,1500
+1508,03-Sep-2026,4,Md Imran,11,Gridwall Panel,P-8,900
+1509,23-Dec-2026,7,Md Rakib,5,Middle Rack Shelf,P-14,1200
+1510,27-Dec-2026,12,Md Rashed,10,Double Slot Arms,P-2,900
+1511,23-Jul-2026,2,Md Hasan,6,Rivet Shelf Support,P-24,900
+1512,10-Oct-2026,11,Md Jamirul,1,Gridwall Panel,P-8,1000
+1513,25-May-2026,10,Md Alim,3,Gondola Upright,P-15,1100
+1514,27-Aug-2026,14,Md Mahmud,12,Gondola Shelf,P-16,1200
+1515,29-Nov-2026,15,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1000
+1516,07-Jun-2026,7,Md Kamal,8,Gondola Upright,P-15,1000
+1517,04-Jul-2026,9,Md Jamirul,1,Rivet Shelf Support,P-24,1200
+1518,12-Sep-2026,11,Md Jamirul,1,Capsule Punch Back Panel,P-7,1100
+1519,20-Feb-2026,2,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1500
+1520,29-Aug-2026,8,Md Parvez,2,Slotted Channel 2 Inch,P-12,1000
+1521,15-Apr-2026,14,Md Rashed,10,Slotted Angle 4 Feet,P-19,1000
+1522,10-Jun-2026,7,Md Rashed,10,Capsule Punch Back Panel,P-7,1100
+1523,24-Jan-2026,1,Md Imran,11,Slotted Tube 1 Inch,P-9,1200
+1524,24-Apr-2026,6,Md Masud,4,Gondola Upright,P-15,1500
+1525,16-Mar-2026,4,Md Alim,3,Gondola Shelf,P-16,800
+1526,14-May-2026,8,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1200
+1527,27-Oct-2026,9,Md Rahim,7,Slotted Channel 2 Inch,P-12,1200
+1528,02-Aug-2026,7,Md Rahim,7,Slotted Angle 4 Feet,P-19,1000
+1529,20-Mar-2026,2,Md Rahim,7,Rivet Shelf Support,P-24,900
+1530,18-Jun-2026,2,Md Mahmud,12,Slotted Tube 2 Inch,P-10,900
+1531,14-Jul-2026,10,Md Masud,4,Slotted Angle 4 Feet,P-19,1200
+1532,06-May-2026,14,Md Alim,3,Slotted Tube 2 Inch,P-10,1100
+1533,09-Oct-2026,9,Md Rashed,10,Slatwall Arms,P-4,1500
+1534,17-Dec-2026,6,Md Imran,11,Rivet Shelf 4 Feet,P-22,1000
+1535,12-May-2026,13,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+1536,25-Nov-2026,6,Md Rashed,10,Slotted Angle 3 Feet,P-18,1500
+1537,09-Sep-2026,8,Md Mahmud,12,Slatwall Arms,P-4,1100
+1538,28-Mar-2026,6,Md Parvez,2,Slotted Tube 2 Inch,P-10,1500
+1539,30-Jun-2026,3,Md Parvez,2,Rivet Shelf 3 Feet,P-21,900
+1540,13-Mar-2026,8,Md Parvez,2,Slotted Channel 1 Inch,P-11,1500
+1541,07-Oct-2026,1,Md Kamal,8,Rivet Shelf Support,P-24,1100
+1542,05-Apr-2026,13,Md Rakib,5,Capsule Punch Back Panel,P-7,1200
+1543,25-Nov-2026,8,Md Imran,11,Gondola Upright,P-15,800
+1544,26-Sep-2026,7,Md Sohel,9,Slatwall Arms,P-4,800
+1545,08-Feb-2026,8,Md Rahim,7,Gondola Shelf,P-16,1500
+1546,25-Jan-2026,7,Md Rakib,5,Slotted Angle 4 Feet,P-19,800
+1547,31-Jul-2026,2,Md Hasan,6,Gondola Base,P-17,900
+1548,19-Nov-2026,9,Md Mahmud,12,Gridwall Arms,P-3,900
+1549,04-Feb-2026,8,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1500
+1550,19-Mar-2026,7,Md Sohel,9,Slotted Angle 5 Feet,P-20,800
+1551,22-Apr-2026,12,Md Kamal,8,Gondola Upright,P-15,1200
+1552,22-Aug-2026,5,Md Parvez,2,Gondola Shelf,P-16,1000
+1553,31-Jan-2026,5,Md Alim,3,Capsule Punch Back Panel,P-7,1200
+1554,23-Nov-2026,5,Md Mahmud,12,Slotted Channel 2 Inch,P-12,1500
+1555,12-Nov-2026,4,Md Masud,4,Rivet Shelf 3 Feet,P-21,1100
+1556,04-Dec-2026,8,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1100
+1557,09-Jan-2026,15,Md Kamal,8,Rivet Shelf 5 Feet,P-23,800
+1558,30-Sep-2026,7,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1200
+1559,30-Jul-2026,8,Md Rashed,10,Slotted Tube 2 Inch,P-10,800
+1560,09-Jan-2026,5,Md Rakib,5,Gridwall Panel,P-8,1200
+1561,21-May-2026,12,Md Jamirul,1,Double Slot Arms,P-2,1200
+1562,27-May-2026,14,Md Alim,3,Slotted Angle 5 Feet,P-20,800
+1563,15-Sep-2026,7,Md Rahim,7,Slatwall Arms,P-4,1500
+1564,12-Dec-2026,5,Md Imran,11,Rivet Shelf 3 Feet,P-21,1100
+1565,02-Apr-2026,14,Md Alim,3,Slatwall Arms,P-4,800
+1566,19-Feb-2026,7,Md Sohel,9,Slatwall Arms,P-4,1200
+1567,18-Mar-2026,11,Md Masud,4,Rivet Shelf 5 Feet,P-23,900
+1568,09-Apr-2026,8,Md Kamal,8,Gondola Upright,P-15,1200
+1569,27-Sep-2026,5,Md Kamal,8,Slotted Angle 3 Feet,P-18,1000
+1570,01-Jul-2026,9,Md Masud,4,Slotted Tube 1 Inch,P-9,1000
+1571,23-Jul-2026,9,Md Sohel,9,Middle Rack Frame,P-13,800
+1572,11-Jul-2026,13,Md Sohel,9,Gridwall Arms,P-3,1100
+1573,24-Aug-2026,12,Md Parvez,2,Gondola Shelf,P-16,1200
+1574,05-May-2026,14,Md Rakib,5,Slotted Angle 3 Feet,P-18,1500
+1575,26-Apr-2026,10,Md Masud,4,Middle Rack Frame,P-13,1000
+1576,17-Dec-2026,2,Md Sohel,9,Rivet Shelf 3 Feet,P-21,800
+1577,01-Dec-2026,10,Md Alim,3,Gondola Shelf,P-16,1500
+1578,17-Jan-2026,1,Md Imran,11,Slotted Tube 2 Inch,P-10,800
+1579,27-Jul-2026,4,Md Rashed,10,Slotted Channel 1 Inch,P-11,1100
+1580,13-Jul-2026,3,Md Rahim,7,Rivet Shelf Support,P-24,1200
+1581,01-Sep-2026,2,Md Mahmud,12,Slotted Angle 3 Feet,P-18,800
+1582,23-Nov-2026,1,Md Rahim,7,Double Slot Arms,P-2,800
+1583,26-Dec-2026,14,Md Masud,4,Slotted Channel 1 Inch,P-11,900
+1584,12-Feb-2026,7,Md Parvez,2,Crossbar Arms,P-1,1100
+1585,11-Aug-2026,8,Md Jamirul,1,Rivet Shelf Support,P-24,1500
+1586,19-Jun-2026,2,Md Mahmud,12,Rivet Shelf Support,P-24,1200
+1587,18-Feb-2026,2,Md Masud,4,Middle Rack Shelf,P-14,1200
+1588,22-Jan-2026,12,Md Sohel,9,Rivet Shelf 5 Feet,P-23,900
+1589,19-Apr-2026,9,Md Kamal,8,Crossbar Arms,P-1,1500
+1590,18-Oct-2026,15,Md Rashed,10,Slotted Tube 2 Inch,P-10,1100
+1591,19-May-2026,15,Md Hasan,6,Middle Rack Frame,P-13,800
+1592,08-Feb-2026,14,Md Imran,11,Gondola Shelf,P-16,1500
+1593,24-May-2026,7,Md Mahmud,12,Slotted Channel 2 Inch,P-12,1200
+1594,16-Oct-2026,4,Md Parvez,2,Gondola Shelf,P-16,1500
+1595,17-Jan-2026,9,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,900
+1596,11-Jun-2026,10,Md Rashed,10,Capsule Punch Back Panel,P-7,800
+1597,17-Apr-2026,14,Md Alim,3,Slotted Channel 2 Inch,P-12,1200
+1598,15-Mar-2026,8,Md Hasan,6,Slotted Channel 2 Inch,P-12,1500
+1599,23-Jul-2026,4,Md Hasan,6,Gridwall Panel,P-8,800
+1600,03-Jun-2026,10,Md Kamal,8,Gondola Shelf,P-16,900
+1601,16-Oct-2026,13,Md Masud,4,Gondola Upright,P-15,900
+1602,18-Oct-2026,8,Md Sohel,9,Slotted Angle 3 Feet,P-18,1100
+1603,13-Dec-2026,12,Md Masud,4,Slotted Tube 1 Inch,P-9,1200
+1604,19-Jun-2026,4,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1100
+1605,13-Mar-2026,3,Md Rashed,10,Slotted Angle 5 Feet,P-20,1500
+1606,10-Feb-2026,1,Md Parvez,2,Slatwall Arms,P-4,1200
+1607,27-Jun-2026,4,Md Parvez,2,Slotted Channel 2 Inch,P-12,800
+1608,20-Feb-2026,4,Md Alim,3,Rivet Shelf 4 Feet,P-22,1100
+1609,29-Apr-2026,10,Md Alim,3,Slatwall Arms,P-4,800
+1610,24-Jun-2026,7,Md Alim,3,Slotted Angle 5 Feet,P-20,1200
+1611,11-Nov-2026,12,Md Kamal,8,Slotted Tube 2 Inch,P-10,1200
+1612,23-Jul-2026,2,Md Alim,3,Slotted Tube 2 Inch,P-10,1000
+1613,16-Jan-2026,14,Md Parvez,2,Slotted Channel 1 Inch,P-11,1500
+1614,20-May-2026,3,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1100
+1615,09-Sep-2026,8,Md Jamirul,1,Crossbar Arms,P-1,900
+1616,02-Jul-2026,15,Md Rakib,5,Crossbar Arms,P-1,1200
+1617,12-Jul-2026,9,Md Rahim,7,Gondola Upright,P-15,1100
+1618,06-Apr-2026,2,Md Sohel,9,CNC Panel,P-6,1500
+1619,27-Oct-2026,2,Md Parvez,2,Middle Rack Shelf,P-14,1500
+1620,14-Jul-2026,12,Md Mahmud,12,CNC Panel,P-6,800
+1621,13-Nov-2026,5,Md Sohel,9,Gridwall Arms,P-3,1000
+1622,07-May-2026,7,Md Rahim,7,Rivet Shelf Support,P-24,1500
+1623,07-Feb-2026,7,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+1624,18-May-2026,8,Md Rashed,10,Slotted Channel 2 Inch,P-12,900
+1625,14-Jul-2026,10,Md Kamal,8,Slotted Angle 3 Feet,P-18,1500
+1626,21-Nov-2026,11,Md Sohel,9,Slotted Angle 4 Feet,P-19,900
+1627,19-Jul-2026,9,Md Alim,3,Wall Mounted Arms,P-5,1000
+1628,04-Jul-2026,14,Md Mahmud,12,Slotted Angle 3 Feet,P-18,800
+1629,16-Feb-2026,6,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,800
+1630,07-Jun-2026,9,Md Hasan,6,Double Slot Arms,P-2,1100
+1631,04-Jul-2026,11,Md Sohel,9,Gondola Upright,P-15,1000
+1632,22-Feb-2026,3,Md Hasan,6,Rivet Shelf Support,P-24,900
+1633,14-Feb-2026,1,Md Masud,4,Rivet Shelf 5 Feet,P-23,900
+1634,09-Aug-2026,9,Md Kamal,8,Middle Rack Frame,P-13,1100
+1635,13-Oct-2026,5,Md Parvez,2,Slotted Tube 2 Inch,P-10,1200
+1636,20-Sep-2026,12,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1100
+1637,22-Feb-2026,6,Md Imran,11,Slatwall Arms,P-4,800
+1638,15-Feb-2026,13,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1000
+1639,11-Oct-2026,8,Md Mahmud,12,Double Slot Arms,P-2,800
+1640,02-Nov-2026,6,Md Parvez,2,Slotted Tube 1 Inch,P-9,1200
+1641,16-Jun-2026,7,Md Hasan,6,Gridwall Panel,P-8,1100
+1642,07-Jan-2026,12,Md Rashed,10,Crossbar Arms,P-1,1000
+1643,31-Jul-2026,3,Md Alim,3,Crossbar Arms,P-1,1100
+1644,13-Feb-2026,3,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1500
+1645,14-Oct-2026,12,Md Hasan,6,Slatwall Arms,P-4,900
+1646,20-Oct-2026,8,Md Jamirul,1,Slatwall Arms,P-4,1200
+1647,28-Mar-2026,1,Md Rashed,10,Rivet Shelf 3 Feet,P-21,1500
+1648,14-Jul-2026,2,Md Kamal,8,Crossbar Arms,P-1,900
+1649,13-Mar-2026,14,Md Alim,3,Crossbar Arms,P-1,1000
+1650,04-Jun-2026,12,Md Sohel,9,Slotted Angle 3 Feet,P-18,1000
+1651,10-Sep-2026,5,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,900
+1652,02-Feb-2026,7,Md Rahim,7,Rivet Shelf 3 Feet,P-21,900
+1653,11-Aug-2026,1,Md Parvez,2,Slotted Angle 3 Feet,P-18,1000
+1654,04-Aug-2026,9,Md Imran,11,Slotted Tube 2 Inch,P-10,1000
+1655,05-Sep-2026,10,Md Masud,4,Slotted Angle 3 Feet,P-18,800
+1656,04-Jul-2026,4,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1000
+1657,07-May-2026,13,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1500
+1658,17-Nov-2026,14,Md Alim,3,Slatwall Arms,P-4,1100
+1659,01-Nov-2026,6,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,1200
+1660,11-Apr-2026,4,Md Sohel,9,Double Slot Arms,P-2,1100
+1661,24-Feb-2026,14,Md Rashed,10,Gondola Upright,P-15,900
+1662,05-Jun-2026,6,Md Rahim,7,Capsule Punch Back Panel,P-7,800
+1663,22-Jul-2026,5,Md Mahmud,12,Gridwall Arms,P-3,1000
+1664,14-Nov-2026,8,Md Sohel,9,Slotted Tube 1 Inch,P-9,1100
+1665,18-Jun-2026,6,Md Sohel,9,Gondola Base,P-17,1100
+1666,21-Jun-2026,7,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1100
+1667,30-Nov-2026,10,Md Sohel,9,CNC Panel,P-6,1200
+1668,11-Mar-2026,15,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1000
+1669,14-Jun-2026,8,Md Rakib,5,Double Slot Arms,P-2,1200
+1670,22-Dec-2026,8,Md Masud,4,Gondola Shelf,P-16,900
+1671,03-Sep-2026,2,Md Jamirul,1,Middle Rack Shelf,P-14,1000
+1672,01-Apr-2026,12,Md Rakib,5,Gondola Upright,P-15,1100
+1673,13-Jun-2026,6,Md Hasan,6,Slotted Tube 2 Inch,P-10,1000
+1674,22-Dec-2026,12,Md Masud,4,Slotted Channel 2 Inch,P-12,1500
+1675,09-Sep-2026,3,Md Sohel,9,CNC Panel,P-6,1200
+1676,05-May-2026,8,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1000
+1677,12-Jul-2026,9,Md Parvez,2,Slotted Angle 5 Feet,P-20,1000
+1678,21-Jul-2026,12,Md Rashed,10,Wall Mounted Arms,P-5,1000
+1679,28-Feb-2026,2,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+1680,13-Apr-2026,9,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1200
+1681,07-Oct-2026,15,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,900
+1682,16-Dec-2026,3,Md Masud,4,Slotted Angle 5 Feet,P-20,1200
+1683,14-Jan-2026,5,Md Rahim,7,Gondola Upright,P-15,1500
+1684,25-Aug-2026,10,Md Sohel,9,Rivet Shelf 5 Feet,P-23,1500
+1685,18-Apr-2026,10,Md Imran,11,Double Slot Arms,P-2,1100
+1686,30-May-2026,3,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+1687,05-Feb-2026,15,Md Imran,11,Gondola Base,P-17,1100
+1688,11-Dec-2026,4,Md Jamirul,1,Gondola Shelf,P-16,1100
+1689,13-Mar-2026,13,Md Jamirul,1,Capsule Punch Back Panel,P-7,1500
+1690,05-Jun-2026,13,Md Alim,3,Double Slot Arms,P-2,900
+1691,10-May-2026,1,Md Rahim,7,Slotted Channel 2 Inch,P-12,1500
+1692,20-Mar-2026,10,Md Sohel,9,Gondola Upright,P-15,1500
+1693,05-Aug-2026,6,Md Hasan,6,Slotted Channel 2 Inch,P-12,1100
+1694,07-Feb-2026,10,Md Alim,3,Capsule Punch Back Panel,P-7,1100
+1695,03-Nov-2026,15,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1100
+1696,26-Oct-2026,15,Md Rashed,10,Middle Rack Shelf,P-14,1100
+1697,01-Oct-2026,10,Md Sohel,9,Gondola Base,P-17,1200
+1698,21-Dec-2026,6,Md Rahim,7,Rivet Shelf 5 Feet,P-23,1100
+1699,06-Oct-2026,14,Md Kamal,8,Rivet Shelf 5 Feet,P-23,800
+1700,04-Jul-2026,10,Md Parvez,2,Slotted Angle 3 Feet,P-18,1500
+1701,02-Oct-2026,14,Md Rakib,5,Capsule Punch Back Panel,P-7,1200
+1702,23-Nov-2026,13,Md Sohel,9,Crossbar Arms,P-1,800
+1703,25-Feb-2026,2,Md Masud,4,Rivet Shelf Support,P-24,900
+1704,03-Dec-2026,3,Md Parvez,2,Gridwall Arms,P-3,1500
+1705,01-Jul-2026,1,Md Masud,4,Gondola Base,P-17,900
+1706,28-Nov-2026,12,Md Imran,11,Double Slot Arms,P-2,1200
+1707,23-Jan-2026,15,Md Hasan,6,Middle Rack Shelf,P-14,1200
+1708,27-Nov-2026,5,Md Sohel,9,Rivet Shelf 3 Feet,P-21,1500
+1709,28-Nov-2026,3,Md Rashed,10,Rivet Shelf Support,P-24,1100
+1710,19-Jun-2026,4,Md Masud,4,Crossbar Arms,P-1,1100
+1711,24-Feb-2026,7,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,800
+1712,20-Feb-2026,4,Md Imran,11,Gridwall Panel,P-8,1000
+1713,24-Apr-2026,13,Md Alim,3,Gondola Upright,P-15,1200
+1714,23-Sep-2026,5,Md Rashed,10,Middle Rack Frame,P-13,1200
+1715,25-Oct-2026,6,Md Rahim,7,Gondola Upright,P-15,1500
+1716,22-Oct-2026,15,Md Imran,11,Slotted Tube 1 Inch,P-9,900
+1717,17-Aug-2026,6,Md Kamal,8,Slotted Tube 2 Inch,P-10,1000
+1718,20-Jul-2026,6,Md Sohel,9,CNC Panel,P-6,1100
+1719,14-Dec-2026,13,Md Alim,3,Slotted Tube 1 Inch,P-9,1200
+1720,20-Dec-2026,8,Md Masud,4,Rivet Shelf 5 Feet,P-23,1200
+1721,19-Mar-2026,2,Md Parvez,2,Slotted Channel 2 Inch,P-12,1000
+1722,13-Jan-2026,1,Md Parvez,2,Slotted Angle 4 Feet,P-19,1100
+1723,23-Feb-2026,8,Md Jamirul,1,Gondola Upright,P-15,1000
+1724,01-Aug-2026,3,Md Imran,11,Gondola Upright,P-15,800
+1725,01-Mar-2026,3,Md Rakib,5,Slatwall Arms,P-4,1500
+1726,14-Mar-2026,3,Md Masud,4,CNC Panel,P-6,1000
+1727,09-Jun-2026,9,Md Parvez,2,Slotted Tube 2 Inch,P-10,1000
+1728,22-Aug-2026,5,Md Sohel,9,Rivet Shelf Support,P-24,900
+1729,24-Sep-2026,8,Md Hasan,6,Capsule Punch Back Panel,P-7,1100
+1730,28-Jun-2026,6,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,1100
+1731,19-Feb-2026,3,Md Hasan,6,Gondola Shelf,P-16,1100
+1732,23-Dec-2026,10,Md Rashed,10,Double Slot Arms,P-2,1100
+1733,13-Jun-2026,3,Md Sohel,9,Rivet Shelf 5 Feet,P-23,800
+1734,03-Jun-2026,6,Md Rahim,7,Rivet Shelf Support,P-24,800
+1735,30-Dec-2026,13,Md Rahim,7,Gondola Upright,P-15,800
+1736,12-Jan-2026,7,Md Alim,3,Gridwall Arms,P-3,1000
+1737,28-Nov-2026,11,Md Masud,4,Wall Mounted Arms,P-5,800
+1738,13-Dec-2026,11,Md Rashed,10,Capsule Punch Back Panel,P-7,900
+1739,05-May-2026,1,Md Parvez,2,Gondola Base,P-17,1200
+1740,31-Mar-2026,10,Md Sohel,9,Gondola Upright,P-15,1200
+1741,23-Mar-2026,6,Md Mahmud,12,Gridwall Panel,P-8,1000
+1742,14-Oct-2026,6,Md Kamal,8,Gondola Base,P-17,1100
+1743,25-Aug-2026,3,Md Kamal,8,Gridwall Arms,P-3,900
+1744,27-Jul-2026,7,Md Rashed,10,Slotted Angle 5 Feet,P-20,1500
+1745,05-Apr-2026,14,Md Kamal,8,Middle Rack Shelf,P-14,900
+1746,24-Nov-2026,5,Md Rakib,5,Slatwall Arms,P-4,1500
+1747,10-Aug-2026,15,Md Imran,11,Gondola Shelf,P-16,1100
+1748,15-Jan-2026,14,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1500
+1749,11-Nov-2026,9,Md Alim,3,Gondola Shelf,P-16,900
+1750,19-Aug-2026,7,Md Imran,11,Rivet Shelf 5 Feet,P-23,1200
+1751,08-Aug-2026,4,Md Mahmud,12,Slotted Channel 2 Inch,P-12,1100
+1752,03-Jan-2026,11,Md Imran,11,Rivet Shelf Support,P-24,1500
+1753,20-Apr-2026,6,Md Rakib,5,Gridwall Arms,P-3,900
+1754,23-May-2026,13,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1500
+1755,02-Feb-2026,10,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1200
+1756,22-Feb-2026,6,Md Hasan,6,Gondola Upright,P-15,1200
+1757,06-Apr-2026,15,Md Masud,4,Slotted Angle 3 Feet,P-18,1000
+1758,16-Jun-2026,4,Md Masud,4,Slatwall Arms,P-4,900
+1759,23-Aug-2026,6,Md Jamirul,1,Crossbar Arms,P-1,800
+1760,15-May-2026,10,Md Hasan,6,Middle Rack Frame,P-13,1500
+1761,08-Sep-2026,14,Md Rahim,7,Wall Mounted Arms,P-5,1200
+1762,24-Nov-2026,5,Md Hasan,6,Double Slot Arms,P-2,1000
+1763,02-Nov-2026,3,Md Rashed,10,Wall Mounted Arms,P-5,1100
+1764,09-Nov-2026,15,Md Imran,11,Crossbar Arms,P-1,1100
+1765,28-Oct-2026,11,Md Mahmud,12,Crossbar Arms,P-1,800
+1766,28-Jun-2026,6,Md Rakib,5,Wall Mounted Arms,P-5,1000
+1767,23-Aug-2026,14,Md Hasan,6,Middle Rack Shelf,P-14,1200
+1768,30-Mar-2026,1,Md Imran,11,Slotted Tube 2 Inch,P-10,1500
+1769,28-Dec-2026,5,Md Masud,4,Gridwall Arms,P-3,1000
+1770,11-Nov-2026,10,Md Jamirul,1,Middle Rack Frame,P-13,1200
+1771,13-Feb-2026,7,Md Sohel,9,Gondola Base,P-17,1500
+1772,10-Mar-2026,15,Md Alim,3,Rivet Shelf 5 Feet,P-23,1000
+1773,02-Mar-2026,11,Md Rakib,5,Gridwall Arms,P-3,900
+1774,06-Jun-2026,14,Md Imran,11,CNC Panel,P-6,800
+1775,04-Apr-2026,9,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+1776,22-Dec-2026,9,Md Mahmud,12,Capsule Punch Back Panel,P-7,900
+1777,19-Sep-2026,4,Md Masud,4,Rivet Shelf 5 Feet,P-23,1100
+1778,03-Aug-2026,2,Md Rahim,7,Double Slot Arms,P-2,1200
+1779,12-Mar-2026,1,Md Rashed,10,Gondola Base,P-17,1200
+1780,16-Jul-2026,8,Md Rashed,10,Rivet Shelf 3 Feet,P-21,1100
+1781,06-Apr-2026,7,Md Alim,3,Slotted Tube 2 Inch,P-10,1100
+1782,22-Nov-2026,15,Md Hasan,6,Slotted Angle 4 Feet,P-19,1200
+1783,22-Dec-2026,12,Md Masud,4,Slotted Channel 2 Inch,P-12,1500
+1784,30-Mar-2026,4,Md Masud,4,Slotted Angle 3 Feet,P-18,1200
+1785,27-Mar-2026,5,Md Masud,4,Slotted Channel 1 Inch,P-11,1100
+1786,28-May-2026,3,Md Rahim,7,Slotted Angle 5 Feet,P-20,900
+1787,06-Apr-2026,10,Md Masud,4,Wall Mounted Arms,P-5,1000
+1788,19-Aug-2026,6,Md Alim,3,Capsule Punch Back Panel,P-7,1200
+1789,28-Jan-2026,1,Md Imran,11,Gridwall Arms,P-3,1000
+1790,05-Jan-2026,13,Md Mahmud,12,Rivet Shelf 4 Feet,P-22,1100
+1791,11-Mar-2026,10,Md Masud,4,Slotted Tube 1 Inch,P-9,900
+1792,16-Jul-2026,5,Md Rahim,7,Rivet Shelf 4 Feet,P-22,1200
+1793,16-Sep-2026,6,Md Rahim,7,Rivet Shelf 4 Feet,P-22,1500
+1794,11-Sep-2026,13,Md Hasan,6,Slotted Channel 1 Inch,P-11,1100
+1795,17-Dec-2026,3,Md Jamirul,1,Double Slot Arms,P-2,1100
+1796,01-Aug-2026,14,Md Jamirul,1,Middle Rack Frame,P-13,1500
+1797,16-Aug-2026,6,Md Rashed,10,Slotted Angle 5 Feet,P-20,1100
+1798,27-Mar-2026,4,Md Imran,11,Rivet Shelf Support,P-24,800
+1799,17-Oct-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,800
+1800,23-Apr-2026,6,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1000
+1801,17-Jan-2026,9,Md Jamirul,1,Gridwall Panel,P-8,1000
+1802,26-Apr-2026,5,Md Alim,3,Gondola Upright,P-15,1200
+1803,28-May-2026,2,Md Rashed,10,Rivet Shelf Support,P-24,900
+1804,23-Aug-2026,14,Md Parvez,2,Wall Mounted Arms,P-5,1200
+1805,11-Sep-2026,7,Md Sohel,9,CNC Panel,P-6,1200
+1806,19-Sep-2026,14,Md Parvez,2,Middle Rack Frame,P-13,800
+1807,21-Oct-2026,11,Md Imran,11,Rivet Shelf 4 Feet,P-22,800
+1808,18-May-2026,10,Md Rahim,7,Slotted Angle 5 Feet,P-20,1200
+1809,07-Jul-2026,15,Md Masud,4,Slatwall Arms,P-4,1200
+1810,22-Jan-2026,15,Md Rashed,10,Slatwall Arms,P-4,1500
+1811,14-Aug-2026,3,Md Sohel,9,Slotted Channel 2 Inch,P-12,1200
+1812,22-Apr-2026,7,Md Masud,4,Slotted Angle 3 Feet,P-18,1100
+1813,22-Feb-2026,12,Md Sohel,9,Slotted Channel 1 Inch,P-11,1500
+1814,01-Dec-2026,12,Md Hasan,6,Rivet Shelf 3 Feet,P-21,900
+1815,02-Jun-2026,5,Md Parvez,2,CNC Panel,P-6,800
+1816,19-Aug-2026,13,Md Jamirul,1,CNC Panel,P-6,1000
+1817,28-Jun-2026,13,Md Jamirul,1,Gridwall Arms,P-3,800
+1818,13-Aug-2026,7,Md Alim,3,Wall Mounted Arms,P-5,800
+1819,02-May-2026,12,Md Rakib,5,Capsule Punch Back Panel,P-7,900
+1820,29-Oct-2026,11,Md Rashed,10,Slotted Angle 3 Feet,P-18,1500
+1821,29-Jun-2026,14,Md Parvez,2,Gondola Shelf,P-16,1500
+1822,09-Nov-2026,10,Md Rahim,7,Gridwall Panel,P-8,1500
+1823,08-Aug-2026,5,Md Kamal,8,Slotted Angle 5 Feet,P-20,900
+1824,12-Nov-2026,8,Md Sohel,9,Gridwall Panel,P-8,900
+1825,16-Apr-2026,9,Md Sohel,9,Rivet Shelf 5 Feet,P-23,900
+1826,31-Jan-2026,11,Md Sohel,9,Capsule Punch Back Panel,P-7,1200
+1827,29-Jun-2026,3,Md Hasan,6,Slotted Tube 1 Inch,P-9,1200
+1828,24-May-2026,6,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+1829,03-Oct-2026,14,Md Sohel,9,Slotted Tube 2 Inch,P-10,900
+1830,15-Jun-2026,6,Md Masud,4,Gridwall Arms,P-3,1500
+1831,30-May-2026,1,Md Sohel,9,Slotted Channel 1 Inch,P-11,1000
+1832,21-Oct-2026,6,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1000
+1833,21-Sep-2026,4,Md Parvez,2,Slotted Tube 1 Inch,P-9,1500
+1834,18-Feb-2026,4,Md Imran,11,Slotted Angle 4 Feet,P-19,900
+1835,30-Jul-2026,1,Md Parvez,2,Gondola Shelf,P-16,800
+1836,22-May-2026,7,Md Kamal,8,Wall Mounted Arms,P-5,1500
+1837,06-Mar-2026,6,Md Alim,3,Gridwall Panel,P-8,1500
+1838,09-Mar-2026,4,Md Masud,4,Slotted Angle 5 Feet,P-20,900
+1839,16-Mar-2026,13,Md Kamal,8,Rivet Shelf Support,P-24,1500
+1840,14-Jun-2026,7,Md Jamirul,1,Middle Rack Shelf,P-14,900
+1841,13-Dec-2026,7,Md Kamal,8,CNC Panel,P-6,1100
+1842,08-Sep-2026,5,Md Jamirul,1,Wall Mounted Arms,P-5,900
+1843,23-Oct-2026,12,Md Alim,3,Crossbar Arms,P-1,1500
+1844,18-May-2026,15,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1500
+1845,01-Aug-2026,13,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1100
+1846,20-Aug-2026,7,Md Parvez,2,Middle Rack Frame,P-13,800
+1847,21-Nov-2026,4,Md Imran,11,Gondola Upright,P-15,800
+1848,26-Jul-2026,9,Md Imran,11,Slotted Angle 4 Feet,P-19,1200
+1849,23-May-2026,13,Md Hasan,6,Gondola Shelf,P-16,1500
+1850,08-Jul-2026,4,Md Rahim,7,Gondola Shelf,P-16,1100
+1851,07-Sep-2026,3,Md Jamirul,1,Slatwall Arms,P-4,1000
+1852,25-Oct-2026,15,Md Hasan,6,Slotted Channel 1 Inch,P-11,800
+1853,17-Feb-2026,15,Md Imran,11,Slotted Channel 1 Inch,P-11,1500
+1854,23-Aug-2026,9,Md Jamirul,1,Capsule Punch Back Panel,P-7,1500
+1855,07-Dec-2026,15,Md Masud,4,Slotted Angle 4 Feet,P-19,1500
+1856,03-Jul-2026,9,Md Jamirul,1,Crossbar Arms,P-1,800
+1857,01-Oct-2026,2,Md Parvez,2,Slotted Tube 2 Inch,P-10,1100
+1858,22-Apr-2026,15,Md Rakib,5,Slotted Angle 5 Feet,P-20,1100
+1859,19-Apr-2026,4,Md Parvez,2,Slotted Channel 1 Inch,P-11,1100
+1860,18-May-2026,11,Md Mahmud,12,Gondola Upright,P-15,1000
+1861,26-May-2026,2,Md Masud,4,Middle Rack Shelf,P-14,1000
+1862,08-Oct-2026,9,Md Rashed,10,Slotted Angle 4 Feet,P-19,1200
+1863,08-Mar-2026,9,Md Rakib,5,Gondola Base,P-17,1200
+1864,06-Sep-2026,5,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1000
+1865,16-Dec-2026,2,Md Alim,3,Gondola Base,P-17,800
+1866,24-Jan-2026,13,Md Masud,4,Gridwall Arms,P-3,800
+1867,17-Nov-2026,2,Md Jamirul,1,Middle Rack Frame,P-13,1100
+1868,09-Jan-2026,14,Md Masud,4,Slotted Channel 1 Inch,P-11,800
+1869,22-Mar-2026,3,Md Parvez,2,Slotted Angle 5 Feet,P-20,1100
+1870,22-Aug-2026,5,Md Masud,4,Rivet Shelf 3 Feet,P-21,800
+1871,08-Aug-2026,11,Md Rakib,5,Gridwall Arms,P-3,900
+1872,19-Dec-2026,10,Md Rashed,10,CNC Panel,P-6,900
+1873,29-Nov-2026,9,Md Sohel,9,Gondola Shelf,P-16,1000
+1874,23-Mar-2026,2,Md Alim,3,Slatwall Arms,P-4,1000
+1875,17-Feb-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,1500
+1876,04-Jul-2026,7,Md Mahmud,12,Slotted Channel 1 Inch,P-11,1000
+1877,12-Feb-2026,10,Md Masud,4,CNC Panel,P-6,1000
+1878,07-Dec-2026,5,Md Hasan,6,Slotted Angle 3 Feet,P-18,1500
+1879,26-Mar-2026,9,Md Rashed,10,Middle Rack Shelf,P-14,800
+1880,22-Jul-2026,7,Md Parvez,2,Slotted Tube 1 Inch,P-9,1500
+1881,06-Jun-2026,13,Md Mahmud,12,Gondola Shelf,P-16,1500
+1882,25-Dec-2026,12,Md Alim,3,Slotted Angle 3 Feet,P-18,900
+1883,08-Aug-2026,8,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1500
+1884,16-Feb-2026,1,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+1885,18-Feb-2026,3,Md Rahim,7,Slatwall Arms,P-4,800
+1886,20-Apr-2026,7,Md Mahmud,12,Slotted Channel 1 Inch,P-11,1100
+1887,09-Feb-2026,5,Md Masud,4,Slotted Angle 4 Feet,P-19,900
+1888,31-Oct-2026,12,Md Rakib,5,Middle Rack Shelf,P-14,900
+1889,23-Sep-2026,10,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1500
+1890,16-Aug-2026,9,Md Rashed,10,Slotted Channel 1 Inch,P-11,800
+1891,05-Jan-2026,5,Md Masud,4,Slotted Angle 3 Feet,P-18,1500
+1892,25-Jun-2026,10,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,800
+1893,05-Aug-2026,12,Md Rashed,10,Gridwall Panel,P-8,1500
+1894,09-Mar-2026,4,Md Masud,4,Rivet Shelf 4 Feet,P-22,1100
+1895,06-Feb-2026,10,Md Masud,4,Slotted Angle 4 Feet,P-19,900
+1896,16-Jul-2026,11,Md Jamirul,1,Gondola Shelf,P-16,800
+1897,22-Feb-2026,4,Md Rashed,10,Double Slot Arms,P-2,800
+1898,10-Jun-2026,13,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1000
+1899,03-Jun-2026,5,Md Mahmud,12,Slotted Tube 1 Inch,P-9,900
+1900,15-Jul-2026,15,Md Hasan,6,Slatwall Arms,P-4,900
+1901,25-Nov-2026,4,Md Hasan,6,Double Slot Arms,P-2,1500
+1902,15-Mar-2026,9,Md Parvez,2,Gridwall Arms,P-3,800
+1903,29-Sep-2026,4,Md Parvez,2,Slotted Tube 1 Inch,P-9,1200
+1904,05-Jan-2026,9,Md Kamal,8,Slotted Channel 2 Inch,P-12,1200
+1905,29-Nov-2026,12,Md Rakib,5,Crossbar Arms,P-1,900
+1906,14-Aug-2026,11,Md Rakib,5,Rivet Shelf 3 Feet,P-21,1000
+1907,20-Apr-2026,14,Md Hasan,6,CNC Panel,P-6,1500
+1908,19-Mar-2026,8,Md Alim,3,Gondola Upright,P-15,1100
+1909,12-Nov-2026,5,Md Sohel,9,Slotted Channel 1 Inch,P-11,1500
+1910,15-Aug-2026,11,Md Mahmud,12,Slotted Channel 2 Inch,P-12,900
+1911,14-Feb-2026,6,Md Rashed,10,Slotted Angle 3 Feet,P-18,800
+1912,13-Mar-2026,3,Md Rashed,10,Rivet Shelf 4 Feet,P-22,800
+1913,29-Oct-2026,1,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1500
+1914,16-Jul-2026,9,Md Rakib,5,Gondola Upright,P-15,1000
+1915,08-Aug-2026,11,Md Imran,11,Rivet Shelf 5 Feet,P-23,1000
+1916,13-Mar-2026,15,Md Imran,11,CNC Panel,P-6,900
+1917,22-May-2026,7,Md Alim,3,Slatwall Arms,P-4,1500
+1918,13-Feb-2026,1,Md Kamal,8,Rivet Shelf 3 Feet,P-21,900
+1919,11-Oct-2026,7,Md Mahmud,12,CNC Panel,P-6,1200
+1920,04-Nov-2026,15,Md Kamal,8,Gondola Shelf,P-16,1500
+1921,08-Nov-2026,15,Md Rahim,7,Crossbar Arms,P-1,1000
+1922,20-Dec-2026,4,Md Kamal,8,Gridwall Arms,P-3,800
+1923,04-Dec-2026,9,Md Jamirul,1,Gondola Upright,P-15,1000
+1924,16-Apr-2026,13,Md Parvez,2,Slotted Angle 5 Feet,P-20,1200
+1925,07-Nov-2026,8,Md Rashed,10,Slotted Angle 4 Feet,P-19,1200
+1926,07-Apr-2026,8,Md Mahmud,12,Middle Rack Frame,P-13,1500
+1927,20-Jul-2026,2,Md Rakib,5,Slotted Channel 2 Inch,P-12,1000
+1928,27-Nov-2026,2,Md Rashed,10,CNC Panel,P-6,800
+1929,03-May-2026,6,Md Sohel,9,Slotted Tube 1 Inch,P-9,1100
+1930,17-Jul-2026,5,Md Parvez,2,Slatwall Arms,P-4,800
+1931,04-May-2026,8,Md Alim,3,Slotted Channel 2 Inch,P-12,1100
+1932,23-Nov-2026,5,Md Jamirul,1,Gondola Shelf,P-16,1200
+1933,06-Feb-2026,8,Md Kamal,8,Gondola Upright,P-15,1200
+1934,07-Jan-2026,6,Md Rashed,10,Gondola Shelf,P-16,1000
+1935,12-Jun-2026,7,Md Parvez,2,Slotted Angle 4 Feet,P-19,900
+1936,18-Jul-2026,4,Md Rahim,7,Crossbar Arms,P-1,1200
+1937,04-Aug-2026,7,Md Alim,3,Capsule Punch Back Panel,P-7,1000
+1938,07-Oct-2026,15,Md Alim,3,Slotted Channel 2 Inch,P-12,1500
+1939,30-Mar-2026,13,Md Masud,4,Slotted Angle 3 Feet,P-18,1100
+1940,07-Feb-2026,15,Md Masud,4,Slotted Tube 2 Inch,P-10,800
+1941,28-Oct-2026,10,Md Alim,3,Rivet Shelf 5 Feet,P-23,800
+1942,08-Jan-2026,14,Md Sohel,9,Double Slot Arms,P-2,1000
+1943,21-Apr-2026,5,Md Rahim,7,Slatwall Arms,P-4,800
+1944,31-Jan-2026,7,Md Sohel,9,Wall Mounted Arms,P-5,1100
+1945,17-Sep-2026,11,Md Rahim,7,Slotted Tube 2 Inch,P-10,1000
+1946,18-Nov-2026,1,Md Alim,3,Gondola Base,P-17,1500
+1947,14-Sep-2026,2,Md Masud,4,Slotted Tube 2 Inch,P-10,1100
+1948,05-Aug-2026,14,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1500
+1949,25-Jul-2026,10,Md Sohel,9,Slotted Angle 3 Feet,P-18,800
+1950,24-Nov-2026,4,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1200
+1951,03-Oct-2026,4,Md Parvez,2,Rivet Shelf Support,P-24,1200
+1952,20-Mar-2026,4,Md Hasan,6,Gondola Upright,P-15,1000
+1953,12-Feb-2026,7,Md Alim,3,Rivet Shelf 5 Feet,P-23,1000
+1954,10-Feb-2026,8,Md Rakib,5,Gondola Shelf,P-16,1200
+1955,15-Apr-2026,14,Md Sohel,9,Wall Mounted Arms,P-5,900
+1956,02-Oct-2026,2,Md Kamal,8,Capsule Punch Back Panel,P-7,1000
+1957,20-Jul-2026,5,Md Parvez,2,Slotted Channel 2 Inch,P-12,1200
+1958,21-Nov-2026,15,Md Rahim,7,Slotted Angle 4 Feet,P-19,1500
+1959,15-Dec-2026,14,Md Hasan,6,Gridwall Arms,P-3,1500
+1960,03-Feb-2026,9,Md Imran,11,Gridwall Panel,P-8,1000
+1961,24-Dec-2026,11,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1100
+1962,03-May-2026,12,Md Rakib,5,Wall Mounted Arms,P-5,800
+1963,06-May-2026,12,Md Mahmud,12,Slatwall Arms,P-4,800
+1964,11-Aug-2026,11,Md Imran,11,Rivet Shelf 3 Feet,P-21,800
+1965,21-Aug-2026,11,Md Jamirul,1,Gondola Base,P-17,1200
+1966,08-Nov-2026,9,Md Imran,11,Gondola Base,P-17,800
+1967,08-Jun-2026,14,Md Hasan,6,Capsule Punch Back Panel,P-7,1500
+1968,03-Dec-2026,6,Md Sohel,9,Wall Mounted Arms,P-5,1500
+1969,31-Mar-2026,1,Md Rakib,5,Slotted Angle 4 Feet,P-19,800
+1970,07-Jan-2026,12,Md Alim,3,Slotted Channel 2 Inch,P-12,1500
+1971,12-Mar-2026,15,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1500
+1972,06-Jan-2026,8,Md Rakib,5,Gridwall Arms,P-3,900
+1973,12-Sep-2026,9,Md Rakib,5,Wall Mounted Arms,P-5,1000
+1974,25-Sep-2026,6,Md Rakib,5,Crossbar Arms,P-1,1200
+1975,13-May-2026,8,Md Jamirul,1,Slatwall Arms,P-4,900
+1976,10-Jul-2026,9,Md Rahim,7,Middle Rack Shelf,P-14,900
+1977,18-May-2026,13,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1500
+1978,02-Mar-2026,6,Md Hasan,6,Slatwall Arms,P-4,800
+1979,21-Jun-2026,1,Md Mahmud,12,Crossbar Arms,P-1,1100
+1980,20-May-2026,9,Md Rahim,7,Rivet Shelf Support,P-24,1200
+1981,02-Feb-2026,8,Md Kamal,8,Gridwall Panel,P-8,1000
+1982,31-Dec-2026,5,Md Sohel,9,Gridwall Panel,P-8,1200
+1983,18-Nov-2026,11,Md Alim,3,Gridwall Panel,P-8,800
+1984,12-Sep-2026,2,Md Parvez,2,Double Slot Arms,P-2,1100
+1985,19-Sep-2026,11,Md Rahim,7,Gondola Shelf,P-16,1000
+1986,29-Jan-2026,15,Md Hasan,6,Middle Rack Frame,P-13,1100
+1987,18-Oct-2026,5,Md Imran,11,Middle Rack Shelf,P-14,900
+1988,08-Jul-2026,1,Md Mahmud,12,Gondola Upright,P-15,900
+1989,11-May-2026,15,Md Alim,3,Slotted Tube 2 Inch,P-10,800
+1990,21-Oct-2026,5,Md Rahim,7,Gondola Base,P-17,1500
+1991,01-Mar-2026,13,Md Rahim,7,Rivet Shelf Support,P-24,900
+1992,18-Sep-2026,12,Md Imran,11,Middle Rack Shelf,P-14,800
+1993,23-Jan-2026,4,Md Mahmud,12,Slotted Tube 1 Inch,P-9,800
+1994,06-May-2026,13,Md Rahim,7,Rivet Shelf 4 Feet,P-22,800
+1995,30-Aug-2026,7,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1000
+1996,16-Jul-2026,2,Md Alim,3,Rivet Shelf Support,P-24,900
+1997,02-Apr-2026,14,Md Rashed,10,Rivet Shelf 5 Feet,P-23,800
+1998,11-Oct-2026,9,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1500
+1999,02-Dec-2026,13,Md Parvez,2,Gondola Upright,P-15,1100
+2000,25-Apr-2026,11,Md Parvez,2,Slotted Tube 1 Inch,P-9,1000
+2001,08-May-2026,10,Md Masud,4,Rivet Shelf Support,P-24,1100
+2002,13-Jun-2026,3,Md Sohel,9,Middle Rack Shelf,P-14,1000
+2003,09-Feb-2026,11,Md Masud,4,CNC Panel,P-6,1200
+2004,10-Jul-2026,8,Md Rakib,5,Rivet Shelf 3 Feet,P-21,800
+2005,15-Sep-2026,15,Md Jamirul,1,Middle Rack Shelf,P-14,1500
+2006,27-Jan-2026,1,Md Jamirul,1,Slotted Tube 1 Inch,P-9,900
+2007,25-Apr-2026,1,Md Masud,4,Slotted Angle 5 Feet,P-20,1200
+2008,24-Jan-2026,6,Md Parvez,2,Gondola Upright,P-15,1100
+2009,05-Feb-2026,11,Md Rakib,5,Slotted Channel 2 Inch,P-12,1100
+2010,25-May-2026,12,Md Sohel,9,Slatwall Arms,P-4,1000
+2011,17-Jun-2026,12,Md Parvez,2,Rivet Shelf 5 Feet,P-23,800
+2012,11-Oct-2026,3,Md Hasan,6,Crossbar Arms,P-1,1100
+2013,05-Jan-2026,12,Md Rashed,10,Rivet Shelf Support,P-24,1000
+2014,13-Apr-2026,4,Md Rakib,5,Gondola Base,P-17,1000
+2015,16-Oct-2026,15,Md Sohel,9,Slotted Angle 3 Feet,P-18,1000
+2016,15-Nov-2026,14,Md Sohel,9,Middle Rack Shelf,P-14,900
+2017,26-Aug-2026,6,Md Mahmud,12,Gondola Upright,P-15,1000
+2018,30-Oct-2026,4,Md Kamal,8,Slotted Angle 5 Feet,P-20,1100
+2019,11-Apr-2026,2,Md Rashed,10,Gridwall Arms,P-3,1500
+2020,07-Oct-2026,4,Md Sohel,9,Rivet Shelf Support,P-24,900
+2021,19-Mar-2026,7,Md Rakib,5,Double Slot Arms,P-2,800
+2022,29-Jul-2026,13,Md Jamirul,1,Gondola Shelf,P-16,800
+2023,30-Apr-2026,3,Md Hasan,6,Slatwall Arms,P-4,1200
+2024,27-Jun-2026,1,Md Rahim,7,Slotted Angle 3 Feet,P-18,1500
+2025,22-Dec-2026,9,Md Masud,4,Slotted Tube 1 Inch,P-9,800
+2026,21-Jun-2026,14,Md Masud,4,Wall Mounted Arms,P-5,800
+2027,03-Dec-2026,4,Md Mahmud,12,Slotted Tube 1 Inch,P-9,1100
+2028,07-Jun-2026,4,Md Parvez,2,Crossbar Arms,P-1,800
+2029,16-Apr-2026,5,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1200
+2030,02-May-2026,8,Md Imran,11,Slotted Channel 2 Inch,P-12,1100
+2031,09-Sep-2026,2,Md Parvez,2,Middle Rack Shelf,P-14,800
+2032,14-Mar-2026,12,Md Rakib,5,Wall Mounted Arms,P-5,1500
+2033,24-May-2026,4,Md Rashed,10,Gondola Base,P-17,800
+2034,23-Jan-2026,4,Md Imran,11,Slotted Angle 4 Feet,P-19,900
+2035,24-Sep-2026,2,Md Kamal,8,Gondola Shelf,P-16,1100
+2036,25-Dec-2026,1,Md Masud,4,Gridwall Arms,P-3,1000
+2037,23-Aug-2026,5,Md Hasan,6,Gondola Base,P-17,1500
+2038,13-Feb-2026,15,Md Alim,3,Capsule Punch Back Panel,P-7,1200
+2039,18-Feb-2026,9,Md Mahmud,12,Gondola Base,P-17,1200
+2040,10-Mar-2026,10,Md Alim,3,Middle Rack Frame,P-13,1500
+2041,21-Jul-2026,14,Md Alim,3,Middle Rack Frame,P-13,800
+2042,31-Oct-2026,6,Md Mahmud,12,Gridwall Arms,P-3,1200
+2043,01-Feb-2026,13,Md Kamal,8,Gondola Shelf,P-16,1100
+2044,06-Dec-2026,15,Md Alim,3,Slotted Channel 2 Inch,P-12,900
+2045,02-May-2026,1,Md Kamal,8,Slatwall Arms,P-4,1000
+2046,14-May-2026,4,Md Rashed,10,Slotted Angle 4 Feet,P-19,1000
+2047,21-Jul-2026,1,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+2048,17-Jun-2026,13,Md Hasan,6,Slotted Angle 4 Feet,P-19,1000
+2049,20-Aug-2026,8,Md Kamal,8,Slotted Channel 1 Inch,P-11,1000
+2050,30-Apr-2026,8,Md Jamirul,1,Slatwall Arms,P-4,800
+2051,14-Apr-2026,2,Md Imran,11,Slotted Channel 2 Inch,P-12,900
+2052,27-Oct-2026,1,Md Kamal,8,Gridwall Panel,P-8,800
+2053,21-Mar-2026,2,Md Mahmud,12,Double Slot Arms,P-2,800
+2054,26-Mar-2026,2,Md Kamal,8,Double Slot Arms,P-2,1100
+2055,27-Aug-2026,3,Md Mahmud,12,Slatwall Arms,P-4,1000
+2056,28-Jul-2026,7,Md Jamirul,1,Double Slot Arms,P-2,800
+2057,02-Oct-2026,9,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1000
+2058,17-Apr-2026,15,Md Rashed,10,Gondola Shelf,P-16,1100
+2059,07-Jun-2026,7,Md Jamirul,1,Gondola Upright,P-15,1100
+2060,16-May-2026,3,Md Rahim,7,Slotted Tube 1 Inch,P-9,800
+2061,16-Feb-2026,11,Md Kamal,8,Slotted Angle 4 Feet,P-19,900
+2062,18-Dec-2026,6,Md Parvez,2,Gondola Base,P-17,1000
+2063,27-Dec-2026,5,Md Rakib,5,Slotted Tube 2 Inch,P-10,1500
+2064,05-Nov-2026,7,Md Masud,4,Rivet Shelf 5 Feet,P-23,800
+2065,21-Apr-2026,9,Md Imran,11,Crossbar Arms,P-1,1000
+2066,17-Mar-2026,7,Md Rahim,7,Gridwall Arms,P-3,800
+2067,31-Dec-2026,4,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,900
+2068,02-Jul-2026,3,Md Rakib,5,Gondola Shelf,P-16,1100
+2069,20-Sep-2026,5,Md Rashed,10,Middle Rack Shelf,P-14,800
+2070,13-Dec-2026,6,Md Masud,4,Gondola Base,P-17,1000
+2071,14-May-2026,5,Md Mahmud,12,Slotted Tube 2 Inch,P-10,900
+2072,16-Jan-2026,1,Md Imran,11,Crossbar Arms,P-1,1100
+2073,20-Aug-2026,4,Md Rashed,10,Gridwall Arms,P-3,1200
+2074,09-Oct-2026,9,Md Alim,3,Middle Rack Shelf,P-14,900
+2075,18-Feb-2026,2,Md Hasan,6,Gondola Upright,P-15,1100
+2076,22-Feb-2026,9,Md Rakib,5,Slatwall Arms,P-4,900
+2077,04-Mar-2026,4,Md Rakib,5,Crossbar Arms,P-1,800
+2078,01-Feb-2026,4,Md Rashed,10,Slotted Channel 1 Inch,P-11,900
+2079,08-Mar-2026,6,Md Sohel,9,Gondola Shelf,P-16,900
+2080,25-Jul-2026,7,Md Hasan,6,Slotted Channel 2 Inch,P-12,1000
+2081,18-Dec-2026,14,Md Jamirul,1,Middle Rack Shelf,P-14,1500
+2082,27-Nov-2026,2,Md Sohel,9,Rivet Shelf 3 Feet,P-21,800
+2083,26-Oct-2026,10,Md Rahim,7,Gridwall Arms,P-3,1200
+2084,13-May-2026,5,Md Masud,4,Rivet Shelf 5 Feet,P-23,800
+2085,12-Jan-2026,6,Md Parvez,2,Gondola Upright,P-15,800
+2086,12-Apr-2026,10,Md Rakib,5,Gridwall Panel,P-8,1500
+2087,16-Aug-2026,1,Md Mahmud,12,Gondola Upright,P-15,900
+2088,17-Feb-2026,13,Md Masud,4,Gondola Base,P-17,1000
+2089,04-Mar-2026,8,Md Parvez,2,Slotted Channel 2 Inch,P-12,800
+2090,25-Aug-2026,9,Md Imran,11,CNC Panel,P-6,800
+2091,28-Mar-2026,9,Md Alim,3,Middle Rack Frame,P-13,1200
+2092,10-Aug-2026,2,Md Alim,3,Slotted Channel 2 Inch,P-12,1500
+2093,22-Jul-2026,1,Md Rakib,5,Slotted Angle 5 Feet,P-20,1100
+2094,16-Jan-2026,6,Md Alim,3,Slotted Channel 1 Inch,P-11,1100
+2095,16-Dec-2026,1,Md Imran,11,Slotted Tube 2 Inch,P-10,1100
+2096,30-Mar-2026,5,Md Rakib,5,Slotted Angle 4 Feet,P-19,1000
+2097,20-Apr-2026,1,Md Rashed,10,Slotted Angle 5 Feet,P-20,900
+2098,21-May-2026,4,Md Rashed,10,Slotted Tube 2 Inch,P-10,1000
+2099,17-Aug-2026,3,Md Sohel,9,Slatwall Arms,P-4,900
+2100,18-Jan-2026,2,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1200
+2101,14-Nov-2026,1,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1200
+2102,06-May-2026,1,Md Parvez,2,Rivet Shelf Support,P-24,1500
+2103,01-Jun-2026,10,Md Alim,3,Capsule Punch Back Panel,P-7,1100
+2104,30-Jul-2026,7,Md Rahim,7,Gridwall Panel,P-8,1200
+2105,03-Sep-2026,6,Md Hasan,6,Wall Mounted Arms,P-5,800
+2106,14-Feb-2026,2,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1000
+2107,16-Jul-2026,2,Md Rakib,5,Capsule Punch Back Panel,P-7,900
+2108,03-Aug-2026,1,Md Alim,3,Slotted Tube 2 Inch,P-10,900
+2109,26-Nov-2026,15,Md Hasan,6,Slotted Channel 2 Inch,P-12,1200
+2110,08-May-2026,11,Md Masud,4,Rivet Shelf 5 Feet,P-23,1500
+2111,06-Oct-2026,11,Md Hasan,6,Gridwall Panel,P-8,800
+2112,15-Jul-2026,7,Md Jamirul,1,Gondola Base,P-17,1500
+2113,03-Jul-2026,10,Md Masud,4,Rivet Shelf 3 Feet,P-21,1100
+2114,06-Oct-2026,1,Md Masud,4,Slotted Angle 4 Feet,P-19,1100
+2115,26-Jun-2026,4,Md Imran,11,Slotted Tube 1 Inch,P-9,1200
+2116,15-Sep-2026,9,Md Masud,4,Capsule Punch Back Panel,P-7,1000
+2117,18-Jul-2026,13,Md Imran,11,Slatwall Arms,P-4,1000
+2118,03-Apr-2026,4,Md Hasan,6,Middle Rack Frame,P-13,800
+2119,13-Jun-2026,7,Md Sohel,9,Slotted Channel 2 Inch,P-12,1200
+2120,23-Apr-2026,8,Md Jamirul,1,Wall Mounted Arms,P-5,800
+2121,24-May-2026,14,Md Hasan,6,Gridwall Panel,P-8,800
+2122,30-Aug-2026,9,Md Rashed,10,Slotted Tube 1 Inch,P-9,1200
+2123,03-Jul-2026,13,Md Jamirul,1,Wall Mounted Arms,P-5,1200
+2124,30-Apr-2026,2,Md Mahmud,12,Slotted Angle 5 Feet,P-20,900
+2125,21-Feb-2026,7,Md Rashed,10,Middle Rack Frame,P-13,900
+2126,03-Dec-2026,4,Md Alim,3,Slatwall Arms,P-4,900
+2127,17-May-2026,2,Md Kamal,8,Gondola Base,P-17,1200
+2128,29-Jan-2026,3,Md Parvez,2,Middle Rack Frame,P-13,900
+2129,22-Oct-2026,5,Md Rahim,7,Crossbar Arms,P-1,1100
+2130,01-Jul-2026,1,Md Rakib,5,Rivet Shelf 5 Feet,P-23,900
+2131,01-Apr-2026,6,Md Kamal,8,Rivet Shelf 5 Feet,P-23,900
+2132,31-Oct-2026,2,Md Rashed,10,Double Slot Arms,P-2,1000
+2133,24-Dec-2026,14,Md Parvez,2,Slotted Angle 5 Feet,P-20,1000
+2134,30-Oct-2026,1,Md Parvez,2,CNC Panel,P-6,800
+2135,27-Dec-2026,11,Md Rakib,5,Rivet Shelf Support,P-24,1500
+2136,30-Jun-2026,2,Md Imran,11,Rivet Shelf Support,P-24,1200
+2137,16-Oct-2026,1,Md Masud,4,Slotted Tube 2 Inch,P-10,900
+2138,16-Oct-2026,8,Md Parvez,2,Middle Rack Frame,P-13,900
+2139,10-Sep-2026,8,Md Rakib,5,Slotted Tube 2 Inch,P-10,1200
+2140,08-Jun-2026,15,Md Sohel,9,Slotted Angle 4 Feet,P-19,900
+2141,09-Sep-2026,4,Md Parvez,2,Middle Rack Shelf,P-14,800
+2142,16-Feb-2026,11,Md Mahmud,12,Gondola Base,P-17,800
+2143,30-Apr-2026,12,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1200
+2144,23-Apr-2026,15,Md Rakib,5,Slotted Tube 2 Inch,P-10,800
+2145,27-Sep-2026,11,Md Kamal,8,Gridwall Arms,P-3,1100
+2146,01-Jan-2026,15,Md Sohel,9,Slotted Angle 3 Feet,P-18,1000
+2147,11-Nov-2026,13,Md Alim,3,Slotted Tube 1 Inch,P-9,900
+2148,08-Mar-2026,6,Md Parvez,2,Wall Mounted Arms,P-5,1000
+2149,01-Apr-2026,14,Md Alim,3,Crossbar Arms,P-1,1000
+2150,31-Jan-2026,9,Md Kamal,8,Middle Rack Shelf,P-14,800
+2151,17-Mar-2026,7,Md Masud,4,Gondola Base,P-17,1200
+2152,27-Dec-2026,14,Md Masud,4,Middle Rack Frame,P-13,900
+2153,26-Feb-2026,7,Md Mahmud,12,Middle Rack Shelf,P-14,1200
+2154,06-Jul-2026,9,Md Imran,11,Gondola Upright,P-15,800
+2155,11-Jul-2026,14,Md Rashed,10,Wall Mounted Arms,P-5,1500
+2156,06-Dec-2026,14,Md Alim,3,Rivet Shelf Support,P-24,1100
+2157,28-Oct-2026,9,Md Alim,3,Slotted Channel 1 Inch,P-11,800
+2158,22-Jun-2026,5,Md Hasan,6,Double Slot Arms,P-2,1000
+2159,15-Jun-2026,7,Md Hasan,6,Rivet Shelf 5 Feet,P-23,900
+2160,22-Mar-2026,6,Md Jamirul,1,Capsule Punch Back Panel,P-7,1500
+2161,12-Aug-2026,4,Md Rashed,10,Slotted Tube 2 Inch,P-10,1500
+2162,07-Sep-2026,4,Md Hasan,6,Slotted Angle 4 Feet,P-19,1500
+2163,12-Jun-2026,1,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+2164,29-Dec-2026,2,Md Sohel,9,Gondola Upright,P-15,1200
+2165,22-Dec-2026,15,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1200
+2166,02-Jul-2026,4,Md Hasan,6,Double Slot Arms,P-2,900
+2167,07-Dec-2026,10,Md Hasan,6,Gridwall Panel,P-8,1200
+2168,31-Mar-2026,9,Md Sohel,9,Slotted Channel 2 Inch,P-12,1100
+2169,07-Jun-2026,14,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1500
+2170,19-Dec-2026,7,Md Parvez,2,Slotted Angle 5 Feet,P-20,1000
+2171,07-Mar-2026,6,Md Rahim,7,Double Slot Arms,P-2,900
+2172,01-Jan-2026,3,Md Rahim,7,Rivet Shelf 4 Feet,P-22,1500
+2173,21-Oct-2026,3,Md Rahim,7,Wall Mounted Arms,P-5,1100
+2174,18-Oct-2026,6,Md Rashed,10,Slatwall Arms,P-4,800
+2175,04-Apr-2026,9,Md Rakib,5,Rivet Shelf 3 Feet,P-21,1200
+2176,12-Jun-2026,1,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1200
+2177,24-Apr-2026,12,Md Parvez,2,Slotted Tube 1 Inch,P-9,1500
+2178,17-Oct-2026,6,Md Parvez,2,Gridwall Panel,P-8,800
+2179,12-Sep-2026,1,Md Kamal,8,Rivet Shelf 3 Feet,P-21,900
+2180,19-Jun-2026,6,Md Rakib,5,Slotted Channel 2 Inch,P-12,1500
+2181,09-Feb-2026,13,Md Mahmud,12,Gridwall Arms,P-3,900
+2182,27-Jun-2026,10,Md Rahim,7,Gondola Shelf,P-16,1000
+2183,27-Mar-2026,11,Md Hasan,6,Middle Rack Frame,P-13,1500
+2184,15-Feb-2026,7,Md Mahmud,12,Slotted Angle 4 Feet,P-19,1500
+2185,10-Dec-2026,8,Md Alim,3,Rivet Shelf 4 Feet,P-22,1500
+2186,21-Jun-2026,2,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1100
+2187,06-Jan-2026,3,Md Rashed,10,Middle Rack Frame,P-13,1000
+2188,18-Apr-2026,11,Md Rashed,10,Rivet Shelf 3 Feet,P-21,900
+2189,21-Dec-2026,12,Md Mahmud,12,Slotted Angle 3 Feet,P-18,800
+2190,29-Jun-2026,13,Md Jamirul,1,Gondola Shelf,P-16,1000
+2191,25-Feb-2026,13,Md Hasan,6,Slotted Angle 4 Feet,P-19,1500
+2192,01-Jan-2026,10,Md Mahmud,12,Slotted Channel 2 Inch,P-12,800
+2193,17-Jul-2026,10,Md Rashed,10,Gridwall Arms,P-3,1100
+2194,03-Aug-2026,1,Md Sohel,9,Middle Rack Frame,P-13,900
+2195,31-Jul-2026,6,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1100
+2196,13-Jul-2026,2,Md Rakib,5,Slotted Angle 3 Feet,P-18,1000
+2197,07-Oct-2026,9,Md Rashed,10,Slotted Tube 1 Inch,P-9,1100
+2198,21-Feb-2026,5,Md Jamirul,1,Slotted Channel 2 Inch,P-12,1100
+2199,23-Oct-2026,6,Md Mahmud,12,Crossbar Arms,P-1,1500
+2200,18-Dec-2026,5,Md Mahmud,12,Gondola Base,P-17,900
+2201,25-Mar-2026,13,Md Masud,4,Rivet Shelf 5 Feet,P-23,1100
+2202,07-Feb-2026,14,Md Hasan,6,Slatwall Arms,P-4,800
+2203,31-May-2026,2,Md Masud,4,Slotted Angle 4 Feet,P-19,800
+2204,13-Jun-2026,8,Md Mahmud,12,Slotted Angle 5 Feet,P-20,1000
+2205,23-Feb-2026,6,Md Kamal,8,Slotted Tube 2 Inch,P-10,800
+2206,25-Jun-2026,13,Md Rashed,10,Slotted Tube 1 Inch,P-9,900
+2207,12-Jul-2026,14,Md Jamirul,1,Gridwall Panel,P-8,900
+2208,08-Feb-2026,1,Md Parvez,2,Middle Rack Frame,P-13,1200
+2209,17-Feb-2026,12,Md Parvez,2,Wall Mounted Arms,P-5,1000
+2210,01-Nov-2026,13,Md Rahim,7,Gondola Shelf,P-16,1200
+2211,05-Sep-2026,15,Md Rahim,7,Rivet Shelf 5 Feet,P-23,1500
+2212,16-Jan-2026,14,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1100
+2213,01-Dec-2026,6,Md Mahmud,12,CNC Panel,P-6,900
+2214,07-Nov-2026,10,Md Mahmud,12,Rivet Shelf Support,P-24,1100
+2215,22-Mar-2026,8,Md Hasan,6,Slotted Channel 1 Inch,P-11,800
+2216,21-Feb-2026,1,Md Sohel,9,Middle Rack Frame,P-13,1000
+2217,16-Apr-2026,6,Md Kamal,8,CNC Panel,P-6,900
+2218,29-Jul-2026,9,Md Jamirul,1,Slatwall Arms,P-4,1500
+2219,11-Oct-2026,11,Md Rahim,7,Middle Rack Frame,P-13,1500
+2220,04-Oct-2026,4,Md Imran,11,Slotted Angle 3 Feet,P-18,1000
+2221,05-Dec-2026,3,Md Jamirul,1,Gondola Base,P-17,1000
+2222,02-Jun-2026,2,Md Rashed,10,Slotted Angle 3 Feet,P-18,900
+2223,19-Feb-2026,3,Md Alim,3,Rivet Shelf Support,P-24,800
+2224,21-Jul-2026,15,Md Hasan,6,Slotted Angle 4 Feet,P-19,1200
+2225,09-Oct-2026,7,Md Jamirul,1,Gridwall Arms,P-3,1100
+2226,20-Mar-2026,14,Md Hasan,6,Slatwall Arms,P-4,800
+2227,04-Jul-2026,2,Md Rashed,10,Rivet Shelf Support,P-24,800
+2228,07-Aug-2026,8,Md Sohel,9,Slotted Angle 4 Feet,P-19,800
+2229,31-May-2026,5,Md Kamal,8,CNC Panel,P-6,1500
+2230,17-Nov-2026,10,Md Masud,4,Slotted Tube 1 Inch,P-9,1200
+2231,03-Sep-2026,13,Md Masud,4,Slotted Tube 2 Inch,P-10,900
+2232,19-Feb-2026,12,Md Parvez,2,Slotted Channel 2 Inch,P-12,800
+2233,16-Apr-2026,1,Md Hasan,6,Slotted Angle 4 Feet,P-19,900
+2234,23-Nov-2026,5,Md Parvez,2,Capsule Punch Back Panel,P-7,1000
+2235,11-Feb-2026,15,Md Rahim,7,Rivet Shelf 5 Feet,P-23,1100
+2236,01-Mar-2026,1,Md Parvez,2,Middle Rack Shelf,P-14,1000
+2237,23-Jul-2026,13,Md Hasan,6,Slotted Angle 5 Feet,P-20,1100
+2238,08-Sep-2026,4,Md Kamal,8,Gridwall Arms,P-3,1500
+2239,16-May-2026,10,Md Jamirul,1,Crossbar Arms,P-1,800
+2240,25-Nov-2026,11,Md Rahim,7,Gondola Base,P-17,1200
+2241,18-Jul-2026,12,Md Alim,3,Gondola Shelf,P-16,900
+2242,09-Jul-2026,5,Md Rahim,7,Rivet Shelf Support,P-24,1100
+2243,09-Jul-2026,12,Md Parvez,2,Crossbar Arms,P-1,900
+2244,17-Aug-2026,2,Md Kamal,8,Capsule Punch Back Panel,P-7,800
+2245,15-May-2026,3,Md Sohel,9,Slatwall Arms,P-4,1100
+2246,27-Aug-2026,11,Md Rahim,7,Slotted Angle 5 Feet,P-20,1000
+2247,26-Apr-2026,15,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1000
+2248,16-Oct-2026,11,Md Sohel,9,Rivet Shelf 3 Feet,P-21,800
+2249,19-Mar-2026,14,Md Hasan,6,Gondola Upright,P-15,1500
+2250,08-Dec-2026,5,Md Jamirul,1,Slatwall Arms,P-4,800
+2251,13-Feb-2026,10,Md Hasan,6,Double Slot Arms,P-2,1500
+2252,26-Jun-2026,6,Md Sohel,9,Slotted Channel 2 Inch,P-12,1200
+2253,31-Jul-2026,2,Md Hasan,6,Slotted Channel 2 Inch,P-12,1200
+2254,27-Apr-2026,3,Md Parvez,2,Slotted Angle 5 Feet,P-20,1200
+2255,01-Feb-2026,12,Md Kamal,8,Slotted Channel 2 Inch,P-12,1100
+2256,25-Sep-2026,14,Md Imran,11,Slatwall Arms,P-4,1100
+2257,02-Oct-2026,12,Md Imran,11,Slotted Angle 4 Feet,P-19,1500
+2258,01-Sep-2026,13,Md Rashed,10,Rivet Shelf Support,P-24,1200
+2259,01-May-2026,5,Md Rakib,5,Double Slot Arms,P-2,1100
+2260,03-Jun-2026,10,Md Rakib,5,Gridwall Arms,P-3,800
+2261,22-Jul-2026,9,Md Rahim,7,Crossbar Arms,P-1,1500
+2262,18-Jan-2026,10,Md Alim,3,Rivet Shelf 4 Feet,P-22,1200
+2263,20-Oct-2026,14,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+2264,20-Oct-2026,9,Md Rakib,5,Crossbar Arms,P-1,1500
+2265,14-Nov-2026,2,Md Rashed,10,Gridwall Panel,P-8,900
+2266,03-Mar-2026,8,Md Kamal,8,Slotted Channel 1 Inch,P-11,1100
+2267,30-Mar-2026,10,Md Kamal,8,Gondola Upright,P-15,900
+2268,19-Apr-2026,7,Md Imran,11,Gridwall Arms,P-3,900
+2269,06-Mar-2026,9,Md Hasan,6,Slotted Angle 5 Feet,P-20,800
+2270,05-Aug-2026,1,Md Mahmud,12,Rivet Shelf Support,P-24,800
+2271,16-Dec-2026,13,Md Rakib,5,CNC Panel,P-6,1100
+2272,14-Apr-2026,11,Md Rashed,10,Gondola Upright,P-15,1500
+2273,17-Mar-2026,11,Md Imran,11,Rivet Shelf 4 Feet,P-22,1200
+2274,13-May-2026,1,Md Parvez,2,Capsule Punch Back Panel,P-7,1000
+2275,04-Feb-2026,9,Md Hasan,6,Gondola Shelf,P-16,800
+2276,18-Jul-2026,10,Md Kamal,8,Middle Rack Shelf,P-14,1200
+2277,23-Jul-2026,7,Md Hasan,6,Capsule Punch Back Panel,P-7,1200
+2278,16-Jun-2026,13,Md Hasan,6,Gridwall Arms,P-3,1000
+2279,24-Sep-2026,2,Md Alim,3,Capsule Punch Back Panel,P-7,1100
+2280,07-Jan-2026,11,Md Masud,4,Rivet Shelf 3 Feet,P-21,1500
+2281,16-Nov-2026,15,Md Hasan,6,Slotted Angle 4 Feet,P-19,1200
+2282,25-Sep-2026,1,Md Alim,3,Rivet Shelf Support,P-24,1100
+2283,27-Feb-2026,8,Md Rakib,5,Middle Rack Shelf,P-14,1100
+2284,18-Mar-2026,7,Md Rashed,10,Rivet Shelf 4 Feet,P-22,900
+2285,18-Oct-2026,5,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1200
+2286,26-Oct-2026,13,Md Masud,4,Crossbar Arms,P-1,800
+2287,24-Feb-2026,13,Md Kamal,8,Slotted Angle 3 Feet,P-18,1200
+2288,21-Feb-2026,4,Md Rahim,7,Slotted Tube 1 Inch,P-9,1000
+2289,02-Oct-2026,9,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+2290,30-Jul-2026,1,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1000
+2291,16-Jul-2026,3,Md Kamal,8,Slotted Tube 1 Inch,P-9,1500
+2292,06-Sep-2026,8,Md Kamal,8,Slotted Tube 2 Inch,P-10,1200
+2293,08-Nov-2026,8,Md Parvez,2,Slotted Angle 4 Feet,P-19,1100
+2294,20-Jan-2026,13,Md Rahim,7,Slotted Tube 1 Inch,P-9,900
+2295,22-May-2026,9,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1100
+2296,15-Mar-2026,6,Md Masud,4,Rivet Shelf Support,P-24,1200
+2297,08-Nov-2026,10,Md Kamal,8,Middle Rack Shelf,P-14,1500
+2298,22-Dec-2026,7,Md Jamirul,1,Gridwall Panel,P-8,1100
+2299,20-Jan-2026,3,Md Hasan,6,Gridwall Panel,P-8,1100
+2300,19-Jun-2026,7,Md Alim,3,Slotted Angle 4 Feet,P-19,1500
+2301,02-May-2026,3,Md Kamal,8,Slotted Tube 1 Inch,P-9,800
+2302,01-Sep-2026,5,Md Jamirul,1,Slotted Angle 4 Feet,P-19,1000
+2303,10-Jul-2026,14,Md Parvez,2,Gondola Upright,P-15,800
+2304,22-Jun-2026,3,Md Jamirul,1,Wall Mounted Arms,P-5,1000
+2305,09-Jun-2026,6,Md Rahim,7,Slotted Tube 1 Inch,P-9,1000
+2306,09-Sep-2026,10,Md Parvez,2,Middle Rack Frame,P-13,1500
+2307,17-Dec-2026,14,Md Jamirul,1,Capsule Punch Back Panel,P-7,800
+2308,27-Apr-2026,2,Md Mahmud,12,Gondola Base,P-17,900
+2309,03-Jun-2026,12,Md Mahmud,12,Gridwall Panel,P-8,1500
+2310,15-Aug-2026,10,Md Hasan,6,Slatwall Arms,P-4,1000
+2311,18-May-2026,13,Md Masud,4,Slotted Tube 1 Inch,P-9,1500
+2312,02-Aug-2026,4,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1200
+2313,27-Nov-2026,9,Md Parvez,2,Gridwall Arms,P-3,800
+2314,07-Apr-2026,15,Md Rashed,10,Slotted Tube 1 Inch,P-9,1100
+2315,19-Apr-2026,9,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1100
+2316,06-Sep-2026,9,Md Rashed,10,Gondola Upright,P-15,1200
+2317,11-Jul-2026,2,Md Rashed,10,Crossbar Arms,P-1,800
+2318,21-Sep-2026,4,Md Mahmud,12,Rivet Shelf Support,P-24,900
+2319,03-Feb-2026,7,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1000
+2320,30-Dec-2026,6,Md Parvez,2,Double Slot Arms,P-2,1200
+2321,26-Jul-2026,6,Md Hasan,6,Rivet Shelf 3 Feet,P-21,900
+2322,26-Sep-2026,13,Md Parvez,2,Slatwall Arms,P-4,1200
+2323,15-Jan-2026,11,Md Mahmud,12,Slotted Channel 1 Inch,P-11,900
+2324,09-Apr-2026,7,Md Rahim,7,Gondola Shelf,P-16,900
+2325,30-Jan-2026,7,Md Jamirul,1,Gondola Shelf,P-16,900
+2326,17-Jan-2026,13,Md Mahmud,12,Gondola Base,P-17,1100
+2327,26-Jan-2026,15,Md Rashed,10,Slatwall Arms,P-4,1000
+2328,27-Dec-2026,9,Md Rakib,5,Slotted Channel 1 Inch,P-11,900
+2329,21-May-2026,1,Md Parvez,2,Slotted Channel 2 Inch,P-12,1000
+2330,26-Aug-2026,1,Md Mahmud,12,Slatwall Arms,P-4,1200
+2331,23-Jul-2026,9,Md Masud,4,Slotted Tube 1 Inch,P-9,1500
+2332,05-Mar-2026,7,Md Hasan,6,Slotted Angle 3 Feet,P-18,1500
+2333,16-Jan-2026,1,Md Rahim,7,Rivet Shelf 3 Feet,P-21,900
+2334,10-Jul-2026,11,Md Rahim,7,Double Slot Arms,P-2,1100
+2335,01-Nov-2026,6,Md Hasan,6,Slotted Angle 4 Feet,P-19,1100
+2336,01-Apr-2026,9,Md Rashed,10,Slatwall Arms,P-4,1100
+2337,28-Oct-2026,1,Md Sohel,9,Middle Rack Shelf,P-14,1200
+2338,29-Jun-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,1000
+2339,25-Mar-2026,1,Md Imran,11,Capsule Punch Back Panel,P-7,1000
+2340,19-Dec-2026,11,Md Sohel,9,Rivet Shelf 3 Feet,P-21,800
+2341,26-May-2026,5,Md Rashed,10,Slatwall Arms,P-4,800
+2342,17-Jul-2026,11,Md Hasan,6,Double Slot Arms,P-2,800
+2343,25-Mar-2026,10,Md Imran,11,Gridwall Arms,P-3,1200
+2344,20-Apr-2026,10,Md Sohel,9,Slatwall Arms,P-4,900
+2345,28-Nov-2026,11,Md Rakib,5,Crossbar Arms,P-1,900
+2346,13-Dec-2026,4,Md Masud,4,Slotted Tube 1 Inch,P-9,900
+2347,18-May-2026,10,Md Parvez,2,CNC Panel,P-6,1500
+2348,29-Jul-2026,4,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1200
+2349,11-Jan-2026,11,Md Parvez,2,Gondola Base,P-17,1500
+2350,05-Jan-2026,2,Md Rashed,10,Slotted Channel 1 Inch,P-11,1100
+2351,09-Mar-2026,11,Md Mahmud,12,Slotted Angle 5 Feet,P-20,1500
+2352,30-Mar-2026,13,Md Sohel,9,Slotted Channel 2 Inch,P-12,1200
+2353,05-Jan-2026,2,Md Hasan,6,Gridwall Panel,P-8,900
+2354,10-May-2026,2,Md Rakib,5,Wall Mounted Arms,P-5,1200
+2355,06-Jun-2026,9,Md Parvez,2,Gridwall Arms,P-3,1500
+2356,30-Dec-2026,8,Md Masud,4,Capsule Punch Back Panel,P-7,1500
+2357,21-May-2026,3,Md Masud,4,Slotted Tube 2 Inch,P-10,1100
+2358,12-Jul-2026,7,Md Hasan,6,Slotted Angle 4 Feet,P-19,1000
+2359,24-Aug-2026,6,Md Masud,4,Gondola Upright,P-15,1000
+2360,22-Apr-2026,11,Md Rashed,10,Slotted Channel 1 Inch,P-11,1100
+2361,04-Jun-2026,9,Md Kamal,8,Gridwall Arms,P-3,1500
+2362,24-Sep-2026,5,Md Hasan,6,Gridwall Arms,P-3,1200
+2363,23-Jul-2026,8,Md Rahim,7,Middle Rack Frame,P-13,1200
+2364,22-Feb-2026,7,Md Rahim,7,Middle Rack Frame,P-13,800
+2365,19-Sep-2026,9,Md Rahim,7,Gondola Base,P-17,1500
+2366,11-Jul-2026,10,Md Jamirul,1,Wall Mounted Arms,P-5,1200
+2367,28-Nov-2026,13,Md Mahmud,12,Slotted Angle 3 Feet,P-18,1200
+2368,08-Nov-2026,10,Md Alim,3,Slotted Tube 2 Inch,P-10,1000
+2369,02-Jun-2026,9,Md Mahmud,12,Gridwall Panel,P-8,1500
+2370,25-Feb-2026,9,Md Parvez,2,Wall Mounted Arms,P-5,1100
+2371,02-Feb-2026,8,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+2372,22-May-2026,14,Md Jamirul,1,Slotted Angle 3 Feet,P-18,1500
+2373,16-Jun-2026,3,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1000
+2374,14-May-2026,6,Md Imran,11,Middle Rack Frame,P-13,1500
+2375,31-Dec-2026,14,Md Alim,3,Slotted Channel 2 Inch,P-12,1500
+2376,02-Jun-2026,15,Md Parvez,2,Slotted Channel 2 Inch,P-12,900
+2377,18-Mar-2026,4,Md Mahmud,12,Wall Mounted Arms,P-5,1200
+2378,04-May-2026,15,Md Hasan,6,Slotted Channel 2 Inch,P-12,800
+2379,04-Nov-2026,15,Md Masud,4,Gondola Shelf,P-16,1100
+2380,05-Dec-2026,13,Md Masud,4,Rivet Shelf Support,P-24,1000
+2381,15-Dec-2026,15,Md Sohel,9,Gridwall Panel,P-8,900
+2382,14-Jan-2026,13,Md Rahim,7,Double Slot Arms,P-2,1500
+2383,12-Sep-2026,6,Md Rahim,7,Rivet Shelf Support,P-24,1000
+2384,13-May-2026,2,Md Hasan,6,Wall Mounted Arms,P-5,1100
+2385,27-Jul-2026,12,Md Imran,11,Rivet Shelf 3 Feet,P-21,1100
+2386,19-Jan-2026,14,Md Rahim,7,Gridwall Panel,P-8,1200
+2387,29-Dec-2026,5,Md Parvez,2,Slotted Angle 4 Feet,P-19,1200
+2388,08-Apr-2026,6,Md Masud,4,Gondola Shelf,P-16,1000
+2389,24-Apr-2026,10,Md Rakib,5,Slotted Channel 1 Inch,P-11,1500
+2390,01-Oct-2026,6,Md Masud,4,Rivet Shelf Support,P-24,1500
+2391,01-Sep-2026,10,Md Alim,3,Capsule Punch Back Panel,P-7,1500
+2392,03-Jul-2026,9,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+2393,03-Jun-2026,4,Md Rahim,7,Gondola Base,P-17,900
+2394,03-Dec-2026,8,Md Rakib,5,Slotted Angle 3 Feet,P-18,1200
+2395,03-Apr-2026,9,Md Sohel,9,CNC Panel,P-6,1000
+2396,19-Feb-2026,6,Md Rakib,5,Gridwall Panel,P-8,1100
+2397,07-Mar-2026,7,Md Rahim,7,Middle Rack Shelf,P-14,1500
+2398,13-May-2026,10,Md Parvez,2,Gondola Shelf,P-16,1500
+2399,14-Oct-2026,7,Md Masud,4,Gondola Shelf,P-16,900
+2400,15-Dec-2026,6,Md Imran,11,Slotted Channel 1 Inch,P-11,1000
+2401,02-Dec-2026,14,Md Kamal,8,Middle Rack Shelf,P-14,800
+2402,24-Apr-2026,8,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1000
+2403,25-Apr-2026,3,Md Mahmud,12,Gondola Shelf,P-16,1500
+2404,07-Jun-2026,10,Md Sohel,9,Slotted Tube 2 Inch,P-10,1100
+2405,19-Jun-2026,8,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+2406,14-May-2026,2,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1200
+2407,31-May-2026,12,Md Rashed,10,Rivet Shelf 4 Feet,P-22,1100
+2408,02-Mar-2026,10,Md Hasan,6,Gondola Shelf,P-16,1100
+2409,28-Jan-2026,12,Md Parvez,2,Gondola Upright,P-15,1500
+2410,26-Oct-2026,9,Md Sohel,9,Slotted Channel 1 Inch,P-11,1200
+2411,14-Nov-2026,2,Md Sohel,9,Rivet Shelf 5 Feet,P-23,800
+2412,30-Aug-2026,3,Md Sohel,9,Middle Rack Shelf,P-14,900
+2413,14-Sep-2026,4,Md Rahim,7,CNC Panel,P-6,800
+2414,15-Dec-2026,8,Md Rakib,5,Middle Rack Frame,P-13,1100
+2415,29-Sep-2026,5,Md Masud,4,CNC Panel,P-6,1000
+2416,31-Jul-2026,12,Md Imran,11,Slotted Angle 5 Feet,P-20,800
+2417,19-Mar-2026,8,Md Rashed,10,Wall Mounted Arms,P-5,900
+2418,13-Apr-2026,15,Md Mahmud,12,Gridwall Arms,P-3,1000
+2419,29-Jul-2026,1,Md Imran,11,Gondola Shelf,P-16,1200
+2420,23-Aug-2026,13,Md Sohel,9,Double Slot Arms,P-2,900
+2421,11-Jun-2026,14,Md Rahim,7,Slotted Channel 2 Inch,P-12,1500
+2422,03-Apr-2026,7,Md Alim,3,Slotted Angle 3 Feet,P-18,800
+2423,07-Sep-2026,5,Md Imran,11,Slotted Tube 1 Inch,P-9,1000
+2424,20-Nov-2026,7,Md Rashed,10,Gondola Upright,P-15,900
+2425,10-Jun-2026,1,Md Kamal,8,Gondola Shelf,P-16,1500
+2426,30-Jan-2026,12,Md Parvez,2,Middle Rack Shelf,P-14,800
+2427,20-Aug-2026,4,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1000
+2428,18-Apr-2026,6,Md Imran,11,Middle Rack Frame,P-13,900
+2429,23-Oct-2026,11,Md Alim,3,Middle Rack Frame,P-13,900
+2430,08-Sep-2026,6,Md Mahmud,12,Slatwall Arms,P-4,800
+2431,08-Mar-2026,11,Md Alim,3,Gondola Base,P-17,1200
+2432,11-Aug-2026,3,Md Kamal,8,Slotted Channel 2 Inch,P-12,1500
+2433,08-Aug-2026,8,Md Masud,4,Rivet Shelf Support,P-24,1100
+2434,08-Aug-2026,10,Md Rahim,7,Middle Rack Shelf,P-14,1100
+2435,16-Jul-2026,14,Md Rahim,7,Capsule Punch Back Panel,P-7,800
+2436,20-Jan-2026,5,Md Sohel,9,Middle Rack Shelf,P-14,1200
+2437,13-Apr-2026,6,Md Sohel,9,Crossbar Arms,P-1,1500
+2438,11-Jul-2026,6,Md Mahmud,12,Gondola Shelf,P-16,800
+2439,14-Jun-2026,13,Md Rahim,7,Gondola Upright,P-15,1200
+2440,08-Apr-2026,12,Md Jamirul,1,Middle Rack Shelf,P-14,800
+2441,13-Dec-2026,10,Md Rashed,10,Capsule Punch Back Panel,P-7,800
+2442,17-Nov-2026,6,Md Rashed,10,Gridwall Arms,P-3,1500
+2443,08-May-2026,4,Md Alim,3,Slotted Channel 2 Inch,P-12,900
+2444,22-Dec-2026,13,Md Parvez,2,Gondola Shelf,P-16,1000
+2445,09-Jun-2026,9,Md Rashed,10,Slotted Channel 1 Inch,P-11,900
+2446,22-Feb-2026,1,Md Rakib,5,Slotted Angle 3 Feet,P-18,1100
+2447,15-Sep-2026,11,Md Rahim,7,Slotted Angle 5 Feet,P-20,1200
+2448,06-Jun-2026,3,Md Parvez,2,Gondola Shelf,P-16,900
+2449,03-Feb-2026,12,Md Rakib,5,Gondola Base,P-17,800
+2450,02-Jun-2026,9,Md Jamirul,1,Crossbar Arms,P-1,1000
+2451,22-Aug-2026,15,Md Sohel,9,Middle Rack Frame,P-13,1500
+2452,24-Sep-2026,8,Md Rashed,10,Slotted Channel 2 Inch,P-12,1200
+2453,26-Sep-2026,11,Md Alim,3,Rivet Shelf 3 Feet,P-21,1000
+2454,11-Aug-2026,15,Md Kamal,8,Crossbar Arms,P-1,1500
+2455,10-Mar-2026,4,Md Rahim,7,Slotted Channel 1 Inch,P-11,1000
+2456,08-Sep-2026,2,Md Rahim,7,Double Slot Arms,P-2,1000
+2457,07-Apr-2026,2,Md Rakib,5,Slatwall Arms,P-4,900
+2458,26-Jul-2026,9,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+2459,27-Apr-2026,1,Md Jamirul,1,Crossbar Arms,P-1,900
+2460,09-Mar-2026,6,Md Sohel,9,Slotted Angle 4 Feet,P-19,900
+2461,12-Jan-2026,4,Md Rakib,5,Gridwall Arms,P-3,1200
+2462,16-Sep-2026,3,Md Rashed,10,Wall Mounted Arms,P-5,900
+2463,05-Mar-2026,14,Md Imran,11,Rivet Shelf Support,P-24,1000
+2464,31-Dec-2026,10,Md Masud,4,Rivet Shelf 3 Feet,P-21,1500
+2465,20-Jan-2026,14,Md Masud,4,Slotted Angle 3 Feet,P-18,1100
+2466,24-Nov-2026,9,Md Kamal,8,Slotted Channel 2 Inch,P-12,1000
+2467,01-Oct-2026,14,Md Sohel,9,Capsule Punch Back Panel,P-7,1200
+2468,25-Jan-2026,3,Md Sohel,9,Gridwall Arms,P-3,1200
+2469,25-Jan-2026,14,Md Alim,3,Capsule Punch Back Panel,P-7,1500
+2470,25-Feb-2026,11,Md Masud,4,Gridwall Arms,P-3,1500
+2471,11-Jan-2026,14,Md Jamirul,1,CNC Panel,P-6,800
+2472,20-Dec-2026,9,Md Rashed,10,Rivet Shelf 4 Feet,P-22,800
+2473,02-Aug-2026,5,Md Sohel,9,Wall Mounted Arms,P-5,1100
+2474,14-Jul-2026,14,Md Rashed,10,Gridwall Panel,P-8,800
+2475,08-Oct-2026,7,Md Mahmud,12,Gridwall Arms,P-3,1000
+2476,31-Aug-2026,4,Md Rahim,7,Slotted Angle 3 Feet,P-18,1500
+2477,20-Mar-2026,12,Md Sohel,9,Middle Rack Shelf,P-14,900
+2478,22-Dec-2026,1,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,1500
+2479,19-Nov-2026,5,Md Jamirul,1,Gondola Base,P-17,800
+2480,04-Jun-2026,11,Md Imran,11,Slatwall Arms,P-4,1100
+2481,05-Dec-2026,11,Md Rakib,5,Middle Rack Frame,P-13,800
+2482,06-Dec-2026,6,Md Mahmud,12,Gondola Base,P-17,1200
+2483,19-May-2026,4,Md Kamal,8,Capsule Punch Back Panel,P-7,1200
+2484,07-Nov-2026,12,Md Rashed,10,Slotted Tube 1 Inch,P-9,1500
+2485,12-Mar-2026,12,Md Masud,4,Rivet Shelf 5 Feet,P-23,1100
+2486,23-Feb-2026,1,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1200
+2487,13-Nov-2026,14,Md Imran,11,Rivet Shelf 5 Feet,P-23,800
+2488,25-May-2026,7,Md Hasan,6,Gondola Shelf,P-16,800
+2489,24-Feb-2026,1,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1100
+2490,12-Apr-2026,10,Md Mahmud,12,Middle Rack Shelf,P-14,1200
+2491,13-Apr-2026,6,Md Rakib,5,Slotted Tube 2 Inch,P-10,1000
+2492,25-Sep-2026,4,Md Kamal,8,Slotted Angle 4 Feet,P-19,900
+2493,03-Jul-2026,7,Md Mahmud,12,Gondola Base,P-17,1500
+2494,29-Jul-2026,9,Md Kamal,8,Gondola Upright,P-15,1000
+2495,24-Mar-2026,3,Md Hasan,6,Middle Rack Shelf,P-14,800
+2496,08-Oct-2026,12,Md Rashed,10,Slotted Angle 3 Feet,P-18,1100
+2497,17-Apr-2026,10,Md Masud,4,Slotted Tube 2 Inch,P-10,1500
+2498,04-Sep-2026,3,Md Mahmud,12,Gondola Base,P-17,1000
+2499,01-May-2026,5,Md Rashed,10,Capsule Punch Back Panel,P-7,800
+2500,07-Jan-2026,12,Md Alim,3,Slotted Angle 3 Feet,P-18,1500
+2501,15-Feb-2026,2,Md Parvez,2,Gridwall Panel,P-8,800
+2502,21-Oct-2026,7,Md Masud,4,Middle Rack Frame,P-13,1500
+2503,10-Sep-2026,7,Md Rakib,5,Slotted Angle 3 Feet,P-18,900
+2504,16-Feb-2026,13,Md Masud,4,CNC Panel,P-6,1200
+2505,08-Feb-2026,13,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1500
+2506,21-Feb-2026,12,Md Kamal,8,Rivet Shelf 4 Feet,P-22,1000
+2507,26-Nov-2026,8,Md Sohel,9,Rivet Shelf 3 Feet,P-21,900
+2508,22-Aug-2026,11,Md Masud,4,Slotted Tube 1 Inch,P-9,1000
+2509,16-May-2026,1,Md Rahim,7,Wall Mounted Arms,P-5,1100
+2510,26-Jan-2026,3,Md Alim,3,Capsule Punch Back Panel,P-7,800
+2511,31-Mar-2026,12,Md Rakib,5,Slatwall Arms,P-4,800
+2512,29-May-2026,7,Md Hasan,6,Crossbar Arms,P-1,1000
+2513,13-Dec-2026,15,Md Imran,11,Slotted Tube 2 Inch,P-10,1000
+2514,07-Aug-2026,3,Md Imran,11,Rivet Shelf 3 Feet,P-21,1500
+2515,01-Mar-2026,2,Md Rakib,5,Gondola Shelf,P-16,800
+2516,24-Jan-2026,3,Md Jamirul,1,Wall Mounted Arms,P-5,800
+2517,12-Mar-2026,10,Md Alim,3,Gridwall Arms,P-3,1500
+2518,28-Nov-2026,14,Md Alim,3,Gridwall Panel,P-8,900
+2519,18-Jun-2026,5,Md Parvez,2,Rivet Shelf Support,P-24,1000
+2520,13-Aug-2026,10,Md Sohel,9,Rivet Shelf 5 Feet,P-23,1200
+2521,18-May-2026,13,Md Rashed,10,Slotted Angle 5 Feet,P-20,1500
+2522,17-Feb-2026,15,Md Imran,11,Slatwall Arms,P-4,1000
+2523,25-Jun-2026,7,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,900
+2524,28-Feb-2026,11,Md Masud,4,Middle Rack Frame,P-13,1100
+2525,24-Jul-2026,9,Md Kamal,8,Crossbar Arms,P-1,1100
+2526,20-May-2026,1,Md Imran,11,Middle Rack Shelf,P-14,1100
+2527,20-Dec-2026,14,Md Alim,3,Capsule Punch Back Panel,P-7,1100
+2528,04-Aug-2026,6,Md Rakib,5,Gridwall Arms,P-3,1500
+2529,27-Mar-2026,4,Md Parvez,2,Slotted Angle 3 Feet,P-18,800
+2530,09-Mar-2026,11,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1500
+2531,31-Jan-2026,14,Md Imran,11,Crossbar Arms,P-1,900
+2532,23-Feb-2026,5,Md Parvez,2,Capsule Punch Back Panel,P-7,1100
+2533,30-Oct-2026,10,Md Sohel,9,Gridwall Arms,P-3,1100
+2534,19-Oct-2026,7,Md Parvez,2,Middle Rack Shelf,P-14,1500
+2535,13-Aug-2026,11,Md Hasan,6,Slotted Tube 1 Inch,P-9,900
+2536,09-Nov-2026,3,Md Rahim,7,Gondola Upright,P-15,1100
+2537,03-Jul-2026,11,Md Sohel,9,Gondola Upright,P-15,1200
+2538,15-Jan-2026,10,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1500
+2539,08-Mar-2026,9,Md Rakib,5,Capsule Punch Back Panel,P-7,1100
+2540,07-Sep-2026,10,Md Hasan,6,Slotted Tube 2 Inch,P-10,800
+2541,30-Jul-2026,10,Md Rashed,10,Slotted Channel 2 Inch,P-12,1100
+2542,24-Jan-2026,11,Md Sohel,9,Crossbar Arms,P-1,800
+2543,14-May-2026,5,Md Rashed,10,Double Slot Arms,P-2,1500
+2544,10-Jun-2026,6,Md Alim,3,Slotted Angle 5 Feet,P-20,800
+2545,27-Dec-2026,8,Md Parvez,2,Slotted Tube 1 Inch,P-9,1500
+2546,26-Sep-2026,13,Md Parvez,2,Slotted Tube 2 Inch,P-10,1500
+2547,23-Oct-2026,7,Md Parvez,2,Slotted Channel 2 Inch,P-12,1500
+2548,17-Oct-2026,4,Md Hasan,6,Slotted Angle 4 Feet,P-19,900
+2549,09-Dec-2026,6,Md Masud,4,Capsule Punch Back Panel,P-7,1000
+2550,23-Sep-2026,5,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1200
+2551,19-Dec-2026,14,Md Parvez,2,Wall Mounted Arms,P-5,1500
+2552,13-Nov-2026,5,Md Rashed,10,Gondola Base,P-17,800
+2553,10-Aug-2026,10,Md Parvez,2,Slatwall Arms,P-4,1500
+2554,08-May-2026,9,Md Masud,4,Rivet Shelf 4 Feet,P-22,1100
+2555,27-Jun-2026,10,Md Rahim,7,Gondola Base,P-17,1500
+2556,13-Dec-2026,7,Md Rakib,5,Crossbar Arms,P-1,1500
+2557,17-Jul-2026,2,Md Jamirul,1,Slotted Channel 2 Inch,P-12,900
+2558,13-Oct-2026,7,Md Imran,11,Slotted Tube 1 Inch,P-9,1200
+2559,28-Jan-2026,13,Md Parvez,2,Gridwall Panel,P-8,800
+2560,26-Nov-2026,10,Md Hasan,6,Slotted Tube 1 Inch,P-9,900
+2561,16-Sep-2026,9,Md Mahmud,12,Double Slot Arms,P-2,1100
+2562,11-Sep-2026,11,Md Rakib,5,Middle Rack Shelf,P-14,900
+2563,08-Feb-2026,4,Md Sohel,9,Rivet Shelf Support,P-24,1100
+2564,14-Jun-2026,6,Md Alim,3,Slotted Channel 1 Inch,P-11,900
+2565,19-Jun-2026,10,Md Rahim,7,Gondola Base,P-17,1000
+2566,26-Jan-2026,12,Md Mahmud,12,Slotted Channel 2 Inch,P-12,1200
+2567,25-Apr-2026,3,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1200
+2568,26-Nov-2026,12,Md Jamirul,1,Slotted Tube 2 Inch,P-10,1100
+2569,26-Jul-2026,15,Md Kamal,8,Slotted Channel 1 Inch,P-11,900
+2570,10-Feb-2026,7,Md Rakib,5,Slotted Channel 1 Inch,P-11,1100
+2571,16-Aug-2026,3,Md Imran,11,Slotted Angle 4 Feet,P-19,1200
+2572,18-Aug-2026,15,Md Kamal,8,Slotted Angle 4 Feet,P-19,800
+2573,13-Sep-2026,3,Md Imran,11,Slotted Channel 1 Inch,P-11,1100
+2574,11-Jun-2026,13,Md Kamal,8,Rivet Shelf 3 Feet,P-21,800
+2575,12-Sep-2026,10,Md Imran,11,Slotted Angle 4 Feet,P-19,1500
+2576,01-Dec-2026,8,Md Imran,11,Slotted Channel 2 Inch,P-12,800
+2577,22-Feb-2026,12,Md Rahim,7,Gridwall Panel,P-8,1100
+2578,31-Jul-2026,7,Md Parvez,2,Gridwall Panel,P-8,800
+2579,13-Oct-2026,1,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1200
+2580,01-Jan-2026,7,Md Parvez,2,Crossbar Arms,P-1,800
+2581,06-Nov-2026,7,Md Hasan,6,Gondola Upright,P-15,1200
+2582,23-Nov-2026,4,Md Parvez,2,Capsule Punch Back Panel,P-7,1000
+2583,18-Sep-2026,5,Md Rashed,10,Crossbar Arms,P-1,1200
+2584,16-Apr-2026,9,Md Sohel,9,Gondola Upright,P-15,1500
+2585,10-Dec-2026,5,Md Hasan,6,Double Slot Arms,P-2,1100
+2586,24-Jun-2026,11,Md Kamal,8,Gridwall Panel,P-8,1000
+2587,28-Jan-2026,1,Md Imran,11,Gondola Shelf,P-16,900
+2588,21-Aug-2026,4,Md Rahim,7,Slatwall Arms,P-4,1000
+2589,14-Oct-2026,14,Md Rakib,5,Gridwall Panel,P-8,1200
+2590,04-Nov-2026,1,Md Kamal,8,Slotted Channel 1 Inch,P-11,1100
+2591,03-Dec-2026,15,Md Masud,4,Slotted Angle 4 Feet,P-19,1000
+2592,20-Aug-2026,11,Md Rahim,7,Capsule Punch Back Panel,P-7,800
+2593,19-Feb-2026,8,Md Sohel,9,Middle Rack Frame,P-13,1500
+2594,24-Apr-2026,10,Md Rakib,5,Slotted Angle 3 Feet,P-18,800
+2595,24-Jun-2026,1,Md Masud,4,Rivet Shelf 4 Feet,P-22,1000
+2596,21-Nov-2026,13,Md Mahmud,12,CNC Panel,P-6,1000
+2597,08-Oct-2026,13,Md Sohel,9,Slatwall Arms,P-4,1200
+2598,11-Jul-2026,1,Md Masud,4,Slotted Tube 1 Inch,P-9,1500
+2599,24-Feb-2026,1,Md Alim,3,Gridwall Arms,P-3,800
+2600,26-Mar-2026,8,Md Alim,3,Slotted Tube 1 Inch,P-9,1100
+2601,13-Mar-2026,4,Md Masud,4,Slotted Angle 5 Feet,P-20,1500
+2602,29-Jul-2026,13,Md Rakib,5,Slotted Channel 1 Inch,P-11,800
+2603,11-May-2026,5,Md Kamal,8,Middle Rack Shelf,P-14,1200
+2604,11-Apr-2026,12,Md Parvez,2,Middle Rack Shelf,P-14,900
+2605,03-Mar-2026,15,Md Jamirul,1,Gondola Upright,P-15,1100
+2606,21-Apr-2026,6,Md Masud,4,Crossbar Arms,P-1,1100
+2607,08-Apr-2026,6,Md Mahmud,12,Capsule Punch Back Panel,P-7,1500
+2608,23-Jun-2026,8,Md Parvez,2,CNC Panel,P-6,800
+2609,01-Aug-2026,6,Md Masud,4,Middle Rack Frame,P-13,800
+2610,21-Nov-2026,8,Md Imran,11,Slotted Tube 1 Inch,P-9,1500
+2611,29-Oct-2026,3,Md Rahim,7,Rivet Shelf Support,P-24,800
+2612,19-Aug-2026,15,Md Parvez,2,Double Slot Arms,P-2,1100
+2613,04-Dec-2026,1,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1200
+2614,16-Sep-2026,14,Md Rakib,5,Slotted Angle 4 Feet,P-19,900
+2615,13-Sep-2026,5,Md Rakib,5,Gondola Upright,P-15,800
+2616,29-Sep-2026,5,Md Rahim,7,CNC Panel,P-6,1500
+2617,25-Jan-2026,13,Md Hasan,6,Rivet Shelf 4 Feet,P-22,1200
+2618,10-Aug-2026,10,Md Jamirul,1,Capsule Punch Back Panel,P-7,1200
+2619,05-Sep-2026,3,Md Masud,4,Middle Rack Frame,P-13,1200
+2620,01-Apr-2026,2,Md Jamirul,1,Slotted Channel 1 Inch,P-11,1500
+2621,24-Oct-2026,8,Md Parvez,2,Double Slot Arms,P-2,900
+2622,07-Mar-2026,9,Md Jamirul,1,Gondola Upright,P-15,800
+2623,18-Jul-2026,8,Md Hasan,6,Middle Rack Shelf,P-14,1500
+2624,04-Nov-2026,6,Md Jamirul,1,Middle Rack Frame,P-13,1200
+2625,14-Jun-2026,2,Md Rashed,10,Gridwall Panel,P-8,1200
+2626,16-Jul-2026,15,Md Mahmud,12,CNC Panel,P-6,1100
+2627,08-Nov-2026,14,Md Imran,11,Rivet Shelf 5 Feet,P-23,1500
+2628,08-May-2026,3,Md Masud,4,Slotted Angle 3 Feet,P-18,1000
+2629,23-Jul-2026,12,Md Imran,11,CNC Panel,P-6,1000
+2630,31-May-2026,3,Md Rahim,7,Slotted Tube 2 Inch,P-10,1100
+2631,10-Mar-2026,4,Md Rakib,5,Rivet Shelf 3 Feet,P-21,900
+2632,31-Jul-2026,15,Md Jamirul,1,Wall Mounted Arms,P-5,1200
+2633,25-Dec-2026,7,Md Rashed,10,CNC Panel,P-6,1500
+2634,20-Sep-2026,12,Md Rashed,10,Slotted Channel 2 Inch,P-12,1000
+2635,26-Dec-2026,12,Md Jamirul,1,Gondola Shelf,P-16,1200
+2636,10-Jun-2026,7,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1500
+2637,11-Oct-2026,8,Md Kamal,8,Slotted Channel 1 Inch,P-11,1500
+2638,22-Apr-2026,8,Md Kamal,8,Capsule Punch Back Panel,P-7,900
+2639,18-Apr-2026,4,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1200
+2640,29-May-2026,2,Md Rashed,10,Rivet Shelf 5 Feet,P-23,1500
+2641,26-Jun-2026,5,Md Rashed,10,Double Slot Arms,P-2,1500
+2642,09-Mar-2026,9,Md Alim,3,Rivet Shelf Support,P-24,1500
+2643,29-Nov-2026,10,Md Rahim,7,Gondola Shelf,P-16,900
+2644,15-Sep-2026,13,Md Rakib,5,Rivet Shelf Support,P-24,1200
+2645,22-Dec-2026,2,Md Rakib,5,Middle Rack Shelf,P-14,1500
+2646,15-Jun-2026,3,Md Hasan,6,Capsule Punch Back Panel,P-7,1500
+2647,01-Mar-2026,2,Md Sohel,9,Slotted Angle 3 Feet,P-18,1000
+2648,15-Oct-2026,15,Md Kamal,8,Crossbar Arms,P-1,1100
+2649,26-Oct-2026,3,Md Rakib,5,Slotted Angle 4 Feet,P-19,1200
+2650,08-Dec-2026,3,Md Parvez,2,CNC Panel,P-6,1500
+2651,02-Aug-2026,3,Md Rashed,10,Gondola Base,P-17,1500
+2652,01-Oct-2026,7,Md Alim,3,CNC Panel,P-6,1000
+2653,05-Aug-2026,7,Md Masud,4,Middle Rack Frame,P-13,800
+2654,25-Sep-2026,7,Md Rahim,7,Slotted Channel 2 Inch,P-12,800
+2655,13-Jan-2026,3,Md Hasan,6,Crossbar Arms,P-1,1100
+2656,16-Mar-2026,6,Md Alim,3,Slotted Angle 3 Feet,P-18,800
+2657,10-Dec-2026,7,Md Mahmud,12,Gondola Base,P-17,800
+2658,13-Apr-2026,4,Md Parvez,2,Slatwall Arms,P-4,1000
+2659,24-Mar-2026,11,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1000
+2660,16-Dec-2026,4,Md Alim,3,Gridwall Arms,P-3,1000
+2661,16-Mar-2026,13,Md Parvez,2,Slatwall Arms,P-4,800
+2662,20-Dec-2026,13,Md Masud,4,Slotted Channel 1 Inch,P-11,1000
+2663,15-Apr-2026,11,Md Rashed,10,Middle Rack Shelf,P-14,1200
+2664,17-Jan-2026,10,Md Hasan,6,Slotted Channel 1 Inch,P-11,1000
+2665,20-Aug-2026,14,Md Rashed,10,Gondola Shelf,P-16,800
+2666,12-Nov-2026,3,Md Rahim,7,Slatwall Arms,P-4,1500
+2667,15-Oct-2026,15,Md Masud,4,Rivet Shelf Support,P-24,900
+2668,28-Nov-2026,15,Md Mahmud,12,Double Slot Arms,P-2,1200
+2669,19-Jul-2026,10,Md Rashed,10,Slotted Angle 4 Feet,P-19,900
+2670,19-Sep-2026,14,Md Parvez,2,Capsule Punch Back Panel,P-7,1500
+2671,28-May-2026,13,Md Jamirul,1,Rivet Shelf Support,P-24,1500
+2672,07-Dec-2026,15,Md Masud,4,Wall Mounted Arms,P-5,800
+2673,15-Jul-2026,12,Md Imran,11,Slotted Tube 1 Inch,P-9,1100
+2674,02-Aug-2026,8,Md Sohel,9,Gridwall Arms,P-3,1500
+2675,10-Jun-2026,14,Md Kamal,8,Crossbar Arms,P-1,1200
+2676,28-Jan-2026,13,Md Rashed,10,Rivet Shelf Support,P-24,800
+2677,09-May-2026,2,Md Alim,3,Crossbar Arms,P-1,900
+2678,14-Nov-2026,3,Md Parvez,2,Slotted Channel 2 Inch,P-12,1100
+2679,26-Apr-2026,6,Md Rashed,10,Wall Mounted Arms,P-5,1500
+2680,27-Dec-2026,9,Md Sohel,9,Slotted Angle 3 Feet,P-18,1500
+2681,28-Nov-2026,7,Md Alim,3,Gondola Base,P-17,1000
+2682,29-Oct-2026,11,Md Kamal,8,Rivet Shelf 3 Feet,P-21,1200
+2683,05-Nov-2026,13,Md Masud,4,Slotted Tube 1 Inch,P-9,900
+2684,10-Apr-2026,7,Md Rashed,10,Rivet Shelf Support,P-24,1000
+2685,18-Aug-2026,1,Md Mahmud,12,Double Slot Arms,P-2,900
+2686,16-Dec-2026,4,Md Rahim,7,Gondola Upright,P-15,800
+2687,06-Apr-2026,12,Md Masud,4,Gondola Base,P-17,900
+2688,21-Sep-2026,9,Md Parvez,2,Slotted Tube 2 Inch,P-10,800
+2689,13-Jul-2026,3,Md Kamal,8,Slotted Angle 3 Feet,P-18,800
+2690,08-Aug-2026,3,Md Rakib,5,Gondola Upright,P-15,1000
+2691,12-Oct-2026,8,Md Hasan,6,Rivet Shelf 5 Feet,P-23,1000
+2692,08-Mar-2026,5,Md Masud,4,Rivet Shelf 4 Feet,P-22,900
+2693,27-Oct-2026,8,Md Rakib,5,Middle Rack Shelf,P-14,1000
+2694,03-Jan-2026,7,Md Masud,4,Rivet Shelf 5 Feet,P-23,1000
+2695,27-Aug-2026,7,Md Alim,3,Rivet Shelf 4 Feet,P-22,1500
+2696,21-Mar-2026,9,Md Alim,3,Wall Mounted Arms,P-5,800
+2697,20-Mar-2026,3,Md Parvez,2,Capsule Punch Back Panel,P-7,1000
+2698,02-Nov-2026,9,Md Rashed,10,Capsule Punch Back Panel,P-7,800
+2699,17-Nov-2026,8,Md Mahmud,12,Middle Rack Frame,P-13,1200
+2700,05-Dec-2026,8,Md Hasan,6,Slotted Angle 4 Feet,P-19,1000
+2701,09-Sep-2026,2,Md Masud,4,CNC Panel,P-6,1200
+2702,09-Oct-2026,3,Md Parvez,2,Slotted Angle 4 Feet,P-19,1000
+2703,07-Feb-2026,2,Md Kamal,8,Slotted Tube 2 Inch,P-10,1500
+2704,12-Jun-2026,8,Md Parvez,2,Rivet Shelf Support,P-24,1200
+2705,23-Apr-2026,1,Md Alim,3,Slotted Angle 5 Feet,P-20,900
+2706,24-Sep-2026,15,Md Rakib,5,Rivet Shelf Support,P-24,800
+2707,16-Sep-2026,2,Md Rahim,7,Slotted Angle 5 Feet,P-20,900
+2708,01-Aug-2026,13,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1200
+2709,02-Oct-2026,10,Md Imran,11,Slotted Angle 5 Feet,P-20,1100
+2710,17-Feb-2026,2,Md Rashed,10,Gridwall Panel,P-8,1000
+2711,24-Apr-2026,5,Md Hasan,6,Slotted Tube 2 Inch,P-10,900
+2712,06-Dec-2026,14,Md Parvez,2,Rivet Shelf 3 Feet,P-21,1000
+2713,19-Jun-2026,9,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+2714,31-May-2026,5,Md Masud,4,Crossbar Arms,P-1,900
+2715,13-Nov-2026,5,Md Sohel,9,Slotted Angle 3 Feet,P-18,1200
+2716,01-Sep-2026,3,Md Imran,11,Gondola Shelf,P-16,1200
+2717,29-Nov-2026,9,Md Rahim,7,Slotted Angle 3 Feet,P-18,800
+2718,28-Feb-2026,12,Md Rakib,5,Rivet Shelf Support,P-24,1500
+2719,27-Jun-2026,3,Md Mahmud,12,Rivet Shelf Support,P-24,1100
+2720,04-May-2026,10,Md Imran,11,Capsule Punch Back Panel,P-7,1500
+2721,11-Nov-2026,8,Md Rahim,7,Slotted Angle 5 Feet,P-20,1200
+2722,05-May-2026,4,Md Rahim,7,Rivet Shelf 3 Feet,P-21,800
+2723,16-Dec-2026,9,Md Imran,11,Slotted Angle 4 Feet,P-19,1000
+2724,15-Jul-2026,11,Md Parvez,2,Slotted Tube 2 Inch,P-10,800
+2725,17-Jul-2026,10,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1000
+2726,04-Oct-2026,14,Md Sohel,9,Middle Rack Shelf,P-14,1500
+2727,25-May-2026,11,Md Masud,4,Slatwall Arms,P-4,800
+2728,22-Sep-2026,9,Md Jamirul,1,Middle Rack Frame,P-13,1000
+2729,21-Sep-2026,5,Md Imran,11,Middle Rack Frame,P-13,1200
+2730,17-Aug-2026,11,Md Rakib,5,Gondola Shelf,P-16,1100
+2731,23-Jan-2026,15,Md Mahmud,12,Gondola Base,P-17,1000
+2732,30-Nov-2026,4,Md Hasan,6,Slotted Channel 1 Inch,P-11,900
+2733,14-Jun-2026,7,Md Masud,4,Slotted Channel 1 Inch,P-11,1200
+2734,12-Feb-2026,1,Md Hasan,6,Gondola Base,P-17,800
+2735,27-Mar-2026,1,Md Masud,4,Rivet Shelf 4 Feet,P-22,1200
+2736,01-Oct-2026,9,Md Rahim,7,Middle Rack Shelf,P-14,800
+2737,17-Nov-2026,5,Md Rashed,10,Slotted Angle 5 Feet,P-20,800
+2738,18-Apr-2026,8,Md Parvez,2,Gridwall Panel,P-8,1500
+2739,19-Nov-2026,1,Md Masud,4,Rivet Shelf 5 Feet,P-23,900
+2740,17-Dec-2026,3,Md Rashed,10,Double Slot Arms,P-2,1100
+2741,23-Feb-2026,11,Md Parvez,2,Gondola Shelf,P-16,900
+2742,03-Oct-2026,8,Md Kamal,8,CNC Panel,P-6,1500
+2743,11-Aug-2026,8,Md Jamirul,1,Slotted Angle 5 Feet,P-20,1500
+2744,06-Feb-2026,15,Md Mahmud,12,Crossbar Arms,P-1,1500
+2745,18-Dec-2026,12,Md Mahmud,12,Gridwall Arms,P-3,900
+2746,13-Jan-2026,4,Md Alim,3,Rivet Shelf 3 Feet,P-21,1100
+2747,19-Jun-2026,6,Md Rahim,7,Wall Mounted Arms,P-5,800
+2748,14-Feb-2026,14,Md Sohel,9,Gridwall Arms,P-3,800
+2749,28-Jan-2026,2,Md Mahmud,12,Rivet Shelf 5 Feet,P-23,900
+2750,09-May-2026,10,Md Rashed,10,Rivet Shelf 4 Feet,P-22,1200
+2751,06-Feb-2026,6,Md Hasan,6,Gridwall Arms,P-3,1200
+2752,27-Apr-2026,5,Md Rashed,10,Rivet Shelf 4 Feet,P-22,1000
+2753,28-Jul-2026,15,Md Hasan,6,Slatwall Arms,P-4,1100
+2754,19-Aug-2026,12,Md Kamal,8,Slotted Channel 1 Inch,P-11,1500
+2755,27-Jul-2026,1,Md Imran,11,CNC Panel,P-6,1100
+2756,11-Jun-2026,14,Md Hasan,6,Rivet Shelf 3 Feet,P-21,800
+2757,19-Jul-2026,4,Md Masud,4,Middle Rack Shelf,P-14,1500
+2758,02-Mar-2026,1,Md Kamal,8,Slotted Angle 3 Feet,P-18,1200
+2759,04-Jan-2026,5,Md Masud,4,Crossbar Arms,P-1,1500
+2760,13-Nov-2026,14,Md Sohel,9,Gridwall Panel,P-8,800
+2761,27-Oct-2026,3,Md Sohel,9,Slotted Angle 3 Feet,P-18,800
+2762,25-Dec-2026,5,Md Sohel,9,Gondola Base,P-17,800
+2763,03-Jul-2026,11,Md Imran,11,Crossbar Arms,P-1,1200
+2764,24-Feb-2026,8,Md Rashed,10,Slotted Channel 1 Inch,P-11,1000
+2765,18-Dec-2026,7,Md Alim,3,Slotted Channel 1 Inch,P-11,1000
+2766,07-Nov-2026,7,Md Mahmud,12,CNC Panel,P-6,800
+2767,25-May-2026,14,Md Alim,3,Double Slot Arms,P-2,1100
+2768,15-Jul-2026,7,Md Hasan,6,Crossbar Arms,P-1,1100
+2769,05-Dec-2026,8,Md Imran,11,Gondola Shelf,P-16,800
+2770,31-Aug-2026,2,Md Hasan,6,Capsule Punch Back Panel,P-7,900
+2771,01-Oct-2026,2,Md Rakib,5,Rivet Shelf 4 Feet,P-22,900
+2772,11-Mar-2026,4,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1500
+2773,20-Jul-2026,3,Md Hasan,6,Capsule Punch Back Panel,P-7,1200
+2774,01-Jun-2026,10,Md Imran,11,Double Slot Arms,P-2,1500
+2775,15-Mar-2026,3,Md Hasan,6,Gridwall Panel,P-8,1000
+2776,13-Dec-2026,8,Md Imran,11,Crossbar Arms,P-1,1500
+2777,28-Nov-2026,8,Md Jamirul,1,Slotted Tube 1 Inch,P-9,1000
+2778,06-Jan-2026,9,Md Alim,3,Rivet Shelf 3 Feet,P-21,1200
+2779,12-Oct-2026,11,Md Imran,11,Gondola Base,P-17,900
+2780,05-Mar-2026,8,Md Sohel,9,Slotted Angle 5 Feet,P-20,800
+2781,03-Jan-2026,8,Md Alim,3,Wall Mounted Arms,P-5,1200
+2782,02-Nov-2026,5,Md Imran,11,Slotted Angle 5 Feet,P-20,1100
+2783,03-Oct-2026,13,Md Alim,3,Slotted Channel 1 Inch,P-11,1200
+2784,13-Feb-2026,15,Md Alim,3,Gondola Base,P-17,1000
+2785,18-Apr-2026,1,Md Alim,3,Slotted Tube 2 Inch,P-10,1500
+2786,26-Jun-2026,9,Md Imran,11,Rivet Shelf 3 Feet,P-21,900
+2787,31-Jul-2026,13,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1500
+2788,20-Sep-2026,2,Md Sohel,9,Double Slot Arms,P-2,900
+2789,24-Mar-2026,4,Md Kamal,8,Gondola Upright,P-15,900
+2790,24-Apr-2026,5,Md Alim,3,Rivet Shelf Support,P-24,1200
+2791,10-May-2026,9,Md Hasan,6,CNC Panel,P-6,900
+2792,28-Feb-2026,10,Md Rakib,5,Middle Rack Shelf,P-14,900
+2793,10-Dec-2026,3,Md Sohel,9,Slotted Channel 1 Inch,P-11,1200
+2794,28-Jan-2026,1,Md Rakib,5,Gondola Upright,P-15,1200
+2795,25-Aug-2026,14,Md Imran,11,Slotted Angle 4 Feet,P-19,1500
+2796,09-Oct-2026,3,Md Masud,4,Rivet Shelf 3 Feet,P-21,800
+2797,29-May-2026,8,Md Rahim,7,Gondola Upright,P-15,1500
+2798,04-Feb-2026,15,Md Hasan,6,Crossbar Arms,P-1,1000
+2799,20-Feb-2026,1,Md Hasan,6,Capsule Punch Back Panel,P-7,900
+2800,25-Oct-2026,13,Md Mahmud,12,Crossbar Arms,P-1,1100
+2801,19-Jun-2026,5,Md Alim,3,Slotted Angle 3 Feet,P-18,1000
+2802,07-Mar-2026,7,Md Alim,3,Middle Rack Shelf,P-14,1500
+2803,02-Dec-2026,1,Md Sohel,9,Capsule Punch Back Panel,P-7,900
+2804,21-Feb-2026,6,Md Parvez,2,Slotted Tube 2 Inch,P-10,1000
+2805,14-Nov-2026,14,Md Rashed,10,Gondola Upright,P-15,800
+2806,10-Apr-2026,7,Md Imran,11,Slatwall Arms,P-4,1000
+2807,06-Sep-2026,5,Md Jamirul,1,Rivet Shelf 3 Feet,P-21,1100
+2808,18-Jun-2026,10,Md Parvez,2,Capsule Punch Back Panel,P-7,1200
+2809,04-Dec-2026,1,Md Masud,4,Middle Rack Shelf,P-14,1000
+2810,22-Dec-2026,11,Md Jamirul,1,Gondola Upright,P-15,1200
+2811,20-Mar-2026,10,Md Parvez,2,Slatwall Arms,P-4,1200
+2812,18-Oct-2026,12,Md Rashed,10,Slotted Channel 2 Inch,P-12,1000
+2813,11-Jun-2026,15,Md Jamirul,1,Rivet Shelf 5 Feet,P-23,1100
+2814,28-Mar-2026,7,Md Rashed,10,Slotted Angle 4 Feet,P-19,800
+2815,10-Jun-2026,1,Md Jamirul,1,Crossbar Arms,P-1,900
+2816,24-Apr-2026,11,Md Kamal,8,CNC Panel,P-6,1500
+2817,25-Nov-2026,12,Md Mahmud,12,Gondola Upright,P-15,1100
+2818,22-May-2026,5,Md Rahim,7,Capsule Punch Back Panel,P-7,1000
+2819,10-Mar-2026,2,Md Alim,3,Middle Rack Frame,P-13,1500
+2820,19-Jun-2026,15,Md Hasan,6,Rivet Shelf 3 Feet,P-21,1100
+2821,25-Aug-2026,13,Md Imran,11,Gondola Upright,P-15,1100
+2822,03-Jul-2026,9,Md Rahim,7,Slotted Angle 4 Feet,P-19,1000
+2823,07-Sep-2026,7,Md Alim,3,Gridwall Panel,P-8,1200
+2824,25-Feb-2026,5,Md Jamirul,1,Crossbar Arms,P-1,900
+2825,27-Nov-2026,10,Md Rahim,7,Gondola Shelf,P-16,1200
+2826,11-Feb-2026,1,Md Alim,3,CNC Panel,P-6,1000
+2827,13-Mar-2026,13,Md Parvez,2,Wall Mounted Arms,P-5,1200
+2828,11-Apr-2026,2,Md Imran,11,Slotted Angle 5 Feet,P-20,1000
+2829,17-Nov-2026,8,Md Imran,11,Slotted Angle 4 Feet,P-19,800
+2830,08-Feb-2026,2,Md Imran,11,Double Slot Arms,P-2,800
+2831,17-Sep-2026,9,Md Rakib,5,Capsule Punch Back Panel,P-7,1500
+2832,16-Jan-2026,4,Md Parvez,2,Slatwall Arms,P-4,1200
+2833,24-Oct-2026,15,Md Parvez,2,Slotted Angle 4 Feet,P-19,1100
+2834,30-Oct-2026,15,Md Jamirul,1,Capsule Punch Back Panel,P-7,900
+2835,19-Jan-2026,3,Md Sohel,9,Slotted Angle 5 Feet,P-20,1200
+2836,14-May-2026,10,Md Hasan,6,Slotted Angle 4 Feet,P-19,1200
+2837,04-Oct-2026,15,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1100
+2838,01-Dec-2026,6,Md Hasan,6,Slotted Angle 4 Feet,P-19,900
+2839,07-Jul-2026,2,Md Rahim,7,Rivet Shelf 3 Feet,P-21,1100
+2840,25-Apr-2026,14,Md Rakib,5,Middle Rack Frame,P-13,1200
+2841,29-May-2026,11,Md Parvez,2,Gridwall Panel,P-8,900
+2842,26-Aug-2026,13,Md Rahim,7,Gondola Upright,P-15,1200
+2843,19-Sep-2026,5,Md Rahim,7,Rivet Shelf 4 Feet,P-22,800
+2844,23-Jul-2026,4,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+2845,15-Sep-2026,1,Md Kamal,8,Gondola Shelf,P-16,800
+2846,06-Dec-2026,3,Md Hasan,6,Capsule Punch Back Panel,P-7,900
+2847,11-Nov-2026,5,Md Parvez,2,Slotted Angle 5 Feet,P-20,1500
+2848,26-Mar-2026,8,Md Rakib,5,Slotted Angle 5 Feet,P-20,1200
+2849,13-Mar-2026,12,Md Imran,11,Slotted Angle 3 Feet,P-18,1100
+2850,23-Mar-2026,15,Md Kamal,8,Gondola Base,P-17,900
+2851,17-Oct-2026,8,Md Rakib,5,Rivet Shelf 3 Feet,P-21,1200
+2852,04-Dec-2026,4,Md Mahmud,12,Double Slot Arms,P-2,900
+2853,05-Sep-2026,12,Md Hasan,6,Slotted Tube 1 Inch,P-9,1000
+2854,21-Jan-2026,12,Md Jamirul,1,CNC Panel,P-6,900
+2855,07-Sep-2026,5,Md Rakib,5,Slotted Angle 5 Feet,P-20,900
+2856,02-Feb-2026,1,Md Masud,4,Middle Rack Shelf,P-14,1000
+2857,09-Jul-2026,15,Md Alim,3,Rivet Shelf 4 Feet,P-22,900
+2858,22-Jan-2026,13,Md Parvez,2,Gondola Base,P-17,1500
+2859,16-Apr-2026,12,Md Rakib,5,Capsule Punch Back Panel,P-7,1200
+2860,04-Jul-2026,4,Md Mahmud,12,Middle Rack Shelf,P-14,1100
+2861,29-Aug-2026,6,Md Parvez,2,Gondola Shelf,P-16,1100
+2862,24-Jan-2026,10,Md Sohel,9,Slotted Tube 1 Inch,P-9,800
+2863,29-Nov-2026,13,Md Mahmud,12,Gridwall Panel,P-8,1000
+2864,22-Feb-2026,10,Md Rashed,10,Slotted Angle 3 Feet,P-18,1500
+2865,24-Sep-2026,12,Md Masud,4,Crossbar Arms,P-1,1500
+2866,21-May-2026,14,Md Imran,11,Slotted Angle 5 Feet,P-20,1500
+2867,15-May-2026,6,Md Kamal,8,Slotted Tube 2 Inch,P-10,1200
+2868,06-Oct-2026,12,Md Rakib,5,Capsule Punch Back Panel,P-7,1200
+2869,31-Mar-2026,7,Md Parvez,2,Gondola Upright,P-15,1100
+2870,01-Dec-2026,3,Md Rahim,7,Slotted Angle 3 Feet,P-18,1100
+2871,07-Jul-2026,11,Md Rashed,10,Slatwall Arms,P-4,1200
+2872,01-Dec-2026,15,Md Parvez,2,Gridwall Panel,P-8,800
+2873,22-Sep-2026,10,Md Kamal,8,Rivet Shelf 3 Feet,P-21,1000
+2874,12-Jul-2026,7,Md Hasan,6,Slotted Angle 4 Feet,P-19,900
+2875,22-Sep-2026,1,Md Imran,11,Capsule Punch Back Panel,P-7,1100
+2876,30-Jun-2026,2,Md Masud,4,Capsule Punch Back Panel,P-7,1000
+2877,07-Sep-2026,7,Md Rahim,7,Slotted Tube 1 Inch,P-9,1100
+2878,06-Nov-2026,12,Md Hasan,6,Slotted Tube 1 Inch,P-9,800
+2879,14-Sep-2026,5,Md Hasan,6,Slotted Tube 2 Inch,P-10,900
+2880,14-Aug-2026,3,Md Parvez,2,Gridwall Arms,P-3,900
+2881,28-Apr-2026,1,Md Alim,3,Wall Mounted Arms,P-5,800
+2882,21-Sep-2026,9,Md Sohel,9,Slotted Angle 4 Feet,P-19,1500
+2883,24-May-2026,2,Md Hasan,6,Gridwall Arms,P-3,900
+2884,18-Mar-2026,9,Md Kamal,8,Slotted Angle 4 Feet,P-19,900
+2885,22-Mar-2026,6,Md Rahim,7,Rivet Shelf 4 Feet,P-22,1000
+2886,05-Nov-2026,11,Md Alim,3,CNC Panel,P-6,1500
+2887,02-Mar-2026,13,Md Kamal,8,Rivet Shelf 5 Feet,P-23,1500
+2888,28-Apr-2026,8,Md Rakib,5,Gondola Shelf,P-16,1100
+2889,19-Jun-2026,1,Md Hasan,6,Gondola Base,P-17,1500
+2890,28-Feb-2026,10,Md Parvez,2,Slotted Channel 2 Inch,P-12,1100
+2891,12-Dec-2026,2,Md Alim,3,Middle Rack Frame,P-13,1100
+2892,03-Sep-2026,6,Md Sohel,9,Rivet Shelf 3 Feet,P-21,900
+2893,30-Oct-2026,12,Md Kamal,8,Gondola Base,P-17,900
+2894,28-Nov-2026,10,Md Imran,11,Slotted Tube 2 Inch,P-10,1100
+2895,12-Jan-2026,10,Md Mahmud,12,Slotted Angle 4 Feet,P-19,900
+2896,23-Jan-2026,12,Md Imran,11,Gridwall Arms,P-3,900
+2897,21-Oct-2026,8,Md Masud,4,Slotted Channel 2 Inch,P-12,1200
+2898,24-Mar-2026,9,Md Masud,4,Slatwall Arms,P-4,900
+2899,19-Nov-2026,7,Md Mahmud,12,Rivet Shelf 3 Feet,P-21,1200
+2900,21-Jan-2026,2,Md Hasan,6,Capsule Punch Back Panel,P-7,1200
+2901,17-Mar-2026,8,Md Sohel,9,Gridwall Arms,P-3,800
+2902,27-Mar-2026,2,Md Masud,4,Middle Rack Frame,P-13,1000
+2903,03-Apr-2026,13,Md Mahmud,12,Slotted Angle 5 Feet,P-20,1200
+2904,27-Jul-2026,10,Md Jamirul,1,Capsule Punch Back Panel,P-7,1200
+2905,16-Oct-2026,12,Md Hasan,6,Slatwall Arms,P-4,1500
+2906,10-Jan-2026,3,Md Imran,11,Gridwall Panel,P-8,1500
+2907,05-Dec-2026,8,Md Masud,4,Slotted Channel 1 Inch,P-11,1000
+2908,13-Feb-2026,5,Md Masud,4,Gondola Upright,P-15,900
+2909,18-Aug-2026,3,Md Hasan,6,Gondola Base,P-17,1200
+2910,30-Aug-2026,13,Md Parvez,2,Capsule Punch Back Panel,P-7,1100
+2911,29-Mar-2026,8,Md Hasan,6,Double Slot Arms,P-2,900
+2912,30-Jul-2026,4,Md Jamirul,1,Gondola Shelf,P-16,1200
+2913,15-Mar-2026,10,Md Masud,4,Slotted Angle 3 Feet,P-18,1200
+2914,04-Apr-2026,14,Md Imran,11,Crossbar Arms,P-1,1200
+2915,04-Dec-2026,14,Md Jamirul,1,Rivet Shelf Support,P-24,1200
+2916,16-May-2026,10,Md Rakib,5,CNC Panel,P-6,900
+2917,18-Dec-2026,12,Md Rashed,10,Double Slot Arms,P-2,1000
+2918,21-Aug-2026,5,Md Rahim,7,Double Slot Arms,P-2,1200
+2919,30-Oct-2026,8,Md Rahim,7,Rivet Shelf 5 Feet,P-23,800
+2920,28-Apr-2026,1,Md Sohel,9,Slotted Tube 1 Inch,P-9,1100
+2921,17-Jul-2026,5,Md Sohel,9,Slatwall Arms,P-4,900
+2922,25-Feb-2026,6,Md Rakib,5,Rivet Shelf 5 Feet,P-23,800
+2923,14-Apr-2026,4,Md Kamal,8,Capsule Punch Back Panel,P-7,1200
+2924,16-Sep-2026,2,Md Masud,4,Gondola Shelf,P-16,1500
+2925,03-Aug-2026,6,Md Rahim,7,Double Slot Arms,P-2,900
+2926,07-Nov-2026,4,Md Rashed,10,Double Slot Arms,P-2,800
+2927,01-Apr-2026,2,Md Alim,3,Slotted Tube 2 Inch,P-10,1100
+2928,11-Nov-2026,9,Md Rahim,7,Gondola Upright,P-15,1200
+2929,20-Jan-2026,10,Md Rashed,10,Gondola Shelf,P-16,1200
+2930,15-Sep-2026,15,Md Mahmud,12,Gridwall Panel,P-8,800
+2931,17-Feb-2026,5,Md Rahim,7,Slotted Tube 1 Inch,P-9,1100
+2932,04-Dec-2026,6,Md Sohel,9,Middle Rack Shelf,P-14,900
+2933,05-Nov-2026,12,Md Masud,4,CNC Panel,P-6,1200
+2934,01-Jan-2026,6,Md Rakib,5,Gondola Shelf,P-16,1500
+2935,29-Nov-2026,14,Md Imran,11,CNC Panel,P-6,1100
+2936,25-Sep-2026,3,Md Sohel,9,Rivet Shelf 5 Feet,P-23,1100
+2937,09-Jul-2026,9,Md Masud,4,Slotted Angle 5 Feet,P-20,800
+2938,24-Dec-2026,8,Md Hasan,6,Gondola Shelf,P-16,1200
+2939,08-Aug-2026,1,Md Parvez,2,CNC Panel,P-6,900
+2940,04-Sep-2026,1,Md Parvez,2,Rivet Shelf 5 Feet,P-23,1100
+2941,29-Jun-2026,12,Md Jamirul,1,Gondola Upright,P-15,1200
+2942,23-Dec-2026,6,Md Parvez,2,Double Slot Arms,P-2,1200
+2943,20-Feb-2026,1,Md Rashed,10,Gondola Upright,P-15,1100
+2944,10-Mar-2026,6,Md Kamal,8,Slotted Tube 2 Inch,P-10,1000
+2945,02-Sep-2026,1,Md Mahmud,12,Gondola Base,P-17,900
+2946,12-Feb-2026,15,Md Masud,4,Rivet Shelf Support,P-24,1000
+2947,03-Nov-2026,14,Md Imran,11,Rivet Shelf 3 Feet,P-21,1200
+2948,29-Jul-2026,11,Md Rakib,5,Rivet Shelf 4 Feet,P-22,1000
+2949,07-Apr-2026,15,Md Rakib,5,Gondola Base,P-17,800
+2950,30-Dec-2026,1,Md Masud,4,Rivet Shelf Support,P-24,1500
+2951,04-Jan-2026,14,Md Masud,4,Wall Mounted Arms,P-5,1200
+2952,25-Sep-2026,4,Md Imran,11,Slotted Angle 5 Feet,P-20,800
+2953,24-Sep-2026,10,Md Jamirul,1,Gondola Shelf,P-16,800
+2954,12-Jul-2026,9,Md Rashed,10,Capsule Punch Back Panel,P-7,1500
+2955,16-Apr-2026,9,Md Kamal,8,Slotted Tube 1 Inch,P-9,1500
+2956,11-Jun-2026,4,Md Hasan,6,Middle Rack Frame,P-13,1100
+2957,05-Jul-2026,5,Md Kamal,8,Gridwall Panel,P-8,800
+2958,21-Mar-2026,12,Md Masud,4,Rivet Shelf 4 Feet,P-22,1100
+2959,30-Nov-2026,12,Md Parvez,2,Rivet Shelf 4 Feet,P-22,1200
+2960,10-May-2026,6,Md Jamirul,1,Rivet Shelf 4 Feet,P-22,1000
+2961,02-Oct-2026,1,Md Masud,4,Slotted Tube 1 Inch,P-9,1100
+2962,17-Oct-2026,5,Md Rakib,5,CNC Panel,P-6,1000
+2963,10-Nov-2026,8,Md Alim,3,Slotted Angle 4 Feet,P-19,1000
+2964,15-Dec-2026,3,Md Masud,4,Double Slot Arms,P-2,1100
+2965,15-Apr-2026,4,Md Hasan,6,Slotted Angle 3 Feet,P-18,1100
+2966,10-Oct-2026,5,Md Mahmud,12,Capsule Punch Back Panel,P-7,1200
+2967,05-Sep-2026,14,Md Hasan,6,Rivet Shelf 3 Feet,P-21,900
+2968,09-Jul-2026,10,Md Rahim,7,CNC Panel,P-6,1200
+2969,12-Oct-2026,5,Md Rakib,5,Rivet Shelf Support,P-24,1100
+2970,10-May-2026,7,Md Imran,11,Slotted Tube 1 Inch,P-9,1000
+2971,23-Oct-2026,1,Md Masud,4,Slotted Angle 4 Feet,P-19,1000
+2972,28-Dec-2026,1,Md Rakib,5,Slotted Angle 3 Feet,P-18,1100
+2973,12-Mar-2026,13,Md Hasan,6,Slotted Tube 2 Inch,P-10,1500
+2974,02-Mar-2026,11,Md Kamal,8,Slotted Angle 5 Feet,P-20,1500
+2975,28-Apr-2026,3,Md Mahmud,12,Slotted Tube 2 Inch,P-10,1100
+2976,25-Dec-2026,15,Md Rahim,7,Slotted Tube 1 Inch,P-9,900
+2977,21-Feb-2026,11,Md Kamal,8,Wall Mounted Arms,P-5,900
+2978,18-Sep-2026,6,Md Rashed,10,Crossbar Arms,P-1,1100
+2979,23-Jun-2026,13,Md Rashed,10,Slotted Angle 5 Feet,P-20,1200
+2980,11-Nov-2026,15,Md Rahim,7,Slotted Angle 3 Feet,P-18,1500
+2981,17-Dec-2026,6,Md Rakib,5,Double Slot Arms,P-2,1500
+2982,27-Jan-2026,4,Md Mahmud,12,Slotted Angle 5 Feet,P-20,900
+2983,19-Jul-2026,2,Md Rahim,7,Crossbar Arms,P-1,1500
+2984,03-Jan-2026,11,Md Sohel,9,Capsule Punch Back Panel,P-7,800
+2985,16-Mar-2026,14,Md Hasan,6,Gondola Base,P-17,1100
+2986,04-Nov-2026,8,Md Rakib,5,Gondola Upright,P-15,1100
+2987,15-Feb-2026,4,Md Parvez,2,Rivet Shelf 5 Feet,P-23,800
+2988,15-May-2026,7,Md Imran,11,Slotted Tube 1 Inch,P-9,900
+2989,09-Jul-2026,8,Md Imran,11,Rivet Shelf 5 Feet,P-23,800
+2990,08-Nov-2026,1,Md Alim,3,Gridwall Arms,P-3,800
+2991,16-Jul-2026,11,Md Masud,4,Slotted Channel 1 Inch,P-11,1100
+2992,11-Nov-2026,11,Md Imran,11,Gondola Shelf,P-16,1500
+2993,24-Sep-2026,3,Md Rakib,5,Gondola Upright,P-15,1000
+2994,31-Dec-2026,10,Md Mahmud,12,Slotted Angle 3 Feet,P-18,1200
+2995,30-Jan-2026,5,Md Parvez,2,Wall Mounted Arms,P-5,900
+2996,24-Nov-2026,4,Md Rakib,5,Rivet Shelf 5 Feet,P-23,1100
+2997,13-Aug-2026,1,Md Rashed,10,Middle Rack Frame,P-13,800
+2998,14-Apr-2026,13,Md Masud,4,Slotted Angle 4 Feet,P-19,1500
+2999,23-Sep-2026,6,Md Sohel,9,Rivet Shelf 4 Feet,P-22,1000
+3000,10-Apr-2026,1,Md Parvez,2,Slotted Channel 1 Inch,P-11,800

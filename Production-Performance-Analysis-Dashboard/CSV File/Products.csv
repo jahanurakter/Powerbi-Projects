@@ -1,0 +1,25 @@
+﻿ProductID,ProductCode,ProductName,CategoryID,Price
+P-1,P001,Crossbar Arms,C-3,160
+P-2,P002,Double Slot Arms,C-3,350
+P-3,P003,Gridwall Arms,C-3,250
+P-4,P004,Slatwall Arms,C-3,300
+P-5,P005,Wall Mounted Arms,C-3,200
+P-6,P006,CNC Panel,C-5,500
+P-7,P007,Capsule Punch Back Panel,C-5,450
+P-8,P008,Gridwall Panel,C-5,400
+P-9,P009,Slotted Tube 1 Inch,C-1,180
+P-10,P010,Slotted Tube 2 Inch,C-1,220
+P-11,P011,Slotted Channel 1 Inch,C-2,200
+P-12,P012,Slotted Channel 2 Inch,C-2,260
+P-13,P013,Middle Rack Frame,C-4,1200
+P-14,P014,Middle Rack Shelf,C-4,650
+P-15,P015,Gondola Upright,C-6,750
+P-16,P016,Gondola Shelf,C-6,550
+P-17,P017,Gondola Base,C-6,900
+P-18,P018,Slotted Angle 3 Feet,C-7,350
+P-19,P019,Slotted Angle 4 Feet,C-7,450
+P-20,P020,Slotted Angle 5 Feet,C-7,550
+P-21,P021,Rivet Shelf 3 Feet,C-8,600
+P-22,P022,Rivet Shelf 4 Feet,C-8,750
+P-23,P023,Rivet Shelf 5 Feet,C-8,900
+P-24,P024,Rivet Shelf Support,C-8,150
