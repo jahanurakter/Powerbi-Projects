@@ -152,4 +152,4 @@ Target Qty vs Actual, Target Gap by product, and the Bottom 5 machines and opera
 ## Tools Used
 - **Power BI Desktop**: data modelling, DAX, visuals
 - **DAX**: measures and KPIs
-- **CSV**: from Data analyt Course
+- **CSV**: from Data analyst Course
