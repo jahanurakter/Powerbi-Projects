@@ -105,6 +105,46 @@ Target Qty vs Actual, Target Gap by product, and the Bottom 5 machines and opera
 
 ---
 
+## KPIs and DAX Measures
+
+```DAX
+Total Production Qty = SUM(Fact_Production[RegularQuantity]) + SUM(Fact_Production[OvertimeQuantity])
+
+Total Target Qty = SUM(Targets[TargetQuantity])
+
+Production Achivement % = DIVIDE([Total Production Qty], [Total Target Qty])
+
+Target Gap = [Total Production Qty] - [Total Target Qty]
+
+Daily Production Qty with Value =
+SUMX(
+    Fact_Production,
+    (Fact_Production[RegularQuantity] + Fact_Production[OvertimeQuantity])
+        * RELATED(DimProducts[Price])
+)
+
+Machine Utilization % =
+DIVIDE(SUM(Fact_Production[MachineWorkingHours]), SUM(Fact_Production[MachineAvailableHours]))
+
+Output per Machine = DIVIDE([Total Production Qty], DISTINCTCOUNT(Fact_Production[MachineID]))
+
+Output per Operator = DIVIDE([Total Production Qty], DISTINCTCOUNT(Fact_Production[OperatorID]))
+
+Output per Hour = DIVIDE([Total Production Qty], SUM(Fact_Production[MachineWorkingHours]))
+
+Total Overtime = SUM(Fact_Production[OvertimeQuantity])
+
+Overtime % = DIVIDE([Total Overtime], [Total Production Qty])
+
+Rework Rate % = DIVIDE(SUM(Fact_Production[DefectiveQuantity]), [Total Production Qty])
+
+Months Below Target =
+COUNTROWS(FILTER(VALUES(Dim_Date[Month Name]), [Production Achivement %] < 1))
+
+Machines Below Target =
+COUNTROWS(FILTER(VALUES(Dim_Machines[MachineCode]), [Production Achivement %] < 1))
+```
+
 **Definitions**
 - *Production Qty* = Regular + Overtime quantity.
 - *Rework Rate %* = Defective quantity ÷ total production.
@@ -149,7 +189,36 @@ Target Qty vs Actual, Target Gap by product, and the Bottom 5 machines and opera
 
 ---
 
+## Repository Structure
+```
+Factory-Production-Monitoring-Dashboard/
+├── CSV Files/
+│   ├── Production.csv
+│   ├── Targets.csv
+│   ├── Machines.csv
+│   ├── Operators.csv
+│   ├── Products.csv
+│   ├── Categories.csv
+│   └── Shifts.csv
+├── Factory-Production-Analysis.pbix
+├── Screenshots/
+│   ├── 1_Executive_Overview.png
+│   ├── 2_Machine_Operator.png
+│   ├── 3_Shift_Product.png
+│   └── 4_Target_Performance.png
+└── README.md
+```
+
+---
+
 ## Tools Used
 - **Power BI Desktop**: data modelling, DAX, visuals
 - **DAX**: measures and KPIs
-- **CSV**: from Data analyst Course
+- **CSV**: source data
+
+---
+
+## Author
+**YJahanur Akter**
+Course: Data Analysis
+Contact: jahanurakter02@gmail.com
