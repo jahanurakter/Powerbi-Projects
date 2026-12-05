@@ -219,6 +219,8 @@ Factory-Production-Monitoring-Dashboard/
 ---
 
 ## Author
-**YJahanur Akter**
-Course: Data Analysis
+**Jahanur Akter**
+
+Course: Data Analyst
+
 Contact: jahanurakter02@gmail.com
