@@ -71,7 +71,6 @@ The raw files are deliberately messy, so cleaning was a key part of this project
 | Mixed date formats | `20240322`, `29/02/2024`, `Nov 23, 2024`, `22-Dec-2024` |
 | Invalid numbers | 6,757 negative reject quantities, reject quantity up to 99,999, running hours up to 28 per day, negative idle hours |
 
-**Cleaning steps (Power Query):** `[list the steps you applied, e.g. removed rows with no ID, removed duplicates, trimmed and standardised text, converted dates, handled negative values]`
 
 ---
 
